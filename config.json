@@ -1,7 +1,7 @@
 {
   "timezone": "America/Los_Angeles",
   "weather": {
-    "gridpoint": "REV/28,101",
+    "gridpoint": "REV/28,102",
     "station": "TADC1",
     "alert_zone": "CAZ072"
   },

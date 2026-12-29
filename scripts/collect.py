@@ -203,11 +203,28 @@ def forecast(old):
 
 
 def current(old):
-    p = fetch_json(f"https://api.weather.gov/stations/{CONFIG['weather']['station']}/observations/latest")["properties"]
-    val = lambda k: (p.get(k) or {}).get("value")
-    mph = lambda k: None if val(k) is None else round(val(k) * 0.621371)
-    return {"as_of": p["timestamp"], "temp": f(val("temperature")), "feels_like": f(val("windChill")),
-            "wind_mph": mph("windSpeed"), "gust_mph": mph("windGust")}
+    """The house's own NWS point forecast for this hour, not a station reading.
+
+    The nearest station (TADC1) sits on the ridge about 780 ft above the house and reads
+    colder, so the gridpoint for the house is the better guess at what it's like outside.
+    """
+    p = fetch_json(f"https://api.weather.gov/gridpoints/{CONFIG['weather']['gridpoint']}")["properties"]
+    return current_from_grid(p)
+
+
+def current_from_grid(p, now=None):
+    now = now or datetime.now(timezone.utc)
+    def at(k):
+        return next(((s, v) for s, e, v in spans(p.get(k) or {"values": []}) if s <= now < e), (None, None))
+    start, temp = at("temperature")
+    if temp is None:
+        raise ValueError("No point-forecast temperature for this hour")
+    chill = at("windChill")[1]
+    if chill is None:
+        chill = at("apparentTemperature")[1]
+    kmh = lambda k: None if at(k)[1] is None else round(at(k)[1] * 0.621371)
+    return {"as_of": start.isoformat(timespec="minutes"), "temp": f(temp), "feels_like": f(chill),
+            "wind_mph": kmh("windSpeed"), "gust_mph": kmh("windGust"), "source": "NWS point forecast"}
 
 
 def alerts(old):
