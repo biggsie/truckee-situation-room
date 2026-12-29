@@ -36,6 +36,7 @@ export function radar(host, lonSpan, center = [-120.33, 39.29]) {
       const t = base - i * STEP, img = new Image();
       img.alt = '';
       img.src = `${WMS}&bbox=${box}&width=${Math.round(w * 1.5)}&height=${Math.round(h * 1.5)}&time=${new Date(t).toISOString()}`;
+      img.onload = () => show();
       holder.append(img);
       next.push({ t, img });
     }
@@ -44,7 +45,7 @@ export function radar(host, lonSpan, center = [-120.33, 39.29]) {
     shots = next; at = shots.length - 1; show();
   }
   function show() {
-    shots.forEach((s, i) => s.img.classList.toggle('show', i === at));
+    shots.forEach((s, i) => s.img.classList.toggle('show', i === at && s.img.naturalWidth > 0));
     if (shots[at]) when.textContent = time(new Date(shots[at].t));
   }
   function tick() {

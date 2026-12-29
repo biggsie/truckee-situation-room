@@ -23,7 +23,7 @@ function read(sky, night) {
     return cloud < 70 ? { svg: light + LOW, words: night ? 'Some clouds' : 'Partly sunny' } : { svg: CLOUD, words: 'Cloudy' };
   }
   const likely = LIKELY.has(main.how_likely), hard = main.how_hard === 'heavy', name = snow && rain ? 'Snow and rain' : snow ? 'Snow' : rain ? 'Rain' : 'Storms';
-  if (!likely) return { svg: (cloud < 90 ? light + LOW : CLOUD) + (snow ? flake(14, 29.5, 4.4, 1.5) : drops), words: cloud < 70 && !night ? `Sun, maybe ${snow ? 'snow' : 'rain'}` : `Maybe ${name.toLowerCase()}` };
+  if (!likely) return { svg: (cloud < 90 ? light + LOW : CLOUD) + (snow ? flake(14, 29.5, 4.4, 1.5) : drops), words: `Maybe ${name.toLowerCase()}` };
   if (!snow) return { svg: CLOUD + drops, words: hard ? 'Heavy rain' : 'Rain' };
   if (rain) return { svg: CLOUD + '<path d="M12 24 l-2 6" stroke="#7CCBF2" stroke-width="2.4" stroke-linecap="round"/>' + flake(23, 27, 4.6, 1.5), words: name };
   return main.how_hard === 'heavy' || main.how_hard === 'moderate' ? { svg: CLOUD + flake(11, 25, 4.6, 1.5) + flake(19, 20, 4.6, 1.5) + flake(26, 26, 4.6, 1.5), words: hard ? 'Heavy snow' : 'Snow' } : { svg: flake(18, 16, 13, 2), words: 'Snow' };

@@ -1,4 +1,4 @@
-import { $, esc, parse, time, longDay, local, stamp, until, store } from './util.js';
+import { $, esc, parse, time, briefDay, local, stamp, until, store } from './util.js';
 import { radar } from './radar.js';
 import { traffic, onSettings, resetTraffic, used, cap } from './traffic.js';
 import { setupAsk } from './ask.js';
@@ -14,7 +14,7 @@ function fit() {
 function clock() {
   const now = new Date();
   $('clock').textContent = time(now);
-  $('today').textContent = longDay(now);
+  $('today').textContent = briefDay(now);
 }
 /** Shows a source's own time, in red once we have not been able to refresh it for a while. */
 function src(id, entry, text, maxMinutes = 45) {
