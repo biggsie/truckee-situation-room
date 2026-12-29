@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2026-12-29T22:40:01+00:00",
+  "checked": "2026-12-29T22:50:00+00:00",
   "error": null,
   "data": {
    "id": "2026-12-29T20:48:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2026-12-29T22:40:01+00:00",
+  "checked": "2026-12-29T22:50:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/4-inches-gets-us-started/",
@@ -24,10 +24,10 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2026-12-29T22:40:01+00:00",
+  "checked": "2026-12-29T22:50:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2026-12-29T14:29:24-0800",
+   "as_of": "2026-12-29T14:44:22-0800",
    "showing": "today",
    "lifts": [
     {
@@ -419,7 +419,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2026-12-29T22:40:01+00:00",
+  "checked": "2026-12-29T22:50:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-29T10:30-08:00",
@@ -1607,19 +1607,19 @@
  },
  "current": {
   "ok": true,
-  "checked": "2026-12-29T22:40:01+00:00",
+  "checked": "2026-12-29T22:50:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-29T21:33:00+00:00",
    "temp": 25,
    "feels_like": 12,
    "wind_mph": 16,
-   "gust_mph": 32
+   "gust_mph": null
   }
  },
  "alerts": {
   "ok": true,
-  "checked": "2026-12-29T22:40:01+00:00",
+  "checked": "2026-12-29T22:50:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1640,7 +1640,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2026-12-29T22:40:01+00:00",
+  "checked": "2026-12-29T22:50:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1673,7 +1673,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2026-12-29T22:40:01+00:00",
+  "checked": "2026-12-29T22:50:00+00:00",
   "error": null,
   "data": {
    "published": "2026-12-29T15:00:00+00:00",
@@ -1797,5 +1797,5 @@
    ]
   }
  },
- "generated": "2026-12-29T22:40:01+00:00"
+ "generated": "2026-12-29T22:50:00+00:00"
 }
