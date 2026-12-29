@@ -23,22 +23,49 @@ function pickVoice() {
   const score = (v) => (/premium/i.test(v.name) ? 8 : 0) + (/enhanced|siri/i.test(v.name) ? 6 : 0) + (/ava|zoe|evan|samantha/i.test(v.name) ? 3 : 0) + (v.lang === 'en-US' ? 2 : 0);
   return all.sort((a, b) => score(b) - score(a))[0];
 }
-function speak(text) {
-  if (!('speechSynthesis' in window)) return;
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text);
-  voice ??= pickVoice();
-  if (voice) u.voice = voice;
-  speechSynthesis.speak(u);
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+// Voices load late on iPadOS: getVoices() is empty until voiceschanged fires.
+function voices() {
+  if (speechSynthesis.getVoices().length) return Promise.resolve();
+  return new Promise((r) => { speechSynthesis.addEventListener('voiceschanged', r, { once: true }); setTimeout(r, 1500); });
 }
-// iPadOS only lets a page speak if speech first started from a tap.
-const unlock = () => { if ('speechSynthesis' in window) { speechSynthesis.cancel(); speechSynthesis.speak(new SpeechSynthesisUtterance('')); } };
+// After the microphone, iPadOS keeps the audio session in record mode, which leaves speech silent.
+// Ask Safari (16.4 and later) to switch back to plain playback.
+function playback() { try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {} }
+let utterance; // kept so the browser can't drop it mid-sentence
+async function speak(text, button) {
+  if (!('speechSynthesis' in window) || !text) return;
+  const s = speechSynthesis;
+  // Cancelling and speaking in the same moment drops the new speech on WebKit, so leave a gap.
+  if (s.speaking || s.pending) { s.cancel(); await wait(150); }
+  s.resume();
+  playback();
+  await voices();
+  voice ??= pickVoice();
+  const u = utterance = new SpeechSynthesisUtterance(text);
+  u.lang = voice?.lang || 'en-US';
+  if (voice) u.voice = voice;
+  u.volume = 1;
+  let started = false;
+  u.onstart = () => { started = true; button?.classList.remove('nudge'); };
+  s.speak(u);
+  // If iPadOS still blocked it, make the replay button stand out; a tap always works.
+  setTimeout(() => { if (!started && !s.speaking) { button?.classList.add('nudge'); if (button) button.textContent = 'Tap to hear it'; } }, 2500);
+}
+// iPadOS only lets a page speak if speech first started from a tap. An empty string is skipped, so use a silent space.
+const unlock = () => {
+  if (!('speechSynthesis' in window)) return;
+  playback();
+  const u = new SpeechSynthesisUtterance(' '); u.volume = 0;
+  speechSynthesis.speak(u);
+};
 function line(cls, text) {
   const p = document.createElement('p');
   p.className = cls; p.textContent = text;
   $('talk').append(p); $('talk').scrollTop = 1e6;
   return p;
 }
+let released = Promise.resolve(); // settles once the microphone has been let go
 async function ask(question) {
   const key = store.get('settings', {}).claude;
   line('me', question);
@@ -55,32 +82,53 @@ async function ask(question) {
     if (!r.ok) throw new Error(r.status === 401 ? 'Claude did not accept the key. Check it in Settings.' : d.error?.message || `Claude answered with error ${r.status}.`);
     const text = d.content.filter((c) => c.type === 'text').map((c) => c.text).join(' ').trim();
     turns.push({ role: 'assistant', content: text });
-    wait.textContent = text; speak(text);
+    wait.textContent = text;
+    const say = document.createElement('button');
+    say.type = 'button'; say.className = 'plain say'; say.textContent = 'Say it again';
+    say.onclick = () => { say.textContent = 'Say it again'; speak(text, say); };
+    wait.append(' ', say);
+    await released;
+    speak(text, say);
   } catch (e) {
     turns.pop(); wait.className = 'err'; wait.textContent = e.message === 'Load failed' || e.message === 'Failed to fetch' ? 'Could not reach Claude. Check the Wi-Fi.' : e.message;
   }
   $('talk').scrollTop = 1e6;
 }
+// Let go of the microphone completely. stop() alone can leave Safari's mic indicator on and the
+// audio stuck in record mode (and iPadOS doesn't always fire onend), so abort and drop the object.
+function release() {
+  const rec = hearing; hearing = null;
+  const mic = $('mic'); mic.textContent = 'Talk'; mic.classList.remove('live');
+  if (!rec) return '';
+  const said = rec.said || '';
+  rec.onresult = rec.onerror = rec.onend = null;
+  try { rec.abort(); } catch {}
+  playback();
+  released = wait(400);
+  return said.trim();
+}
 function talk() {
   const R = window.SpeechRecognition || window.webkitSpeechRecognition, mic = $('mic');
-  if (hearing) { hearing.stop(); return; }
+  // A second tap means "done talking": ask straight away rather than waiting on onend.
+  if (hearing) { const said = release(); $('q').value = ''; if (said) ask(said); return; }
+  speechSynthesis?.cancel();
+  try { if (navigator.audioSession) navigator.audioSession.type = 'auto'; } catch {}
   if (!R) { $('q').focus(); line('err', 'Talking is not available here. Tap the microphone key on the keyboard instead.'); return; }
   const rec = hearing = new R();
-  rec.lang = 'en-US'; rec.interimResults = true;
-  let said = '';
-  mic.textContent = 'Listening'; mic.classList.add('live');
-  rec.onresult = (e) => { said = [...e.results].map((r) => r[0].transcript).join(''); $('q').value = said; };
-  rec.onerror = (e) => { if (e.error !== 'aborted' && e.error !== 'no-speech') { line('err', 'The microphone did not work here. Tap the microphone key on the keyboard instead.'); $('q').focus(); } };
-  rec.onend = () => { hearing = null; mic.textContent = 'Talk'; mic.classList.remove('live'); if (said.trim()) { $('q').value = ''; ask(said.trim()); } };
-  try { rec.start(); } catch { hearing = null; mic.textContent = 'Talk'; mic.classList.remove('live'); }
+  rec.lang = 'en-US'; rec.interimResults = true; rec.continuous = false; rec.said = '';
+  mic.textContent = 'Done'; mic.classList.add('live');
+  rec.onresult = (e) => { rec.said = [...e.results].map((r) => r[0].transcript).join(''); $('q').value = rec.said; };
+  rec.onerror = (e) => { if (e.error !== 'aborted' && e.error !== 'no-speech') { release(); line('err', 'The microphone did not work here. Tap the microphone key on the keyboard instead.'); $('q').focus(); } };
+  rec.onend = () => { const said = release(); $('q').value = ''; if (said) ask(said); };
+  try { rec.start(); } catch { release(); }
 }
 export function setupAsk(getBoard, openSettings) {
   board = getBoard;
   const box = $('ask');
   $('ask-open').onclick = () => { unlock(); turns = []; $('talk').replaceChildren(); box.showModal(); if (!store.get('settings', {}).claude) line('err', 'Add a Claude API key in Settings first.'); };
-  $('ask-form').onsubmit = (e) => { e.preventDefault(); unlock(); const q = $('q').value.trim(); $('q').value = ''; if (q) ask(q); };
-  $('mic').onclick = () => { unlock(); talk(); };
+  $('ask-form').onsubmit = (e) => { e.preventDefault(); release(); unlock(); const q = $('q').value.trim(); $('q').value = ''; if (q) ask(q); };
+  $('mic').onclick = () => talk();
   $('hush').onclick = () => speechSynthesis?.cancel();
   $('ask-settings').onclick = () => { box.close(); openSettings(); };
-  box.addEventListener('close', () => { window.speechSynthesis?.cancel(); hearing?.abort(); });
+  box.addEventListener('close', () => { window.speechSynthesis?.cancel(); release(); });
 }

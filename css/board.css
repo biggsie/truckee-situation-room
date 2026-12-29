@@ -107,5 +107,5 @@ input{display:block;width:100%;height:46px;margin-top:4px;padding:0 14px;border:
 input:focus-visible,button:focus-visible{outline:3px solid #2F86C4;outline-offset:2px}
 .row{display:flex;gap:10px;justify-content:flex-end;margin-top:14px}
 .talk{max-height:46vh;overflow:auto;font-size:19px;line-height:28px;font-weight:500}
-.talk p{margin:0 0 12px}.talk .me{font-weight:800}.talk .err{color:#A6261C;font-weight:700}
+.talk p{margin:0 0 12px}.talk button.say{min-height:36px;padding:0 14px;font-size:15px;vertical-align:middle}.talk button.say.nudge{background:var(--ink);color:#fff}.talk .me{font-weight:800}.talk .err{color:#A6261C;font-weight:700}
 #ask-form{display:flex;gap:10px}#ask-form input{margin:0;flex:1}
