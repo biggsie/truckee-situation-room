@@ -1,0 +1,20 @@
+{
+ "nws_discussion": {
+  "ok": true,
+  "checked": null,
+  "error": null,
+  "data": {
+   "id": "2026-12-29T20:48:00+00:00",
+   "summary": "The worst hits Tahoe from **9 PM to 3 AM**, at 2 to 4 inches an hour. Wednesday stays snowy, with ridge gusts over **100 mph** and a 20% chance of thunder. Thursday may bring a short break. Snow bands return Friday, and travel stays hard into Saturday morning."
+  }
+ },
+ "opensnow": {
+  "ok": true,
+  "checked": null,
+  "error": null,
+  "data": {
+   "id": "https://blog.palisadestahoe.com/weather/4-inches-gets-us-started/",
+   "summary": "Heavy snow runs from tonight through Wednesday night, with **45 to 54 inches** at mid-mountain by Thursday morning. Rain may mix in at the base on Wednesday. Friday adds **23 to 29 inches**, likely the low end. Saturday clears before the next storm on Sunday."
+  }
+ }
+}

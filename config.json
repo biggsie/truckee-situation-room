@@ -1,0 +1,55 @@
+{
+  "timezone": "America/Los_Angeles",
+  "weather": {
+    "gridpoint": "REV/28,101",
+    "station": "TADC1",
+    "alert_zone": "CAZ072"
+  },
+  "roads": {
+    "chain_control_url": "https://cwwp2.dot.ca.gov/data/d3/cc/ccStatusD03.json",
+    "highway_89": {
+      "to_palisades": "3-PLA-89-21.56-S-224",
+      "to_house": "3-PLA-89-13.84-N-225"
+    },
+    "i80_conditions_url": "https://roads.dot.ca.gov/roadscell.php?roadnumber=80",
+    "i80_counties": [
+      "PLA",
+      "NEV",
+      "SIE"
+    ]
+  },
+  "avalanche": {
+    "center": "SAC",
+    "zone": 2458
+  },
+  "lifts": {
+    "log": "https://raw.githubusercontent.com/jacobschulman/ski-run-scraper/main/data/palisades/lifts/{date}.ndjson",
+    "alpine": [
+      "alpine-bowl-chair",
+      "base-to-base-gondola-to-palisades",
+      "big-carpet",
+      "kangaroo",
+      "roundhouse",
+      "summit-express",
+      "yellow",
+      "lakeview",
+      "meadow",
+      "scott",
+      "subway",
+      "treeline-cirque",
+      "sherwood-express"
+    ],
+    "hidden": [
+      "high-camp-carpet",
+      "big-carpet",
+      "baileys-beach",
+      "belmont",
+      "mountain-meadow"
+    ]
+  },
+  "discussions": {
+    "nws_office": "REV",
+    "opensnow_feed": "https://blog.palisadestahoe.com/category/weather/feed/",
+    "summary_model": "claude-haiku-5-5"
+  }
+}

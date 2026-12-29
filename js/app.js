@@ -1,0 +1,122 @@
+import { $, esc, parse, time, longDay, local, stamp, until, store } from './util.js';
+import { radar } from './radar.js';
+import { traffic, onSettings, resetTraffic, used, cap } from './traffic.js';
+import { setupAsk } from './ask.js';
+import { days, chart } from './forecast.js';
+import { avalanche } from './avalanche.js';
+let board = {};
+
+// ------------------------------------------------------------ frame
+function fit() {
+  const s = Math.min(innerWidth / 1180, innerHeight / 820);
+  $('board').style.transform = `scale(${s}) translate(-50%, -50%)`;
+}
+function clock() {
+  const now = new Date();
+  $('clock').textContent = time(now);
+  $('today').textContent = longDay(now);
+}
+/** Shows a source's own time, in red once we have not been able to refresh it for a while. */
+function src(id, entry, text, maxMinutes = 45) {
+  const old = !entry?.checked || Date.now() - parse(entry.checked) > maxMinutes * 60e3;
+  $(id).innerHTML = old && entry?.checked ? `<span class="old">Last checked ${stamp(entry.checked)}</span>` : esc(text);
+}
+
+// ------------------------------------------------------------ top strip
+function outside(c) {
+  const d = c?.data;
+  $('outside').textContent = d?.temp == null ? '' : `${d.temp}° out${d.feels_like != null && d.temp - d.feels_like >= 3 ? `, feels like ${d.feels_like}°` : ''}`;
+}
+const RANK = ['Extreme', 'Severe', 'Moderate', 'Minor'];
+function alerts(a) {
+  const list = [...(a?.data?.alerts ?? [])].sort((x, y) => (/Warning/.test(y.event) - /Warning/.test(x.event)) || RANK.indexOf(x.severity) - RANK.indexOf(y.severity));
+  $('alert').classList.toggle('on', list.length > 0);
+  if (!a?.data) { $('alert').innerHTML = '<div class="small">Weather alerts unavailable</div>'; return; }
+  const [one, ...rest] = list, names = [...new Set(rest.map((x) => x.event))].filter((n) => n !== one.event);
+  $('alert').innerHTML = one ? `<div class="big">${esc(one.event)}${one.ends ? ` until ${until(one.ends)}` : ''}</div>${names.length ? `<div class="small">Also: ${esc(names.join(', '))}</div>` : ''}` : '<div class="big">No weather alerts</div>';
+}
+const CHAINS = { 'R-0': 'No chains needed', 'R-1': 'Snow tires OK', 'R-1 MODIFIED': 'Chains for trailers', 'R-2': '4WD with snow tires OK', 'R-3': 'Chains on every car', ESC: 'CHP escort', VM: 'Metering cars', W: 'Snow on the road' };
+function roads(r) {
+  const d = r?.data, w89 = d?.highway_89 ?? {}, order = Object.keys(CHAINS);
+  const ways = [w89.to_palisades, w89.to_house].filter(Boolean), shut = ways.find((x) => x.closed);
+  const worst = ways.sort((a, b) => order.indexOf(b.status) - order.indexOf(a.status))[0];
+  $('road89').innerHTML = !d ? '<div class="strong">Highway 89</div><div>No report</div>' : `<div class="strong">Highway 89 ${shut ? '<span class="pill shut">Closed</span>' : ''}</div><div>${shut ? esc(shut.status === 'HT' ? 'Traffic held' : 'Closed to traffic') : esc(CHAINS[worst.status] ?? worst.status)}</div>`;
+  const way = (n, x) => `<div class="way" title="${esc(x?.why ?? '')}"><span>I-80 ${n}</span>${!x ? '<span>No report</span>' : x.open ? '<span class="pill open">Open</span>' : '<span class="pill shut">Closed</span>'}</div>`;
+  $('i80').innerHTML = way('west', d?.i80?.westbound) + way('east', d?.i80?.eastbound);
+}
+
+// ------------------------------------------------------------ lifts
+const WORDS = { 'Windy Conditions': 'Open, windy', 'Open to Mid-Station Only': 'To mid', 'Wind Closure': 'Closed, wind', Scheduled: 'Planned', 'Anticipated Weather Impact': 'May not open' };
+function lifts(entry) {
+  const d = entry?.data;
+  if (!d) { $('lifts').innerHTML = '<p class="none">No lift report yet</p>'; return; }
+  const plan = d.showing === 'plan', hour = local().hour;
+  src('lift-src', entry, plan ? `${hour >= 12 ? "Tomorrow's" : "Today's"} plan, ${stamp(d.as_of)}` : `as of ${stamp(d.as_of)}`);
+  const col = (side, name) => {
+    const l = d.lifts.filter((x) => x.side === side), n = l.filter((x) => x.state === (plan ? 'planned' : 'open') || x.state === 'open').length;
+    return `<div class="lifthead"><b>${name}</b><span><b>${n}</b> of ${l.length} ${plan ? 'planned' : 'open'}</span></div>` + l.map((x) => `<div class="lift ${x.state}${x.state === 'open' && x.status !== 'Open' ? ' limited' : ''}"><i></i><span>${esc(x.name)}</span><em>${esc(WORDS[x.status] ?? x.status)}</em></div>`).join('');
+  };
+  const verb = (c) => (c.to === 'hold' ? (c.status === 'Delayed' ? 'delayed' : 'on wind hold') : c.to === 'open' ? 'opened' : 'closed');
+  const seen = d.changes.filter((c) => c.lift && !(c.to === 'open' && c.from === 'planned')).reverse().slice(0, 8);
+  const log = seen.length ? `<div class="changes"><b>Changes today</b>${seen.map((c) => `<div><span>${time(parse(c.time)).replace(/ [AP]M/, '')}</span> ${esc(c.lift)} ${verb(c)}</div>`).join('')}</div>` : '';
+  $('lifts').innerHTML = `<div>${col('palisades', 'Palisades')}</div><div>${col('alpine', 'Alpine')}${log}</div>`;
+}
+
+// ------------------------------------------------------------ written forecasts
+const bold = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+function written(b) {
+  const o = b.opensnow, n = b.nws_discussion;
+  src('os-src', o, o?.data ? `Bryan Allegretto, ${stamp(o.data.issued).split(',')[0].replace(/^\d.*/, 'today')}` : '', 180);
+  $('os').innerHTML = o?.data ? (o.data.summary ? bold(o.data.summary) : `Today's post: <b>${esc(o.data.title)}</b>. The summary needs a Claude API key in the repository's secrets.`) : 'No post yet.';
+  src('nws-src', n, n?.data ? stamp(n.data.issued) : '', 180);
+  $('nws').innerHTML = n?.data ? bold(n.data.summary || n.data.opening) : 'No discussion yet.';
+}
+
+// ------------------------------------------------------------ data
+function render() {
+  outside(board.current); alerts(board.alerts); roads(board.roads); lifts(board.lifts);
+  avalanche(board.avalanche, src);
+  src('fc-src', board.forecast, 'National Weather Service, at the house', 90);
+  days($('days'), board.forecast?.data); chart($('chart'), board.forecast?.data);
+  written(board);
+}
+async function load() {
+  try {
+    const r = await fetch(`data/board.json?t=${Math.floor(Date.now() / 60e3)}`, { cache: 'no-store' });
+    if (r.ok) board = await r.json();
+  } catch { /* offline: keep showing the last reading, marked old */ }
+  render();
+}
+
+// ------------------------------------------------------------ settings, wake lock, start
+function openSettings() {
+  const s = store.get('settings', {}), f = $('settings-form');
+  f.home.value = s.home ?? ''; f.maps.value = s.maps ?? ''; f.claude.value = s.claude ?? ''; f.cap.value = s.cap ?? 1000;
+  $('usage').textContent = `${used()} of ${cap()} traffic checks used this month. Google includes 1,000 a month at no charge, and each update uses 2.`;
+  $('settings').showModal();
+}
+$('settings-form').addEventListener('submit', () => {
+  const f = $('settings-form');
+  store.set('settings', { home: f.home.value.trim(), maps: f.maps.value.trim(), claude: f.claude.value.trim(), cap: Math.max(0, +f.cap.value || 0) });
+  resetTraffic();
+  if (window.google?.maps) location.reload(); else traffic(true);
+});
+document.querySelectorAll('dialog .close').forEach((b) => { b.onclick = () => b.closest('dialog').close(); });
+document.querySelector('.now').addEventListener('click', (e) => { if (!e.target.closest('button')) openSettings(); });
+
+let lock;
+async function awake() { try { if (!document.hidden && (!lock || lock.released)) lock = await navigator.wakeLock?.request('screen'); } catch { /* not allowed yet */ } }
+addEventListener('pointerdown', () => { const was = store.get('touched', 0); store.set('touched', Date.now()); awake(); if (Date.now() - was > 36 * 3600e3) traffic(true); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) { awake(); load(); traffic(); small.start(); } else small.stop(); });
+
+const small = radar($('radar'), 2.6), big = radar($('radar-big'), 5);
+$('radar').onclick = () => { $('radar-big').showModal(); big.start(); };
+$('radar-big').addEventListener('close', () => big.stop());
+onSettings(openSettings);
+setupAsk(() => board, openSettings);
+addEventListener('resize', fit);
+fit(); clock(); load(); awake(); small.start(); traffic();
+setInterval(clock, 1000);
+setInterval(() => { load(); small.refresh(); traffic(); }, 60e3);
+// Pick up new versions of the page overnight.
+setInterval(() => { const h = local().hour; if (h >= 3 && h < 3.02 && !document.querySelector('dialog[open]')) location.reload(); }, 70e3);

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Truckee situation room</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Truckee">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="css/board.css">
+</head>
+<body>
+<main id="board">
+  <section class="box now" aria-label="Time and temperature">
+    <div class="clock" id="clock"></div>
+    <div class="nowtext"><div class="strong" id="today"></div><div id="outside"></div></div>
+    <button class="ask" id="ask-open" type="button">Ask</button>
+  </section>
+  <section class="box alert" id="alert" aria-label="Weather alerts"></section>
+  <section class="box road89" id="road89" aria-label="Highway 89"></section>
+  <section class="box i80" id="i80" aria-label="Interstate 80"></section>
+
+  <section class="box traffic out" data-way="out"><div class="tophalf"><h2>To Palisades</h2><div class="mins"></div><div class="sub"></div></div><div class="map"></div></section>
+  <section class="box traffic back" data-way="back"><div class="tophalf"><h2>Back to house</h2><div class="mins"></div><div class="sub"></div></div><div class="map"></div></section>
+
+  <section class="box avalanche"><header><h2>Avalanche danger</h2><span class="src" id="av-src"></span></header><div id="av"></div></section>
+  <section class="box lifts"><header><h2>Lift status</h2><span class="src" id="lift-src"></span></header><div class="liftcols" id="lifts"></div></section>
+  <section class="box forecast"><header><h2>Daily forecast</h2><span class="src"><i class="key snow"></i>Chance of snow <i class="key temp"></i>Temperature <span id="fc-src" class="gap"></span></span></header><div class="days" id="days"></div><div id="chart"></div></section>
+  <section class="box opensnow"><header><h2>OpenSnow</h2><span class="src" id="os-src"></span></header><p id="os"></p></section>
+  <section class="box nws"><header><h2>National Weather Service</h2><span class="src" id="nws-src"></span></header><p id="nws"></p></section>
+  <button class="box radar" id="radar" type="button" aria-label="Radar. Opens a larger view."><div class="scope"></div><span class="tag"><b>Radar</b> <span class="when"></span></span></button>
+</main>
+
+<dialog id="radar-big" aria-label="Radar"><div class="scope"></div><span class="tag"><b>Radar</b> <span class="when"></span></span><button type="button" class="close">Close</button></dialog>
+
+<dialog id="settings" aria-label="Settings">
+  <form method="dialog" id="settings-form">
+    <h2>Board settings</h2>
+    <p>These stay on this iPad. They are never sent to GitHub or shown to anyone else who opens the page.</p>
+    <label>House address <input name="home" autocomplete="off" placeholder="Street, town, state"></label>
+    <label>Google Maps key, for the traffic maps <input name="maps" autocomplete="off" type="password"></label>
+    <label>Claude API key, for Ask <input name="claude" autocomplete="off" type="password"></label>
+    <label>Traffic checks a month before it stops <input name="cap" type="number" min="0" step="100" inputmode="numeric"></label>
+    <p class="note" id="usage"></p>
+    <div class="row"><button type="button" class="close plain">Cancel</button><button type="submit" value="save">Save</button></div>
+  </form>
+</dialog>
+
+<dialog id="ask" aria-label="Ask Claude">
+  <div class="talk" id="talk" aria-live="polite"></div>
+  <form id="ask-form"><button type="button" id="mic" class="plain">Talk</button><input id="q" autocomplete="off" enterkeyhint="send" placeholder="Will KT-22 open tomorrow?" aria-label="Your question"><button type="submit">Ask</button></form>
+  <div class="row"><button type="button" class="plain" id="hush">Stop talking</button><button type="button" class="plain" id="ask-settings">Settings</button><button type="button" class="close plain">Close</button></div>
+</dialog>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

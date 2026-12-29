@@ -1,0 +1,54 @@
+name: Update the board
+
+# One run stays alive for about 5.5 hours and refreshes data/board.json every 10 minutes
+# (scripts/loop.sh). It queues the next run as soon as it starts, and the concurrency
+# group keeps that one waiting until this one ends. The hourly schedule is a backstop.
+# This is a public repository, so the running time is free.
+# To stop updates: Actions tab, "Update the board", then "Disable workflow".
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", "config.json", ".github/workflows/collect.yml"]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Queue the next run
+        id: handoff
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run collect.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}"
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh every 10 minutes
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: bash scripts/loop.sh
+      - name: Start the next run if queuing failed
+        if: ${{ !cancelled() && steps.handoff.outcome == 'failure' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run collect.yml --ref "${{ github.ref_name }}"
+      - name: Keep the schedule alive
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/collect.yml/enable"
