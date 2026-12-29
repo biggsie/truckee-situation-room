@@ -1,20 +1,1801 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": null,
+  "checked": "2026-12-29T22:12:45+00:00",
   "error": null,
   "data": {
    "id": "2026-12-29T20:48:00+00:00",
+   "issued": "2026-12-29T20:48:00+00:00",
+   "opening": "Major winter storm to impact the region with heavy snow, rain, and strong winds through Saturday. Prolonged travel disruptions should be expected along with potential for power outages.",
    "summary": "The worst hits Tahoe from **9 PM to 3 AM**, at 2 to 4 inches an hour. Wednesday stays snowy, with ridge gusts over **100 mph** and a 20% chance of thunder. Thursday may bring a short break. Snow bands return Friday, and travel stays hard into Saturday morning."
   }
  },
  "opensnow": {
   "ok": true,
-  "checked": null,
+  "checked": "2026-12-29T22:12:45+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/4-inches-gets-us-started/",
+   "title": "4 Inches Gets Us Started",
+   "link": "https://blog.palisadestahoe.com/weather/4-inches-gets-us-started/",
+   "issued": "2026-12-29T16:45:44+00:00",
    "summary": "Heavy snow runs from tonight through Wednesday night, with **45 to 54 inches** at mid-mountain by Thursday morning. Rain may mix in at the base on Wednesday. Friday adds **23 to 29 inches**, likely the low end. Saturday clears before the next storm on Sunday."
   }
- }
+ },
+ "lifts": {
+  "ok": true,
+  "checked": "2026-12-29T22:12:45+00:00",
+  "error": null,
+  "data": {
+   "as_of": "2026-12-29T13:59:19-0800",
+   "showing": "today",
+   "lifts": [
+    {
+     "id": "ahsoka",
+     "name": "Ahsoka",
+     "side": "palisades",
+     "status": "Open",
+     "state": "open"
+    },
+    {
+     "id": "far-east-express",
+     "name": "Far East",
+     "side": "palisades",
+     "status": "Open",
+     "state": "open"
+    },
+    {
+     "id": "first-venture",
+     "name": "First Venture",
+     "side": "palisades",
+     "status": "Open",
+     "state": "open"
+    },
+    {
+     "id": "red-dog",
+     "name": "Red Dog",
+     "side": "palisades",
+     "status": "Open",
+     "state": "open"
+    },
+    {
+     "id": "resort-chair",
+     "name": "Resort Chair",
+     "side": "palisades",
+     "status": "Open",
+     "state": "open"
+    },
+    {
+     "id": "exhibition",
+     "name": "Exhibition",
+     "side": "palisades",
+     "status": "Open",
+     "state": "open"
+    },
+    {
+     "id": "meadow",
+     "name": "Meadow",
+     "side": "alpine",
+     "status": "Windy Conditions",
+     "state": "open"
+    },
+    {
+     "id": "subway",
+     "name": "Subway",
+     "side": "alpine",
+     "status": "Open",
+     "state": "open"
+    },
+    {
+     "id": "treeline-cirque",
+     "name": "Treeline Cirque",
+     "side": "alpine",
+     "status": "Open to Mid-Station Only",
+     "state": "open"
+    },
+    {
+     "id": "headwall-express",
+     "name": "Headwall",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "siberia-express",
+     "name": "Siberia",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "wa-she-shu",
+     "name": "Wa She Shu",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "big-blue-express",
+     "name": "Big Blue",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "emigrant",
+     "name": "Emigrant",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "funitel",
+     "name": "Funitel",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "gold-coast-express",
+     "name": "Gold Coast",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "aerial-tram",
+     "name": "Aerial Tram",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "broken-arrow",
+     "name": "Broken Arrow",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "silverado",
+     "name": "Silverado",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "granite-chief",
+     "name": "Granite Chief",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "shirley-lake-express",
+     "name": "Shirley Lake",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "solitude",
+     "name": "Solitude",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "base-to-base-gondola-to-alpine",
+     "name": "Base to Base",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "kt-22-express",
+     "name": "KT-22",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "olympic-lady",
+     "name": "Olympic Lady",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "alpine-bowl-chair",
+     "name": "Alpine Bowl",
+     "side": "alpine",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "base-to-base-gondola-to-palisades",
+     "name": "Base to Base",
+     "side": "alpine",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "kangaroo",
+     "name": "Kangaroo",
+     "side": "alpine",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "roundhouse",
+     "name": "Roundhouse",
+     "side": "alpine",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "summit-express",
+     "name": "Summit",
+     "side": "alpine",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "yellow",
+     "name": "Yellow",
+     "side": "alpine",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "lakeview",
+     "name": "Lakeview",
+     "side": "alpine",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "scott",
+     "name": "Scott",
+     "side": "alpine",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "sherwood-express",
+     "name": "Sherwood",
+     "side": "alpine",
+     "status": "Closed",
+     "state": "closed"
+    }
+   ],
+   "changes": [
+    {
+     "time": "2026-12-29T08:59-08:00",
+     "lift": "Ahsoka",
+     "side": "palisades",
+     "from": "planned",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2026-12-29T08:59-08:00",
+     "lift": "Far East",
+     "side": "palisades",
+     "from": "planned",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2026-12-29T08:59-08:00",
+     "lift": "First Venture",
+     "side": "palisades",
+     "from": "planned",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2026-12-29T08:59-08:00",
+     "lift": "Red Dog",
+     "side": "palisades",
+     "from": "planned",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2026-12-29T08:59-08:00",
+     "lift": "Resort Chair",
+     "side": "palisades",
+     "from": "planned",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2026-12-29T08:59-08:00",
+     "lift": "Exhibition",
+     "side": "palisades",
+     "from": "planned",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2026-12-29T08:59-08:00",
+     "lift": "KT-22",
+     "side": "palisades",
+     "from": "planned",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2026-12-29T08:59-08:00",
+     "lift": "Kangaroo",
+     "side": "alpine",
+     "from": "planned",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2026-12-29T08:59-08:00",
+     "lift": "Roundhouse",
+     "side": "alpine",
+     "from": "planned",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2026-12-29T08:59-08:00",
+     "lift": "Summit",
+     "side": "alpine",
+     "from": "planned",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2026-12-29T08:59-08:00",
+     "lift": "Meadow",
+     "side": "alpine",
+     "from": "planned",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2026-12-29T08:59-08:00",
+     "lift": "Subway",
+     "side": "alpine",
+     "from": "planned",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2026-12-29T08:59-08:00",
+     "lift": "Treeline Cirque",
+     "side": "alpine",
+     "from": "planned",
+     "to": "open",
+     "status": "Open to Mid-Station Only"
+    },
+    {
+     "time": "2026-12-29T09:44-08:00",
+     "lift": "Yellow",
+     "side": "alpine",
+     "from": "hold",
+     "to": "closed",
+     "status": "Closed"
+    },
+    {
+     "time": "2026-12-29T10:59-08:00",
+     "lift": "Summit",
+     "side": "alpine",
+     "from": "open",
+     "to": "closed",
+     "status": "Closed"
+    },
+    {
+     "time": "2026-12-29T11:14-08:00",
+     "lift": "Roundhouse",
+     "side": "alpine",
+     "from": "open",
+     "to": "closed",
+     "status": "Closed"
+    },
+    {
+     "time": "2026-12-29T12:59-08:00",
+     "lift": "Kangaroo",
+     "side": "alpine",
+     "from": "open",
+     "to": "closed",
+     "status": "Closed"
+    },
+    {
+     "time": "2026-12-29T13:14-08:00",
+     "lift": "KT-22",
+     "side": "palisades",
+     "from": "open",
+     "to": "closed",
+     "status": "Closed"
+    }
+   ]
+  }
+ },
+ "forecast": {
+  "ok": true,
+  "checked": "2026-12-29T22:12:45+00:00",
+  "error": null,
+  "data": {
+   "as_of": "2026-12-29T10:30-08:00",
+   "days": [
+    {
+     "date": "2026-12-29",
+     "high": 32,
+     "low": 29,
+     "chance": 100,
+     "snow_in": 17.1,
+     "day": {
+      "weather": [
+       {
+        "what": "snow",
+        "how_likely": "likely",
+        "how_hard": "light"
+       }
+      ],
+      "cloud": 80
+     },
+     "night": {
+      "weather": [
+       {
+        "what": "snow",
+        "how_likely": "definite",
+        "how_hard": "heavy"
+       }
+      ],
+      "cloud": 100
+     }
+    },
+    {
+     "date": "2026-12-30",
+     "high": 34,
+     "low": 25,
+     "chance": 100,
+     "snow_in": 23.2,
+     "day": {
+      "weather": [
+       {
+        "what": "snow_showers",
+        "how_likely": "definite",
+        "how_hard": "heavy"
+       },
+       {
+        "what": "thunderstorms",
+        "how_likely": "slight_chance",
+        "how_hard": null
+       }
+      ],
+      "cloud": 100
+     },
+     "night": {
+      "weather": [
+       {
+        "what": "snow",
+        "how_likely": "definite",
+        "how_hard": "heavy"
+       }
+      ],
+      "cloud": 100
+     }
+    },
+    {
+     "date": "2026-12-31",
+     "high": 27,
+     "low": 23,
+     "chance": 99,
+     "snow_in": 5.7,
+     "day": {
+      "weather": [
+       {
+        "what": "snow_showers",
+        "how_likely": "definite",
+        "how_hard": "light"
+       },
+       {
+        "what": "thunderstorms",
+        "how_likely": "slight_chance",
+        "how_hard": null
+       }
+      ],
+      "cloud": 92
+     },
+     "night": {
+      "weather": [
+       {
+        "what": "snow",
+        "how_likely": "definite",
+        "how_hard": "light"
+       }
+      ],
+      "cloud": 87
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "high": 32,
+     "low": 25,
+     "chance": 91,
+     "snow_in": 5.3,
+     "day": {
+      "weather": [
+       {
+        "what": "snow",
+        "how_likely": "definite",
+        "how_hard": "light"
+       }
+      ],
+      "cloud": 93
+     },
+     "night": {
+      "weather": [
+       {
+        "what": "snow",
+        "how_likely": "likely",
+        "how_hard": "light"
+       }
+      ],
+      "cloud": 81
+     }
+    },
+    {
+     "date": "2027-01-02",
+     "high": 33,
+     "low": 22,
+     "chance": 59,
+     "snow_in": 0.0,
+     "day": {
+      "weather": [
+       {
+        "what": "snow",
+        "how_likely": "chance",
+        "how_hard": "light"
+       }
+      ],
+      "cloud": 64
+     },
+     "night": {
+      "weather": [
+       {
+        "what": "snow",
+        "how_likely": "slight_chance",
+        "how_hard": "light"
+       }
+      ],
+      "cloud": 51
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "high": 35,
+     "low": 23,
+     "chance": 99,
+     "snow_in": 12.6,
+     "day": {
+      "weather": [
+       {
+        "what": "snow",
+        "how_likely": "definite",
+        "how_hard": "moderate"
+       }
+      ],
+      "cloud": 86
+     },
+     "night": {
+      "weather": [
+       {
+        "what": "snow",
+        "how_likely": "definite",
+        "how_hard": "moderate"
+       }
+      ],
+      "cloud": 95
+     }
+    },
+    {
+     "date": "2027-01-04",
+     "high": 32,
+     "low": 20,
+     "chance": 66,
+     "snow_in": 5.4,
+     "day": {
+      "weather": [
+       {
+        "what": "snow",
+        "how_likely": "chance",
+        "how_hard": "light"
+       }
+      ],
+      "cloud": 65
+     },
+     "night": {
+      "weather": [
+       {
+        "what": "snow",
+        "how_likely": "chance",
+        "how_hard": "light"
+       }
+      ],
+      "cloud": 64
+     }
+    }
+   ],
+   "hourly": [
+    {
+     "t": "2026-12-29T04:00-08:00",
+     "temp": 28,
+     "chance": 51
+    },
+    {
+     "t": "2026-12-29T05:00-08:00",
+     "temp": 28,
+     "chance": 51
+    },
+    {
+     "t": "2026-12-29T06:00-08:00",
+     "temp": 27,
+     "chance": 51
+    },
+    {
+     "t": "2026-12-29T07:00-08:00",
+     "temp": 26,
+     "chance": 45
+    },
+    {
+     "t": "2026-12-29T08:00-08:00",
+     "temp": 26,
+     "chance": 45
+    },
+    {
+     "t": "2026-12-29T09:00-08:00",
+     "temp": 26,
+     "chance": 45
+    },
+    {
+     "t": "2026-12-29T10:00-08:00",
+     "temp": 25,
+     "chance": 70
+    },
+    {
+     "t": "2026-12-29T11:00-08:00",
+     "temp": 26,
+     "chance": 70
+    },
+    {
+     "t": "2026-12-29T12:00-08:00",
+     "temp": 27,
+     "chance": 70
+    },
+    {
+     "t": "2026-12-29T13:00-08:00",
+     "temp": 27,
+     "chance": 92
+    },
+    {
+     "t": "2026-12-29T14:00-08:00",
+     "temp": 28,
+     "chance": 92
+    },
+    {
+     "t": "2026-12-29T15:00-08:00",
+     "temp": 30,
+     "chance": 92
+    },
+    {
+     "t": "2026-12-29T16:00-08:00",
+     "temp": 28,
+     "chance": 96
+    },
+    {
+     "t": "2026-12-29T17:00-08:00",
+     "temp": 30,
+     "chance": 96
+    },
+    {
+     "t": "2026-12-29T18:00-08:00",
+     "temp": 30,
+     "chance": 96
+    },
+    {
+     "t": "2026-12-29T19:00-08:00",
+     "temp": 31,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-29T20:00-08:00",
+     "temp": 32,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-29T21:00-08:00",
+     "temp": 32,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-29T22:00-08:00",
+     "temp": 32,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-29T23:00-08:00",
+     "temp": 32,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-30T00:00-08:00",
+     "temp": 32,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-30T01:00-08:00",
+     "temp": 32,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-30T02:00-08:00",
+     "temp": 30,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-30T03:00-08:00",
+     "temp": 32,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-30T04:00-08:00",
+     "temp": 32,
+     "chance": 99
+    },
+    {
+     "t": "2026-12-30T05:00-08:00",
+     "temp": 33,
+     "chance": 99
+    },
+    {
+     "t": "2026-12-30T06:00-08:00",
+     "temp": 33,
+     "chance": 99
+    },
+    {
+     "t": "2026-12-30T07:00-08:00",
+     "temp": 32,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-30T08:00-08:00",
+     "temp": 31,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-30T09:00-08:00",
+     "temp": 31,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-30T10:00-08:00",
+     "temp": 31,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-30T11:00-08:00",
+     "temp": 31,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-30T12:00-08:00",
+     "temp": 30,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-30T13:00-08:00",
+     "temp": 32,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-30T14:00-08:00",
+     "temp": 29,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-30T15:00-08:00",
+     "temp": 29,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-30T16:00-08:00",
+     "temp": 28,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-30T17:00-08:00",
+     "temp": 28,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-30T18:00-08:00",
+     "temp": 28,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-30T19:00-08:00",
+     "temp": 28,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-30T20:00-08:00",
+     "temp": 28,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-30T21:00-08:00",
+     "temp": 28,
+     "chance": 100
+    },
+    {
+     "t": "2026-12-30T22:00-08:00",
+     "temp": 28,
+     "chance": 99
+    },
+    {
+     "t": "2026-12-30T23:00-08:00",
+     "temp": 28,
+     "chance": 99
+    },
+    {
+     "t": "2026-12-31T00:00-08:00",
+     "temp": 28,
+     "chance": 99
+    },
+    {
+     "t": "2026-12-31T01:00-08:00",
+     "temp": 28,
+     "chance": 99
+    },
+    {
+     "t": "2026-12-31T02:00-08:00",
+     "temp": 27,
+     "chance": 99
+    },
+    {
+     "t": "2026-12-31T03:00-08:00",
+     "temp": 27,
+     "chance": 99
+    },
+    {
+     "t": "2026-12-31T04:00-08:00",
+     "temp": 27,
+     "chance": 99
+    },
+    {
+     "t": "2026-12-31T05:00-08:00",
+     "temp": 27,
+     "chance": 99
+    },
+    {
+     "t": "2026-12-31T06:00-08:00",
+     "temp": 26,
+     "chance": 99
+    },
+    {
+     "t": "2026-12-31T07:00-08:00",
+     "temp": 26,
+     "chance": 99
+    },
+    {
+     "t": "2026-12-31T08:00-08:00",
+     "temp": 25,
+     "chance": 99
+    },
+    {
+     "t": "2026-12-31T09:00-08:00",
+     "temp": 25,
+     "chance": 99
+    },
+    {
+     "t": "2026-12-31T10:00-08:00",
+     "temp": 25,
+     "chance": 88
+    },
+    {
+     "t": "2026-12-31T11:00-08:00",
+     "temp": 26,
+     "chance": 88
+    },
+    {
+     "t": "2026-12-31T12:00-08:00",
+     "temp": 26,
+     "chance": 88
+    },
+    {
+     "t": "2026-12-31T13:00-08:00",
+     "temp": 27,
+     "chance": 88
+    },
+    {
+     "t": "2026-12-31T14:00-08:00",
+     "temp": 27,
+     "chance": 88
+    },
+    {
+     "t": "2026-12-31T15:00-08:00",
+     "temp": 26,
+     "chance": 88
+    },
+    {
+     "t": "2026-12-31T16:00-08:00",
+     "temp": 26,
+     "chance": 72
+    },
+    {
+     "t": "2026-12-31T17:00-08:00",
+     "temp": 26,
+     "chance": 72
+    },
+    {
+     "t": "2026-12-31T18:00-08:00",
+     "temp": 26,
+     "chance": 72
+    },
+    {
+     "t": "2026-12-31T19:00-08:00",
+     "temp": 26,
+     "chance": 72
+    },
+    {
+     "t": "2026-12-31T20:00-08:00",
+     "temp": 26,
+     "chance": 72
+    },
+    {
+     "t": "2026-12-31T21:00-08:00",
+     "temp": 25,
+     "chance": 72
+    },
+    {
+     "t": "2026-12-31T22:00-08:00",
+     "temp": 25,
+     "chance": 80
+    },
+    {
+     "t": "2026-12-31T23:00-08:00",
+     "temp": 25,
+     "chance": 80
+    },
+    {
+     "t": "2027-01-01T00:00-08:00",
+     "temp": 25,
+     "chance": 80
+    },
+    {
+     "t": "2027-01-01T01:00-08:00",
+     "temp": 25,
+     "chance": 80
+    },
+    {
+     "t": "2027-01-01T02:00-08:00",
+     "temp": 24,
+     "chance": 80
+    },
+    {
+     "t": "2027-01-01T03:00-08:00",
+     "temp": 24,
+     "chance": 80
+    },
+    {
+     "t": "2027-01-01T04:00-08:00",
+     "temp": 24,
+     "chance": 91
+    },
+    {
+     "t": "2027-01-01T05:00-08:00",
+     "temp": 24,
+     "chance": 91
+    },
+    {
+     "t": "2027-01-01T06:00-08:00",
+     "temp": 24,
+     "chance": 91
+    },
+    {
+     "t": "2027-01-01T07:00-08:00",
+     "temp": 25,
+     "chance": 91
+    },
+    {
+     "t": "2027-01-01T08:00-08:00",
+     "temp": 25,
+     "chance": 91
+    },
+    {
+     "t": "2027-01-01T09:00-08:00",
+     "temp": 25,
+     "chance": 91
+    },
+    {
+     "t": "2027-01-01T10:00-08:00",
+     "temp": 26,
+     "chance": 89
+    },
+    {
+     "t": "2027-01-01T11:00-08:00",
+     "temp": 27,
+     "chance": 89
+    },
+    {
+     "t": "2027-01-01T12:00-08:00",
+     "temp": 28,
+     "chance": 89
+    },
+    {
+     "t": "2027-01-01T13:00-08:00",
+     "temp": 29,
+     "chance": 89
+    },
+    {
+     "t": "2027-01-01T14:00-08:00",
+     "temp": 29,
+     "chance": 89
+    },
+    {
+     "t": "2027-01-01T15:00-08:00",
+     "temp": 29,
+     "chance": 89
+    },
+    {
+     "t": "2027-01-01T16:00-08:00",
+     "temp": 32,
+     "chance": 73
+    },
+    {
+     "t": "2027-01-01T17:00-08:00",
+     "temp": 31,
+     "chance": 73
+    },
+    {
+     "t": "2027-01-01T18:00-08:00",
+     "temp": 31,
+     "chance": 73
+    },
+    {
+     "t": "2027-01-01T19:00-08:00",
+     "temp": 30,
+     "chance": 73
+    },
+    {
+     "t": "2027-01-01T20:00-08:00",
+     "temp": 29,
+     "chance": 73
+    },
+    {
+     "t": "2027-01-01T21:00-08:00",
+     "temp": 29,
+     "chance": 73
+    },
+    {
+     "t": "2027-01-01T22:00-08:00",
+     "temp": 28,
+     "chance": 71
+    },
+    {
+     "t": "2027-01-01T23:00-08:00",
+     "temp": 28,
+     "chance": 71
+    },
+    {
+     "t": "2027-01-02T00:00-08:00",
+     "temp": 27,
+     "chance": 71
+    },
+    {
+     "t": "2027-01-02T01:00-08:00",
+     "temp": 27,
+     "chance": 71
+    },
+    {
+     "t": "2027-01-02T02:00-08:00",
+     "temp": 27,
+     "chance": 71
+    },
+    {
+     "t": "2027-01-02T03:00-08:00",
+     "temp": 27,
+     "chance": 71
+    },
+    {
+     "t": "2027-01-02T04:00-08:00",
+     "temp": 27,
+     "chance": 59
+    },
+    {
+     "t": "2027-01-02T05:00-08:00",
+     "temp": 27,
+     "chance": 59
+    },
+    {
+     "t": "2027-01-02T06:00-08:00",
+     "temp": 26,
+     "chance": 59
+    },
+    {
+     "t": "2027-01-02T07:00-08:00",
+     "temp": 26,
+     "chance": 59
+    },
+    {
+     "t": "2027-01-02T08:00-08:00",
+     "temp": 27,
+     "chance": 59
+    },
+    {
+     "t": "2027-01-02T09:00-08:00",
+     "temp": 28,
+     "chance": 59
+    },
+    {
+     "t": "2027-01-02T10:00-08:00",
+     "temp": 29,
+     "chance": 46
+    },
+    {
+     "t": "2027-01-02T11:00-08:00",
+     "temp": 30,
+     "chance": 46
+    },
+    {
+     "t": "2027-01-02T12:00-08:00",
+     "temp": 31,
+     "chance": 46
+    },
+    {
+     "t": "2027-01-02T13:00-08:00",
+     "temp": 32,
+     "chance": 46
+    },
+    {
+     "t": "2027-01-02T14:00-08:00",
+     "temp": 32,
+     "chance": 46
+    },
+    {
+     "t": "2027-01-02T15:00-08:00",
+     "temp": 31,
+     "chance": 46
+    },
+    {
+     "t": "2027-01-02T16:00-08:00",
+     "temp": 30,
+     "chance": 27
+    },
+    {
+     "t": "2027-01-02T17:00-08:00",
+     "temp": 29,
+     "chance": 27
+    },
+    {
+     "t": "2027-01-02T18:00-08:00",
+     "temp": 28,
+     "chance": 27
+    },
+    {
+     "t": "2027-01-02T19:00-08:00",
+     "temp": 27,
+     "chance": 27
+    },
+    {
+     "t": "2027-01-02T20:00-08:00",
+     "temp": 26,
+     "chance": 27
+    },
+    {
+     "t": "2027-01-02T21:00-08:00",
+     "temp": 26,
+     "chance": 27
+    },
+    {
+     "t": "2027-01-02T22:00-08:00",
+     "temp": 25,
+     "chance": 18
+    },
+    {
+     "t": "2027-01-02T23:00-08:00",
+     "temp": 25,
+     "chance": 18
+    },
+    {
+     "t": "2027-01-03T00:00-08:00",
+     "temp": 24,
+     "chance": 18
+    },
+    {
+     "t": "2027-01-03T01:00-08:00",
+     "temp": 24,
+     "chance": 18
+    },
+    {
+     "t": "2027-01-03T02:00-08:00",
+     "temp": 24,
+     "chance": 18
+    },
+    {
+     "t": "2027-01-03T03:00-08:00",
+     "temp": 24,
+     "chance": 18
+    },
+    {
+     "t": "2027-01-03T04:00-08:00",
+     "temp": 24,
+     "chance": 46
+    },
+    {
+     "t": "2027-01-03T05:00-08:00",
+     "temp": 24,
+     "chance": 46
+    },
+    {
+     "t": "2027-01-03T06:00-08:00",
+     "temp": 24,
+     "chance": 46
+    },
+    {
+     "t": "2027-01-03T07:00-08:00",
+     "temp": 25,
+     "chance": 46
+    },
+    {
+     "t": "2027-01-03T08:00-08:00",
+     "temp": 27,
+     "chance": 46
+    },
+    {
+     "t": "2027-01-03T09:00-08:00",
+     "temp": 29,
+     "chance": 46
+    },
+    {
+     "t": "2027-01-03T10:00-08:00",
+     "temp": 31,
+     "chance": 79
+    },
+    {
+     "t": "2027-01-03T11:00-08:00",
+     "temp": 33,
+     "chance": 79
+    },
+    {
+     "t": "2027-01-03T12:00-08:00",
+     "temp": 34,
+     "chance": 79
+    },
+    {
+     "t": "2027-01-03T13:00-08:00",
+     "temp": 34,
+     "chance": 79
+    },
+    {
+     "t": "2027-01-03T14:00-08:00",
+     "temp": 34,
+     "chance": 79
+    },
+    {
+     "t": "2027-01-03T15:00-08:00",
+     "temp": 33,
+     "chance": 79
+    },
+    {
+     "t": "2027-01-03T16:00-08:00",
+     "temp": 32,
+     "chance": 99
+    },
+    {
+     "t": "2027-01-03T17:00-08:00",
+     "temp": 31,
+     "chance": 99
+    },
+    {
+     "t": "2027-01-03T18:00-08:00",
+     "temp": 30,
+     "chance": 99
+    },
+    {
+     "t": "2027-01-03T19:00-08:00",
+     "temp": 29,
+     "chance": 99
+    },
+    {
+     "t": "2027-01-03T20:00-08:00",
+     "temp": 29,
+     "chance": 99
+    },
+    {
+     "t": "2027-01-03T21:00-08:00",
+     "temp": 29,
+     "chance": 99
+    },
+    {
+     "t": "2027-01-03T22:00-08:00",
+     "temp": 29,
+     "chance": 92
+    },
+    {
+     "t": "2027-01-03T23:00-08:00",
+     "temp": 28,
+     "chance": 92
+    },
+    {
+     "t": "2027-01-04T00:00-08:00",
+     "temp": 28,
+     "chance": 92
+    },
+    {
+     "t": "2027-01-04T01:00-08:00",
+     "temp": 27,
+     "chance": 92
+    },
+    {
+     "t": "2027-01-04T02:00-08:00",
+     "temp": 26,
+     "chance": 92
+    },
+    {
+     "t": "2027-01-04T03:00-08:00",
+     "temp": 26,
+     "chance": 92
+    },
+    {
+     "t": "2027-01-04T04:00-08:00",
+     "temp": 25,
+     "chance": 66
+    },
+    {
+     "t": "2027-01-04T05:00-08:00",
+     "temp": 24,
+     "chance": 66
+    },
+    {
+     "t": "2027-01-04T06:00-08:00",
+     "temp": 23,
+     "chance": 66
+    },
+    {
+     "t": "2027-01-04T07:00-08:00",
+     "temp": 23,
+     "chance": 66
+    },
+    {
+     "t": "2027-01-04T08:00-08:00",
+     "temp": 24,
+     "chance": 66
+    },
+    {
+     "t": "2027-01-04T09:00-08:00",
+     "temp": 26,
+     "chance": 66
+    },
+    {
+     "t": "2027-01-04T10:00-08:00",
+     "temp": 28,
+     "chance": 47
+    },
+    {
+     "t": "2027-01-04T11:00-08:00",
+     "temp": 30,
+     "chance": 47
+    },
+    {
+     "t": "2027-01-04T12:00-08:00",
+     "temp": 31,
+     "chance": 47
+    },
+    {
+     "t": "2027-01-04T13:00-08:00",
+     "temp": 32,
+     "chance": 47
+    },
+    {
+     "t": "2027-01-04T14:00-08:00",
+     "temp": 32,
+     "chance": 47
+    },
+    {
+     "t": "2027-01-04T15:00-08:00",
+     "temp": 31,
+     "chance": 47
+    },
+    {
+     "t": "2027-01-04T16:00-08:00",
+     "temp": 30,
+     "chance": 29
+    },
+    {
+     "t": "2027-01-04T17:00-08:00",
+     "temp": 28,
+     "chance": 29
+    },
+    {
+     "t": "2027-01-04T18:00-08:00",
+     "temp": 27,
+     "chance": 29
+    },
+    {
+     "t": "2027-01-04T19:00-08:00",
+     "temp": 25,
+     "chance": 29
+    },
+    {
+     "t": "2027-01-04T20:00-08:00",
+     "temp": 24,
+     "chance": 29
+    },
+    {
+     "t": "2027-01-04T21:00-08:00",
+     "temp": 24,
+     "chance": 29
+    },
+    {
+     "t": "2027-01-04T22:00-08:00",
+     "temp": 24,
+     "chance": 25
+    },
+    {
+     "t": "2027-01-04T23:00-08:00",
+     "temp": 23,
+     "chance": 25
+    },
+    {
+     "t": "2027-01-05T00:00-08:00",
+     "temp": 23,
+     "chance": 25
+    }
+   ],
+   "snow_blocks": [
+    {
+     "from": "2026-12-29T04:00-08:00",
+     "to": "2026-12-29T10:00-08:00",
+     "inches": 0.0
+    },
+    {
+     "from": "2026-12-29T10:00-08:00",
+     "to": "2026-12-29T16:00-08:00",
+     "inches": 1.5
+    },
+    {
+     "from": "2026-12-29T16:00-08:00",
+     "to": "2026-12-29T22:00-08:00",
+     "inches": 6.0
+    },
+    {
+     "from": "2026-12-29T22:00-08:00",
+     "to": "2026-12-30T04:00-08:00",
+     "inches": 9.6
+    },
+    {
+     "from": "2026-12-30T04:00-08:00",
+     "to": "2026-12-30T10:00-08:00",
+     "inches": 7.4
+    },
+    {
+     "from": "2026-12-30T10:00-08:00",
+     "to": "2026-12-30T16:00-08:00",
+     "inches": 6.3
+    },
+    {
+     "from": "2026-12-30T16:00-08:00",
+     "to": "2026-12-30T22:00-08:00",
+     "inches": 5.4
+    },
+    {
+     "from": "2026-12-30T22:00-08:00",
+     "to": "2026-12-31T04:00-08:00",
+     "inches": 4.1
+    },
+    {
+     "from": "2026-12-31T04:00-08:00",
+     "to": "2026-12-31T10:00-08:00",
+     "inches": 2.6
+    },
+    {
+     "from": "2026-12-31T10:00-08:00",
+     "to": "2026-12-31T16:00-08:00",
+     "inches": 1.5
+    },
+    {
+     "from": "2026-12-31T16:00-08:00",
+     "to": "2026-12-31T22:00-08:00",
+     "inches": 0.6
+    },
+    {
+     "from": "2026-12-31T22:00-08:00",
+     "to": "2027-01-01T04:00-08:00",
+     "inches": 1.0
+    },
+    {
+     "from": "2027-01-01T04:00-08:00",
+     "to": "2027-01-01T10:00-08:00",
+     "inches": 2.6
+    },
+    {
+     "from": "2027-01-01T10:00-08:00",
+     "to": "2027-01-01T16:00-08:00",
+     "inches": 1.5
+    },
+    {
+     "from": "2027-01-01T16:00-08:00",
+     "to": "2027-01-01T22:00-08:00",
+     "inches": 0.6
+    },
+    {
+     "from": "2027-01-01T22:00-08:00",
+     "to": "2027-01-02T04:00-08:00",
+     "inches": 0.6
+    },
+    {
+     "from": "2027-01-02T04:00-08:00",
+     "to": "2027-01-02T10:00-08:00",
+     "inches": 0.0
+    },
+    {
+     "from": "2027-01-02T10:00-08:00",
+     "to": "2027-01-02T16:00-08:00",
+     "inches": 0.0
+    },
+    {
+     "from": "2027-01-02T16:00-08:00",
+     "to": "2027-01-02T22:00-08:00",
+     "inches": 0.0
+    },
+    {
+     "from": "2027-01-02T22:00-08:00",
+     "to": "2027-01-03T04:00-08:00",
+     "inches": 0.0
+    },
+    {
+     "from": "2027-01-03T04:00-08:00",
+     "to": "2027-01-03T10:00-08:00",
+     "inches": 0.6
+    },
+    {
+     "from": "2027-01-03T10:00-08:00",
+     "to": "2027-01-03T16:00-08:00",
+     "inches": 3.0
+    },
+    {
+     "from": "2027-01-03T16:00-08:00",
+     "to": "2027-01-03T22:00-08:00",
+     "inches": 4.2
+    },
+    {
+     "from": "2027-01-03T22:00-08:00",
+     "to": "2027-01-04T04:00-08:00",
+     "inches": 4.8
+    },
+    {
+     "from": "2027-01-04T04:00-08:00",
+     "to": "2027-01-04T10:00-08:00",
+     "inches": 3.6
+    },
+    {
+     "from": "2027-01-04T10:00-08:00",
+     "to": "2027-01-04T16:00-08:00",
+     "inches": 1.2
+    },
+    {
+     "from": "2027-01-04T16:00-08:00",
+     "to": "2027-01-04T22:00-08:00",
+     "inches": 0.6
+    },
+    {
+     "from": "2027-01-04T22:00-08:00",
+     "to": "2027-01-05T04:00-08:00",
+     "inches": 0.0
+    },
+    {
+     "from": "2027-01-05T04:00-08:00",
+     "to": "2027-01-05T10:00-08:00",
+     "inches": 0.0
+    },
+    {
+     "from": "2027-01-05T10:00-08:00",
+     "to": "2027-01-05T16:00-08:00",
+     "inches": 0.0
+    }
+   ]
+  }
+ },
+ "current": {
+  "ok": true,
+  "checked": "2026-12-29T22:12:45+00:00",
+  "error": null,
+  "data": {
+   "as_of": "2026-12-29T21:33:00+00:00",
+   "temp": 25,
+   "feels_like": 12,
+   "wind_mph": 16,
+   "gust_mph": null
+  }
+ },
+ "alerts": {
+  "ok": true,
+  "checked": "2026-12-29T22:12:45+00:00",
+  "error": null,
+  "data": {
+   "alerts": [
+    {
+     "event": "Blizzard Warning",
+     "severity": "Extreme",
+     "ends": "2027-01-02T04:00:00-08:00",
+     "headline": "Blizzard Warning issued December 29 at 11:06AM PST until January 2 at 4:00AM PST by NWS Reno NV"
+    },
+    {
+     "event": "Avalanche Watch",
+     "severity": "Unknown",
+     "ends": "2026-12-30T05:00:00-08:00",
+     "headline": "Avalanche Watch issued December 28 at 3:20PM PST by NWS Reno NV"
+    }
+   ]
+  }
+ },
+ "roads": {
+  "ok": true,
+  "checked": "2026-12-29T22:12:45+00:00",
+  "error": null,
+  "data": {
+   "highway_89": {
+    "to_palisades": {
+     "status": "R-2",
+     "detail": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+     "closed": false,
+     "since": "2026-12-28T21:27:52"
+    },
+    "to_house": {
+     "status": "R-2",
+     "detail": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+     "closed": false,
+     "since": "2026-12-28T21:27:52"
+    }
+   },
+   "i80": {
+    "eastbound": {
+     "open": true,
+     "why": null,
+     "chains": "R-2"
+    },
+    "westbound": {
+     "open": true,
+     "why": null,
+     "chains": "R-2"
+    }
+   }
+  }
+ },
+ "avalanche": {
+  "ok": true,
+  "checked": "2026-12-29T22:12:45+00:00",
+  "error": null,
+  "data": {
+   "published": "2026-12-29T15:00:00+00:00",
+   "expires": "2026-12-30T12:00:00+00:00",
+   "author": "Andy Anderson",
+   "danger": {
+    "current": {
+     "above": {
+      "level": 3,
+      "name": "Considerable"
+     },
+     "near": {
+      "level": 3,
+      "name": "Considerable"
+     },
+     "below": {
+      "level": 3,
+      "name": "Considerable"
+     }
+    },
+    "tomorrow": {
+     "above": {
+      "level": 5,
+      "name": "Extreme"
+     },
+     "near": {
+      "level": 5,
+      "name": "Extreme"
+     },
+     "below": {
+      "level": 5,
+      "name": "Extreme"
+     }
+    }
+   },
+   "problems": [
+    {
+     "name": "Persistent Slab",
+     "likelihood": "likely",
+     "size": [
+      "2",
+      "3"
+     ],
+     "where": [
+      [
+       "northwest",
+       "near"
+      ],
+      [
+       "northwest",
+       "below"
+      ],
+      [
+       "north",
+       "below"
+      ],
+      [
+       "north",
+       "near"
+      ],
+      [
+       "northeast",
+       "near"
+      ],
+      [
+       "northeast",
+       "below"
+      ]
+     ]
+    },
+    {
+     "name": "Wind Slab",
+     "likelihood": "likely",
+     "size": [
+      "1",
+      "2.5"
+     ],
+     "where": [
+      [
+       "northwest",
+       "above"
+      ],
+      [
+       "northwest",
+       "near"
+      ],
+      [
+       "north",
+       "near"
+      ],
+      [
+       "north",
+       "above"
+      ],
+      [
+       "northeast",
+       "above"
+      ],
+      [
+       "northeast",
+       "near"
+      ],
+      [
+       "east",
+       "near"
+      ],
+      [
+       "east",
+       "above"
+      ],
+      [
+       "southeast",
+       "above"
+      ],
+      [
+       "southeast",
+       "near"
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "generated": "2026-12-29T22:12:45+00:00"
 }
