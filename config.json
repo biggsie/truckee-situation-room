@@ -84,5 +84,8 @@
   },
   "site": {
     "ask_url": "https://truckee-ask.brianbiggs.workers.dev"
+  },
+  "alibi": {
+    "menu_url": "https://alibialeworks.com/truckee-public-house/alibi-truckee-menu/"
   }
 }

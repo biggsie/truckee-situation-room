@@ -574,8 +574,36 @@ def collect_place(key, place, board, now, failed):
         run(here, "road", old40, old.get("road"), now, failed)
 
 
+# ---------------------------------------------------------------- Alibi tap list
+
+def parse_alibi(html):
+    """The "On Tap" section of Alibi Truckee's menu page: name, strength, a line about it."""
+    text = lambda s: re.sub(r"\s+", " ", htmllib.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
+    m = re.search(r"(?is)<h2[^>]*>\s*On Tap\s*</h2>(.*?)(?=<h2[^>]*>|$)", html)
+    if not m:
+        raise ValueError("No On Tap section on Alibi's menu page")
+    beers = []
+    for b in re.finditer(r"(?is)<h3[^>]*>(.*?)</h3>(.*?)(?=<h3[^>]*>|$)", m.group(1)):
+        name, rest = text(b.group(1)), b.group(2)
+        tags = [text(t) for t in re.findall(r"(?is)<li[^>]*>(.*?)</li>", rest)]
+        about = text(re.split(r"(?i)<ul", rest)[0])
+        abv = re.search(r"\((\d+(?:\.\d+)?)%\)", name) or re.search(r"\((\d+(?:\.\d+)?)%\)", about)
+        name = re.sub(r"\s*\(\d+(?:\.\d+)?%\)", "", name).strip()
+        if name:
+            beers.append({"name": name, "abv": float(abv.group(1)) if abv else None,
+                          "about": about[:160], "tags": [t for t in tags if t][:2]})
+    if len(beers) < 3:
+        raise ValueError(f"Found only {len(beers)} beers on Alibi's tap list")
+    return {"beers": beers, "source": CONFIG["alibi"]["menu_url"]}
+
+
+def alibi(old):
+    return parse_alibi(fetch(CONFIG["alibi"]["menu_url"]))
+
+
 SOURCES = {"lifts": lifts, "forecast": forecast, "current": current, "alerts": alerts, "roads": roads,
-           "avalanche": avalanche, "nws_discussion": nws_discussion, "opensnow": opensnow}
+           "avalanche": avalanche, "nws_discussion": nws_discussion, "opensnow": opensnow,
+           "alibi": alibi}
 
 
 def main():
