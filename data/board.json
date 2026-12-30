@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2026-12-30T17:50:00+00:00",
+  "checked": "2026-12-30T18:00:00+00:00",
   "error": null,
   "data": {
    "id": "2026-12-30T10:58:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2026-12-30T17:50:00+00:00",
+  "checked": "2026-12-30T18:00:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/wet-wednesday-morning-closed/",
@@ -24,7 +24,7 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2026-12-30T17:50:00+00:00",
+  "checked": "2026-12-30T18:00:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-30T09:44:27-0800",
@@ -274,7 +274,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2026-12-30T17:50:00+00:00",
+  "checked": "2026-12-30T18:00:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-30T03:30-08:00",
@@ -1651,20 +1651,20 @@
  },
  "current": {
   "ok": true,
-  "checked": "2026-12-30T17:50:00+00:00",
+  "checked": "2026-12-30T18:00:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-30T16:00+00:00",
    "temp": 32,
    "feels_like": 19,
-   "wind_mph": 25,
-   "gust_mph": 49,
+   "wind_mph": 23,
+   "gust_mph": 46,
    "source": "NWS point forecast"
   }
  },
  "alerts": {
   "ok": true,
-  "checked": "2026-12-30T17:50:00+00:00",
+  "checked": "2026-12-30T18:00:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1685,7 +1685,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2026-12-30T17:50:00+00:00",
+  "checked": "2026-12-30T18:00:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1718,7 +1718,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2026-12-30T17:50:00+00:00",
+  "checked": "2026-12-30T18:00:00+00:00",
   "error": null,
   "data": {
    "published": "2026-12-30T15:00:00+00:00",
@@ -1898,12 +1898,12 @@
    ]
   }
  },
- "generated": "2026-12-30T17:50:00+00:00",
+ "generated": "2026-12-30T18:00:00+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2026-12-30T17:50:00+00:00",
+    "checked": "2026-12-30T18:00:00+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -1914,7 +1914,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2026-12-30T17:50:00+00:00",
+    "checked": "2026-12-30T18:00:00+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-30T01:00-08:00",
@@ -3291,20 +3291,20 @@
    },
    "current": {
     "ok": true,
-    "checked": "2026-12-30T17:50:00+00:00",
+    "checked": "2026-12-30T18:00:00+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-30T16:00+00:00",
      "temp": 30,
-     "feels_like": 16,
-     "wind_mph": 29,
-     "gust_mph": 62,
+     "feels_like": 18,
+     "wind_mph": 21,
+     "gust_mph": 53,
      "source": "NWS point forecast"
     }
    },
    "alerts": {
     "ok": true,
-    "checked": "2026-12-30T17:50:00+00:00",
+    "checked": "2026-12-30T18:00:00+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3319,7 +3319,7 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2026-12-30T17:50:00+00:00",
+    "checked": "2026-12-30T18:00:00+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-30T06:05-08:00",
@@ -3408,7 +3408,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2026-12-30T17:50:00+00:00",
+    "checked": "2026-12-30T18:00:00+00:00",
     "error": null,
     "data": {
      "status": "Closed",
