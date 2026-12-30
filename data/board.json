@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2026-12-30T21:50:00+00:00",
+  "checked": "2026-12-30T22:00:01+00:00",
   "error": null,
   "data": {
    "id": "2026-12-30T20:47:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2026-12-30T21:50:00+00:00",
+  "checked": "2026-12-30T22:00:01+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/wet-wednesday-morning-closed/",
@@ -24,7 +24,7 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2026-12-30T21:50:00+00:00",
+  "checked": "2026-12-30T22:00:01+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-30T13:44:23-0800",
@@ -274,7 +274,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2026-12-30T21:50:00+00:00",
+  "checked": "2026-12-30T22:00:01+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-30T10:30-08:00",
@@ -1656,12 +1656,12 @@
  },
  "current": {
   "ok": true,
-  "checked": "2026-12-30T21:50:00+00:00",
+  "checked": "2026-12-30T22:00:01+00:00",
   "error": null,
   "data": {
-   "as_of": "2026-12-30T21:00+00:00",
-   "temp": 33,
-   "feels_like": 22,
+   "as_of": "2026-12-30T22:00+00:00",
+   "temp": 31,
+   "feels_like": 19,
    "wind_mph": 18,
    "gust_mph": 43,
    "source": "NWS point forecast"
@@ -1669,28 +1669,28 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2026-12-30T21:50:00+00:00",
+  "checked": "2026-12-30T22:00:01+00:00",
   "error": null,
   "data": {
    "alerts": [
+    {
+     "event": "Blizzard Warning",
+     "severity": "Extreme",
+     "ends": "2027-01-02T04:00:00-08:00",
+     "headline": "Blizzard Warning issued December 30 at 1:49PM PST until January 2 at 4:00AM PST by NWS Reno NV"
+    },
     {
      "event": "Avalanche Warning",
      "severity": "Unknown",
      "ends": "2026-12-31T07:00:00-08:00",
      "headline": "Avalanche Warning issued December 30 at 5:39AM PST by NWS Reno NV"
-    },
-    {
-     "event": "Blizzard Warning",
-     "severity": "Extreme",
-     "ends": "2027-01-02T04:00:00-08:00",
-     "headline": "Blizzard Warning issued December 29 at 11:06AM PST until January 2 at 4:00AM PST by NWS Reno NV"
     }
    ]
   }
  },
  "roads": {
   "ok": true,
-  "checked": "2026-12-30T21:50:00+00:00",
+  "checked": "2026-12-30T22:00:01+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1723,7 +1723,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2026-12-30T21:50:00+00:00",
+  "checked": "2026-12-30T22:00:01+00:00",
   "error": null,
   "data": {
    "published": "2026-12-30T15:00:00+00:00",
@@ -1903,12 +1903,12 @@
    ]
   }
  },
- "generated": "2026-12-30T21:50:00+00:00",
+ "generated": "2026-12-30T22:00:01+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2026-12-30T21:50:00+00:00",
+    "checked": "2026-12-30T22:00:01+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -1919,7 +1919,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2026-12-30T21:50:00+00:00",
+    "checked": "2026-12-30T22:00:01+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-30T13:02-08:00",
@@ -3290,12 +3290,12 @@
    },
    "current": {
     "ok": true,
-    "checked": "2026-12-30T21:50:00+00:00",
+    "checked": "2026-12-30T22:00:01+00:00",
     "error": null,
     "data": {
-     "as_of": "2026-12-30T21:00+00:00",
-     "temp": 29,
-     "feels_like": 17,
+     "as_of": "2026-12-30T22:00+00:00",
+     "temp": 27,
+     "feels_like": 14,
      "wind_mph": 18,
      "gust_mph": 52,
      "source": "NWS point forecast"
@@ -3303,7 +3303,7 @@
    },
    "alerts": {
     "ok": true,
-    "checked": "2026-12-30T21:50:00+00:00",
+    "checked": "2026-12-30T22:00:01+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3318,7 +3318,7 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2026-12-30T21:50:00+00:00",
+    "checked": "2026-12-30T22:00:01+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-30T06:05-08:00",
@@ -3407,7 +3407,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2026-12-30T21:50:00+00:00",
+    "checked": "2026-12-30T22:00:01+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3415,6 +3415,180 @@
      "detail": "Highway Currently Closed"
     }
    }
+  }
+ },
+ "alibi": {
+  "ok": true,
+  "checked": "2026-12-30T22:00:01+00:00",
+  "error": null,
+  "data": {
+   "beers": [
+    {
+     "name": "Flight of Four",
+     "abv": null,
+     "about": "Take a beer flight to a wonderful land! Flight of four 4oz pours. Seltzers, ciders + NAs included!",
+     "tags": [
+      "Fan Favorite"
+     ]
+    },
+    {
+     "name": "Pale Ale",
+     "abv": 5.0,
+     "about": "West Coast Pale Ale w/ Citra + Cascade. One of our core beers.",
+     "tags": [
+      "Cans Available To-Go"
+     ]
+    },
+    {
+     "name": "Kolsch",
+     "abv": 4.8,
+     "about": "German-Style Blonde Ale. One of our core beers.",
+     "tags": [
+      "Cans Available To-Go"
+     ]
+    },
+    {
+     "name": "IPA",
+     "abv": 6.2,
+     "about": "West Coast IPA w/ Mosaic, Strata + El Dorado. One of our core beers. AKA Alibi IPA",
+     "tags": [
+      "Cans Available To-Go"
+     ]
+    },
+    {
+     "name": "Chance of Clouds",
+     "abv": 6.2,
+     "about": "Hazy IPA w/ Mosaic, Azacca + Strata.",
+     "tags": [
+      "Cans Available To-Go"
+     ]
+    },
+    {
+     "name": "Flylow IPA",
+     "abv": 2.75,
+     "about": "Adventure-Strength IPA. Collab w/ Flylow Gear.",
+     "tags": [
+      "New"
+     ]
+    },
+    {
+     "name": "Lager",
+     "abv": 4.5,
+     "about": "Helles Style Lager. One of our core beers.",
+     "tags": [
+      "Cans Available To-Go"
+     ]
+    },
+    {
+     "name": "Snowflake IPA",
+     "abv": 6.6,
+     "about": "Collab IPA w/ Diamond Peak Ski Resort.",
+     "tags": []
+    },
+    {
+     "name": "Porter",
+     "abv": 5.0,
+     "about": "English/ American Style Porter. One of our core beers.",
+     "tags": [
+      "Cans Available To-Go"
+     ]
+    },
+    {
+     "name": "Local's Summer",
+     "abv": 6.7,
+     "about": "West Coast IPA w/ Talus, Comet + Blanc.",
+     "tags": [
+      "New"
+     ]
+    },
+    {
+     "name": "12th Anniversary Quadruple IPA",
+     "abv": 12.0,
+     "about": "The most outrageous beer we’ve ever made, special for our 12th birthday.",
+     "tags": []
+    },
+    {
+     "name": "Nocturno",
+     "abv": 5.4,
+     "about": "Mexican Amber Lager.",
+     "tags": []
+    },
+    {
+     "name": "Tropical Temptation",
+     "abv": 5.0,
+     "about": "Tropical Wheat.",
+     "tags": []
+    },
+    {
+     "name": "12th Anniversary Kellerbier",
+     "abv": 5.1,
+     "about": "Unfiltered Pilsner.",
+     "tags": []
+    },
+    {
+     "name": "Chance of Klaus",
+     "abv": 5.0,
+     "about": "Hefeweizen (German-style wheat beer).",
+     "tags": []
+    },
+    {
+     "name": "Bohemian Trail",
+     "abv": 5.0,
+     "about": "Czech Pale Lager on the Lukr faucet.",
+     "tags": []
+    },
+    {
+     "name": "Contradiction",
+     "abv": 6.0,
+     "about": "Golden Mocha Stout. Collab w/ Coffeebar Coffee!",
+     "tags": [
+      "Cans Available To-Go"
+     ]
+    },
+    {
+     "name": "Lone Eagle Legacy",
+     "abv": 5.0,
+     "about": "Tropical Blonde. Collab w/ Hyatt Lake Tahoe.",
+     "tags": []
+    },
+    {
+     "name": "Get Rad!",
+     "abv": 3.8,
+     "about": "Blood Orange Radler.",
+     "tags": []
+    },
+    {
+     "name": "Awkward Family Dinner",
+     "abv": 5.0,
+     "about": "Mr Tartacular’s Awkward Family Dinner (5%) Fruited Sour Cranberry / Orange / Cherry",
+     "tags": []
+    },
+    {
+     "name": "Festivus!",
+     "abv": 7.1,
+     "about": "Winter Red IPA (7.1%) Malty caramel / Dark fruit / Resinous pine",
+     "tags": []
+    },
+    {
+     "name": "Rotating Hard Seltzer",
+     "abv": null,
+     "about": "Rotating Brand, Flavors + ABV. Ask Your Server",
+     "tags": []
+    },
+    {
+     "name": "Rotating Hard Kombucha #24",
+     "abv": null,
+     "about": "Rotating Brand, Flavors + ABV. Ask Your Server.",
+     "tags": []
+    },
+    {
+     "name": "Radler",
+     "abv": 3.5,
+     "about": "1/2 Alibi Lager, 1/2 Alibi Lemon Soda",
+     "tags": []
+    }
+   ],
+   "source": "https://alibialeworks.com/truckee-public-house/alibi-truckee-menu/"
   }
  }
 }
