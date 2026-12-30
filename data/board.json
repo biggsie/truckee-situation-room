@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2026-12-30T16:10:00+00:00",
+  "checked": "2026-12-30T16:20:00+00:00",
   "error": null,
   "data": {
    "id": "2026-12-30T10:58:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2026-12-30T16:10:00+00:00",
+  "checked": "2026-12-30T16:20:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/4-inches-gets-us-started/",
@@ -24,10 +24,10 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2026-12-30T16:10:00+00:00",
+  "checked": "2026-12-30T16:20:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2026-12-30T07:59:24-0800",
+   "as_of": "2026-12-30T08:14:22-0800",
    "showing": "plan",
    "lifts": [
     {
@@ -274,7 +274,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2026-12-30T16:10:00+00:00",
+  "checked": "2026-12-30T16:20:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-30T03:30-08:00",
@@ -285,6 +285,8 @@
      "low": 25,
      "chance": 100,
      "snow_in": 21.8,
+     "wind_mph": 25,
+     "gust_mph": 49,
      "day": {
       "weather": [
        {
@@ -317,6 +319,8 @@
      "low": 21,
      "chance": 100,
      "snow_in": 8.4,
+     "wind_mph": 17,
+     "gust_mph": 39,
      "day": {
       "weather": [
        {
@@ -344,6 +348,8 @@
      "low": 22,
      "chance": 90,
      "snow_in": 3.6,
+     "wind_mph": 5,
+     "gust_mph": 13,
      "day": {
       "weather": [
        {
@@ -371,6 +377,8 @@
      "low": 22,
      "chance": 60,
      "snow_in": 0.0,
+     "wind_mph": 10,
+     "gust_mph": 25,
      "day": {
       "weather": [
        {
@@ -398,6 +406,8 @@
      "low": 22,
      "chance": 99,
      "snow_in": 11.4,
+     "wind_mph": 21,
+     "gust_mph": 49,
      "day": {
       "weather": [
        {
@@ -425,6 +435,8 @@
      "low": 22,
      "chance": 63,
      "snow_in": 0.6,
+     "wind_mph": 15,
+     "gust_mph": 36,
      "day": {
       "weather": [
        {
@@ -452,6 +464,8 @@
      "low": 28,
      "chance": 45,
      "snow_in": 0.0,
+     "wind_mph": 5,
+     "gust_mph": 14,
      "day": {
       "weather": [
        {
@@ -1482,7 +1496,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2026-12-30T16:10:00+00:00",
+  "checked": "2026-12-30T16:20:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-30T16:00+00:00",
@@ -1495,7 +1509,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2026-12-30T16:10:00+00:00",
+  "checked": "2026-12-30T16:20:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1516,7 +1530,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2026-12-30T16:10:00+00:00",
+  "checked": "2026-12-30T16:20:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1549,7 +1563,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2026-12-30T16:10:00+00:00",
+  "checked": "2026-12-30T16:20:00+00:00",
   "error": null,
   "data": {
    "published": "2026-12-30T15:00:00+00:00",
@@ -1729,5 +1743,5 @@
    ]
   }
  },
- "generated": "2026-12-30T16:10:00+00:00"
+ "generated": "2026-12-30T16:20:00+00:00"
 }
