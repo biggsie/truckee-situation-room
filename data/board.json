@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2026-12-30T00:10:00+00:00",
+  "checked": "2026-12-30T00:20:00+00:00",
   "error": null,
   "data": {
    "id": "2026-12-29T20:48:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2026-12-30T00:10:00+00:00",
+  "checked": "2026-12-30T00:20:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/4-inches-gets-us-started/",
@@ -24,75 +24,12 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2026-12-30T00:10:00+00:00",
+  "checked": "2026-12-30T00:20:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2026-12-29T15:59:19-0800",
+   "as_of": "2026-12-29T16:14:23-0800",
    "showing": "plan",
    "lifts": [
-    {
-     "id": "ahsoka",
-     "name": "Ahsoka",
-     "side": "palisades",
-     "status": "Scheduled",
-     "state": "planned"
-    },
-    {
-     "id": "far-east-express",
-     "name": "Far East",
-     "side": "palisades",
-     "status": "Scheduled",
-     "state": "planned"
-    },
-    {
-     "id": "first-venture",
-     "name": "First Venture",
-     "side": "palisades",
-     "status": "Scheduled",
-     "state": "planned"
-    },
-    {
-     "id": "red-dog",
-     "name": "Red Dog",
-     "side": "palisades",
-     "status": "Scheduled",
-     "state": "planned"
-    },
-    {
-     "id": "resort-chair",
-     "name": "Resort Chair",
-     "side": "palisades",
-     "status": "Scheduled",
-     "state": "planned"
-    },
-    {
-     "id": "exhibition",
-     "name": "Exhibition",
-     "side": "palisades",
-     "status": "Scheduled",
-     "state": "planned"
-    },
-    {
-     "id": "meadow",
-     "name": "Meadow",
-     "side": "alpine",
-     "status": "Scheduled",
-     "state": "planned"
-    },
-    {
-     "id": "subway",
-     "name": "Subway",
-     "side": "alpine",
-     "status": "Scheduled",
-     "state": "planned"
-    },
-    {
-     "id": "treeline-cirque",
-     "name": "Treeline Cirque",
-     "side": "alpine",
-     "status": "Scheduled",
-     "state": "planned"
-    },
     {
      "id": "headwall-express",
      "name": "Headwall",
@@ -185,8 +122,50 @@
      "state": "closed"
     },
     {
+     "id": "ahsoka",
+     "name": "Ahsoka",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "far-east-express",
+     "name": "Far East",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "first-venture",
+     "name": "First Venture",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "red-dog",
+     "name": "Red Dog",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "resort-chair",
+     "name": "Resort Chair",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
      "id": "base-to-base-gondola-to-alpine",
      "name": "Base to Base",
+     "side": "palisades",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "exhibition",
+     "name": "Exhibition",
      "side": "palisades",
      "status": "Closed",
      "state": "closed"
@@ -255,8 +234,29 @@
      "state": "closed"
     },
     {
+     "id": "meadow",
+     "name": "Meadow",
+     "side": "alpine",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
      "id": "scott",
      "name": "Scott",
+     "side": "alpine",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "subway",
+     "name": "Subway",
+     "side": "alpine",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "treeline-cirque",
+     "name": "Treeline Cirque",
      "side": "alpine",
      "status": "Closed",
      "state": "closed"
@@ -424,10 +424,10 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2026-12-30T00:10:00+00:00",
+  "checked": "2026-12-30T00:20:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2026-12-29T10:30-08:00",
+   "as_of": "2026-12-29T15:30-08:00",
    "days": [
     {
      "date": "2026-12-29",
@@ -1458,7 +1458,7 @@
    ],
    "snow_blocks": [
     {
-     "from": "2026-12-29T04:00-08:00",
+     "from": "2026-12-29T09:00-08:00",
      "to": "2026-12-29T10:00-08:00",
      "inches": 0.0
     },
@@ -1612,7 +1612,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2026-12-30T00:10:00+00:00",
+  "checked": "2026-12-30T00:20:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-30T00:00+00:00",
@@ -1625,7 +1625,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2026-12-30T00:10:00+00:00",
+  "checked": "2026-12-30T00:20:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1646,7 +1646,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2026-12-30T00:10:00+00:00",
+  "checked": "2026-12-30T00:20:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1679,7 +1679,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2026-12-30T00:10:00+00:00",
+  "checked": "2026-12-30T00:20:00+00:00",
   "error": null,
   "data": {
    "published": "2026-12-29T15:00:00+00:00",
@@ -1803,5 +1803,5 @@
    ]
   }
  },
- "generated": "2026-12-30T00:10:00+00:00"
+ "generated": "2026-12-30T00:20:00+00:00"
 }
