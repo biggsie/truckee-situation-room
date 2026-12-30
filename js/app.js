@@ -37,6 +37,7 @@ function alerts(a) {
   $('alert').classList.toggle('on', list.length > 0);
   if (!a?.data) { $('alert').innerHTML = '<div class="small">Weather alerts unavailable</div>'; return; }
   const [one, ...rest] = list, names = [...new Set(rest.map((x) => x.event))].filter((n) => n !== one.event);
+  $('alert').classList.toggle('long', !!one && `${one.event} until ${until(one.ends ?? '')}`.length > 30);
   $('alert').innerHTML = one ? `<div class="big">${esc(one.event)}${one.ends ? ` until ${until(one.ends)}` : ''}</div>${names.length ? `<div class="small">Also: ${esc(names.join(', '))}</div>` : ''}` : '<div class="big">No weather alerts</div>';
 }
 const CHAINS = { 'R-0': 'No chains needed', 'R-1': 'Snow tires OK', 'R-1 MODIFIED': 'Chains for trailers', 'R-2': '4WD with snow tires OK', 'R-3': 'Chains on every car', ESC: 'CHP escort', VM: 'Metering cars', W: 'Snow on the road' };

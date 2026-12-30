@@ -1,4 +1,4 @@
-import { $, esc, parse, stamp, weekday } from './util.js';
+import { $, esc, parse, ago, weekday } from './util.js';
 const ASPECTS = ['north', 'northeast', 'east', 'southeast', 'south', 'southwest', 'west', 'northwest'];
 const BANDS = [['above', 'Above treeline'], ['near', 'Near treeline'], ['below', 'Below treeline']];
 const FILL = { 1: '#50B848', 2: '#FFF200', 3: '#F7941E', 4: '#D5161D', 5: '#17181A' };
@@ -20,7 +20,7 @@ export function avalanche(entry, src) {
   const d = entry?.data;
   if (!d) { $('av').innerHTML = '<p class="none">No forecast right now</p>'; return; }
   const expired = Date.now() > parse(d.expires).getTime() + 3600e3 * 4;
-  src('av-src', entry, `Sierra Avalanche Center, ${stamp(d.published)}`, 180);
+  src('av-src', entry, `Sierra Avalanche Center, ${ago(d.published)}`, 180);
   const cell = (day, band) => { const r = d.danger[day]?.[band] ?? {}; return `<td><span class="lvl l${r.level > 0 ? r.level : 0}">${r.level > 0 ? `${r.level} ${r.name}` : 'No rating'}</span></td>`; };
   const day = parse(d.published), next = new Date(day.getTime() + 864e5);
   $('av').innerHTML = `<table><thead><tr><th></th><th scope="col">${expired ? weekday(day) : 'Today'}</th><th scope="col">${weekday(next)}</th></tr></thead><tbody>${BANDS.map(([b, n]) => `<tr><th scope="row">${n}</th>${cell('current', b)}${cell('tomorrow', b)}</tr>`).join('')}</tbody></table>`
