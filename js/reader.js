@@ -64,7 +64,7 @@ const SOURCES = {
   alibi: { title: 'Alibi Truckee, on tap', async fill(board) {
     const e = board().alibi, d = e?.data;
     if (!d?.beers?.length) return { when: '', html: missing };
-    const items = d.beers.map((b) => `<li><b>${esc(b.name)}</b>${b.abv != null ? ` <span class="abv">${b.abv}%</span>` : ''}${b.tags.map((t) => `<span class="tag">${esc(t)}</span>`).join('')}<br>${esc(b.about)}</li>`).join('');
+    const items = d.beers.map((b) => `<li><b>${esc(b.name)}</b>${b.abv != null ? ` <span class="abv">${b.abv}%</span>` : ''}${b.tags.map((t) => `<span class="chip">${esc(t)}</span>`).join('')}<br>${esc(b.about)}</li>`).join('');
     return { when: `Alibi Ale Works menu, checked ${ago(e.checked)}`, html: `<ul class="tap">${items}</ul><p><a href="${esc(d.source)}" target="_blank" rel="noopener">Open Alibi's full menu</a></p>` };
   } },
   opensnow: { title: 'OpenSnow', wide: true, async fill(board) {

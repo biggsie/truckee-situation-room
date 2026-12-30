@@ -20,7 +20,7 @@ button{font:inherit;color:inherit}
 .place svg{flex:none;color:var(--dim)}
 .mug{flex:none;width:38px;height:38px;padding:0;border:0;border-radius:12px;background:#EDF1F3;color:var(--ink);display:grid;place-items:center;cursor:pointer}
 .now{gap:10px}
-.afd .tap li{margin-bottom:10px}.afd .tap b{font-weight:800}.afd .tap .abv{font-weight:700;color:var(--dim)}.afd .tap .tag{display:inline-block;margin-left:6px;padding:0 7px;border-radius:6px;background:#EDF1F3;font-size:14px;line-height:22px;font-weight:700;color:var(--dim)}
+.afd .tap li{margin-bottom:10px}.afd .tap b{font-weight:800}.afd .tap .abv{font-weight:700;color:var(--dim)}.afd .tap .chip{display:inline-block;margin-left:6px;padding:0 7px;border-radius:6px;background:#EDF1F3;font-size:14px;line-height:22px;font-weight:700;color:var(--dim)}
 .ask{flex:none;height:36px;padding:0 13px;border:0;border-radius:12px;background:var(--ink);color:#fff;font-size:15px;font-weight:800}
 .alert{left:418px;top:14px;width:340px;height:52px;padding:0 16px;display:flex;flex-direction:column;justify-content:center;white-space:nowrap}
 .alert.on{background:#FF8A4C}
