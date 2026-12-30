@@ -2,7 +2,7 @@
 import { $, esc, stamp } from './util.js';
 
 const NAMES = { 'REV WATCHES/WARNINGS/ADVISORIES': 'Watches, warnings and advisories' };
-const heading = (s) => NAMES[s.trim()] ?? s.trim().charAt(0) + s.trim().slice(1).toLowerCase();
+const heading = (s) => NAMES[s.trim().toUpperCase()] ?? s.trim().charAt(0) + s.trim().slice(1).toLowerCase();
 
 /** The discussion's plain text, reflowed into headings, paragraphs and bullet lists. */
 export function format(text) {
