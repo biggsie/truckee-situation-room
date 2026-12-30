@@ -499,7 +499,11 @@ def parse_sugarbowl(html, old=None, now=None):
             lifts.append({"id": name, "name": short_name(name), "side": "judah" if name in sb["judah"] else "village",
                           "status": status, "state": SB_STATES.get(status.lower(), "closed")})
     if len(lifts) < len(names) / 2:
-        raise ValueError(f"Found only {len(lifts)} of {len(names)} Sugar Bowl lifts on the page")
+        title = re.search(r"(?is)<title>(.*?)</title>", html)
+        i = text.find("Jerome")
+        raise ValueError(f"Found {len(lifts)} of {len(names)} Sugar Bowl lifts. Page {len(html)} chars, "
+                         f"title {title.group(1).strip()[:40] if title else None!r}, status section {start >= 0}, "
+                         f"near Jerome: {text[i:i + 60] if i >= 0 else None!r}")
     stamp = (now or datetime.now(TZ)).isoformat(timespec="minutes")
     before = {x["id"]: x["state"] for x in old.get("lifts", [])}
     same_day = old.get("as_of", "")[:10] == as_of.date().isoformat()
@@ -531,7 +535,7 @@ def run(container, name, get, old_entry, now, failed):
         container[name] = {"ok": True, "checked": now, "error": None, "data": get(old.get("data"))}
     except Exception as e:
         failed.append(name)
-        container[name] = {"ok": False, "checked": old.get("checked"), "error": f"{type(e).__name__}: {e}"[:200],
+        container[name] = {"ok": False, "checked": old.get("checked"), "error": f"{type(e).__name__}: {e}"[:400],
                            "data": old.get("data")}
     print(f"{name:15} {'ok' if container[name]['ok'] else container[name]['error']}")
 
