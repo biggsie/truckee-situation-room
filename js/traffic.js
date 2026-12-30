@@ -1,7 +1,7 @@
-// Two small Google maps, one for each direction. The key and the house address live
-// only on this device, and Google's answers are drawn and then dropped, never saved.
-import { $, store, local, time } from './util.js';
-const PALISADES = 'Palisades Tahoe, 1960 Olympic Valley Rd, Olympic Valley, CA 96146';
+// Two small Google maps, one for each direction, between this place and its resort. The key
+// lives only on this device, and Google's answers are drawn and then dropped, never saved.
+import { $, store, local, time, ago } from './util.js';
+import { HERE } from './places.js';
 const COLOR = { NORMAL: '#1E9E57', SLOW: '#F4B400', TRAFFIC_JAM: '#D93025' };
 const STYLE = [{ featureType: 'poi', stylers: [{ visibility: 'off' }] }, { featureType: 'transit', stylers: [{ visibility: 'off' }] }, { featureType: 'administrative.neighborhood', stylers: [{ visibility: 'off' }] }];
 const cards = [...document.querySelectorAll('.traffic')], maps = {};
@@ -25,10 +25,16 @@ function google_() {
   });
   return loading;
 }
+const checked = {}; // way -> { at, delay } from the last good update
 function say(card, mins, sub) {
   card.querySelector('.mins').innerHTML = mins === '--' ? '&ndash;' : `${mins}<small>min</small>`;
   card.querySelector('.sub').textContent = sub;
 }
+/** "No delays, 4M ago": how old each drive time is, kept current every minute. */
+function ages() {
+  for (const c of cards) { const k = checked[c.dataset.way]; if (k) c.querySelector('.sub').textContent = `${k.delay}, ${ago(k.at)}`; }
+}
+setInterval(ages, 60e3);
 function prompt(card, text, act) {
   const b = document.createElement('button');
   b.type = 'button'; b.textContent = text; b.onclick = act;
@@ -37,7 +43,7 @@ function prompt(card, text, act) {
 async function draw(card) {
   const way = card.dataset.way, host = card.querySelector('.map'), gm = await google_();
   const [{ Map, Polyline }, { Route }] = await Promise.all([gm.importLibrary('maps'), gm.importLibrary('routes')]);
-  const ends = [settings().home, PALISADES];
+  const ends = [HERE.from, HERE.to];
   if (way === 'back') ends.reverse();
   count();
   const { routes } = await Route.computeRoutes({
@@ -57,12 +63,13 @@ async function draw(card) {
   for (const p of parts) m.lines.push(new Polyline({ map: m.map, path: p.path, strokeColor: COLOR[p.speed] ?? COLOR.NORMAL, strokeWeight: 6, zIndex: p.speed === 'TRAFFIC_JAM' ? 4 : p.speed === 'SLOW' ? 3 : 2 }));
   m.map.fitBounds(r.viewport, 14);
   const mins = Math.round(r.durationMillis / 60000), extra = mins - Math.round(r.staticDurationMillis / 60000);
-  say(card, mins, extra >= 3 ? `${extra} min of traffic` : 'No delays');
-  trafficNow[way === 'out' ? 'house_to_palisades' : 'palisades_to_house'] = { minutes: mins, minutes_without_traffic: mins - extra, checked: time(new Date()) };
+  checked[way] = { at: new Date().toISOString(), delay: extra >= 3 ? `+${extra} min` : 'No delays' };
+  say(card, mins, `${checked[way].delay}, Now`);
+  trafficNow[way === 'out' ? `${HERE.name} to ${HERE.resort}` : `${HERE.resort} to ${HERE.name}`] = { minutes: mins, minutes_without_traffic: mins - extra, checked: time(new Date()) };
 }
 export async function traffic(force = false) {
   const s = settings(), h = local().hour, touched = store.get('touched', 0);
-  if (!s.maps || !s.home) { cards.forEach((c) => { say(c, '--', 'Needs setup'); prompt(c, 'Add your Google key and address', openSettings); }); return; }
+  if (!s.maps) { cards.forEach((c) => { say(c, '--', 'Needs setup'); prompt(c, 'Add your Google Maps key', openSettings); }); return; }
   const busy = (h >= 6 && h < 10) || (h >= 14 && h < 18), every = busy ? 10 : 30;
   if (!force) {
     if (document.hidden || h < 6 || h >= 20 || Date.now() - last < every * 60e3 - 15e3) return;

@@ -7,47 +7,56 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Truckee">
+<meta name="apple-mobile-web-app-title" content="Truckee" id="app-title">
 <meta name="robots" content="noindex">
-<link rel="manifest" href="manifest.webmanifest">
+<link rel="manifest" href="manifest.webmanifest" id="manifest">
 <link rel="icon" href="icon.svg">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" href="css/board.css">
 </head>
 <body>
 <main id="board">
-  <section class="box now" aria-label="Time and temperature">
+  <section class="box now" aria-label="Time, place and temperature">
     <div class="clock" id="clock"></div>
-    <div class="nowtext"><div class="strong" id="today"></div><div id="outside"></div></div>
+    <div class="nowtext"><button class="place" id="place" type="button" aria-haspopup="dialog"><span id="place-name"></span><svg aria-hidden="true" width="12" height="8" viewBox="0 0 12 8"><path d="M1.5 1.5 6 6l4.5-4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div id="outside"></div></div>
     <button class="ask" id="ask-open" type="button">Ask</button>
   </section>
   <section class="box alert" id="alert" aria-label="Weather alerts"></section>
   <section class="box road89" id="road89" aria-label="Highway 89"></section>
   <section class="box i80" id="i80" aria-label="Interstate 80"></section>
 
-  <section class="box traffic out" data-way="out"><div class="tophalf"><h2>To Palisades</h2><div class="mins"></div><div class="sub"></div></div><div class="map"></div></section>
-  <section class="box traffic back" data-way="back"><div class="tophalf"><h2>Back to house</h2><div class="mins"></div><div class="sub"></div></div><div class="map"></div></section>
+  <section class="box traffic out" data-way="out"><div class="tophalf"><h2></h2><div class="mins"></div><div class="sub"></div></div><div class="map"></div></section>
+  <section class="box traffic back" data-way="back"><div class="tophalf"><h2>Back home</h2><div class="mins"></div><div class="sub"></div></div><div class="map"></div></section>
 
-  <section class="box avalanche"><header><h2>Avalanche danger</h2><span class="src" id="av-src"></span></header><div id="av"></div></section>
+  <section class="box avalanche" role="button" tabindex="0" data-reader="avalanche" aria-label="Avalanche danger. Opens the full avalanche forecast."><header><h2>Avalanche danger</h2><span class="src" id="av-src"></span></header><div id="av"></div></section>
   <section class="box lifts"><header><h2>Lift status</h2><span class="src" id="lift-src"></span></header><div class="liftcols" id="lifts"></div></section>
   <section class="box forecast"><header><h2>Daily forecast</h2><span class="src"><i class="key snow"></i>Chance of snow <i class="key temp"></i>Temperature <i class="key wind"></i>Wind <span id="fc-src" class="gap"></span></span></header><div class="days" id="days"></div><div id="chart"></div></section>
-  <section class="box opensnow"><header><h2>OpenSnow</h2><span class="src" id="os-src"></span></header><p id="os"></p></section>
-  <section class="box nws" role="button" tabindex="0" aria-label="National Weather Service. Opens the full forecast discussion."><header><h2>National Weather Service</h2><span class="src" id="nws-src"></span></header><p id="nws"></p></section>
+  <section class="box opensnow" role="button" tabindex="0" data-reader="opensnow" aria-label="OpenSnow. Opens the full post."><header><h2>OpenSnow</h2><span class="src" id="os-src"></span></header><p id="os"></p></section>
+  <section class="box nws" role="button" tabindex="0" data-reader="nws" aria-label="National Weather Service. Opens the full forecast discussion."><header><h2>National Weather Service</h2><span class="src" id="nws-src"></span></header><p id="nws"></p></section>
   <button class="box radar" id="radar" type="button" aria-label="Radar. Opens a larger view."><div class="scope"></div><span class="tag"><b>Radar</b> <span class="when"></span></span></button>
 </main>
 
 <dialog id="radar-big" aria-label="Radar"><div class="scope"></div><span class="tag"><b>Radar</b> <span class="when"></span></span><button type="button" class="close">Close</button></dialog>
 
-<dialog id="nws-big" aria-label="Forecast discussion">
-  <div class="bar"><div><h2>Forecast discussion</h2><div class="when" id="nws-when">National Weather Service</div></div><button type="button" class="close">Close</button></div>
-  <div class="afd" id="nws-text"></div>
+<dialog id="reader" aria-labelledby="reader-title">
+  <div class="bar"><div><h2 id="reader-title"></h2><div class="when" id="reader-when"></div></div><button type="button" class="close">Close</button></div>
+  <div class="afd" id="reader-text"></div>
+</dialog>
+
+<dialog id="picker" aria-label="Choose a place">
+  <h2>Show the board for</h2>
+  <div class="choices">
+    <button type="button" data-loc="tahoe-donner"><b>Tahoe Donner</b><span>Palisades and Alpine</span></button>
+    <button type="button" data-loc="serene-lakes"><b>Serene Lakes</b><span>Sugar Bowl</span></button>
+  </div>
+  <p class="note">To make a place this device's default, choose it, then add the page to the Home Screen from the Share menu.</p>
+  <div class="row"><button type="button" class="close plain">Cancel</button></div>
 </dialog>
 
 <dialog id="settings" aria-label="Settings">
   <form method="dialog" id="settings-form">
     <h2>Board settings</h2>
     <p>These stay on this iPad. They are never sent to GitHub or shown to anyone else who opens the page.</p>
-    <label>House address <input name="home" autocomplete="off" placeholder="Street, town, state"></label>
     <label>Google Maps key, for the traffic maps <input name="maps" autocomplete="off" type="password"></label>
     <label>Claude API key, for Ask <input name="claude" autocomplete="off" type="password"></label>
     <label>Traffic checks a month before it stops <input name="cap" type="number" min="0" step="100" inputmode="numeric"></label>

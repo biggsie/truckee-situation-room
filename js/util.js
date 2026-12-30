@@ -29,3 +29,11 @@ export const store = {
   get(k, or) { try { return JSON.parse(localStorage.getItem('sr.' + k)) ?? or; } catch { return or; } },
   set(k, v) { try { localStorage.setItem('sr.' + k, JSON.stringify(v)); } catch { /* storage off */ } },
 };
+/** How old a reading is: "Now", "23M ago", "3H ago", "2D ago". */
+export function ago(s) {
+  const m = Math.floor((Date.now() - parse(s).getTime()) / 60e3);
+  if (!(m >= 1)) return 'Now';
+  if (m < 60) return `${m}M ago`;
+  const h = Math.floor(m / 60);
+  return h < 48 ? `${h}H ago` : `${Math.floor(h / 24)}D ago`;
+}

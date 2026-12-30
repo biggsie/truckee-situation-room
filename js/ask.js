@@ -1,6 +1,7 @@
 // Ask Claude about what is on the board, by typing or talking, and hear the answer.
 import { $, store, esc, local, time, longDay } from './util.js';
 import { trafficNow } from './traffic.js';
+import { HERE } from './places.js';
 const MODEL = 'claude-sonnet-5-6';
 const RULES = `You answer questions for a family standing at a kitchen display in their house near Truckee and Palisades Tahoe. Your answer is read aloud.
 - One to four short spoken sentences. No lists, headings, links or symbols. Say numbers the way a person would.
@@ -19,7 +20,7 @@ function context() {
   const f = b.forecast?.data;
   if (f) { delete f.snow_blocks; f.hourly = f.hourly?.filter((_, i) => i % 3 === 0); }
   const now = new Date();
-  return `Time now: ${longDay(now)}, ${time(now)} (${local(now).date}).\nDriving times: ${JSON.stringify(trafficNow)}\nBoard: ${JSON.stringify(b)}`;
+  return `Time now: ${longDay(now)}, ${time(now)} (${local(now).date}).\nPlace the board is showing: ${HERE.name}, with ${HERE.resort} as its resort. Lifts, forecast, roads and driving times below are for this place.\nDriving times: ${JSON.stringify(trafficNow)}\nBoard: ${JSON.stringify(b)}`;
 }
 function pickVoice() {
   const all = speechSynthesis.getVoices().filter((v) => v.lang.startsWith('en'));

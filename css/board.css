@@ -13,13 +13,15 @@ button{font:inherit;color:inherit}
 .old{color:#A6261C;font-weight:800}
 .none{font-size:14.5px;font-weight:600;color:var(--dim)}
 
-.now{left:14px;top:14px;width:340px;height:52px;padding:0 10px 0 16px;display:flex;align-items:center;gap:12px}
+.now{left:14px;top:14px;width:392px;height:52px;padding:0 10px 0 16px;display:flex;align-items:center;gap:14px}
 .clock{font-size:33px;line-height:38px;font-weight:800;letter-spacing:-1px;white-space:nowrap;font-variant-numeric:tabular-nums}
-.nowtext{flex:1;min-width:0;font-size:13px;line-height:16px;font-weight:600;white-space:nowrap}
+.nowtext{flex:1;min-width:0;font-size:13px;line-height:16px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.place{display:flex;align-items:center;gap:6px;margin:0 0 1px;padding:0;border:0;background:none;font-size:17px;line-height:21px;font-weight:800;cursor:pointer}
+.place svg{flex:none;color:var(--dim)}
 .ask{flex:none;height:36px;padding:0 13px;border:0;border-radius:12px;background:var(--ink);color:#fff;font-size:15px;font-weight:800}
-.alert{left:366px;top:14px;width:392px;height:52px;padding:0 16px;display:flex;flex-direction:column;justify-content:center;white-space:nowrap}
+.alert{left:418px;top:14px;width:340px;height:52px;padding:0 16px;display:flex;flex-direction:column;justify-content:center;white-space:nowrap}
 .alert.on{background:#FF8A4C}
-.alert .big{font-size:19px;line-height:22px;font-weight:800;overflow:hidden;text-overflow:ellipsis}
+.alert .big{font-size:18px;line-height:22px;font-weight:800;overflow:hidden;text-overflow:ellipsis}
 .alert .small{font-size:14px;line-height:17px;font-weight:600;overflow:hidden;text-overflow:ellipsis}
 .road89,.i80{top:14px;height:52px;width:192px;padding:0 14px;display:flex;flex-direction:column;justify-content:center;background:var(--night);color:#fff;font-size:14px;line-height:18px;font-weight:600;white-space:nowrap}
 .road89{left:770px}.i80{left:974px}
@@ -84,7 +86,7 @@ button{font:inherit;color:inherit}
 .opensnow .src{color:#2C4C5C}.nws .src{color:#36564B}
 .opensnow p,.nws p{margin:4px 0 0;font-size:15px;line-height:20px;font-weight:500;text-wrap:pretty;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
 .opensnow p b,.nws p b{font-weight:800}
-.nws{cursor:pointer}.nws:active{filter:brightness(.95)}
+.nws,.opensnow,.avalanche{cursor:pointer}.nws:active,.opensnow:active,.avalanche:active{filter:brightness(.95)}
 
 .radar{left:770px;top:620px;width:396px;height:186px;padding:0;text-align:left}
 .scope{position:absolute;inset:0;background:#EEF2F4;overflow:hidden}
@@ -98,13 +100,24 @@ dialog::backdrop{background:rgba(16,28,34,.55)}
 #radar-big{width:min(94vw,1300px);height:min(92vh,900px)}
 #radar-big[open]{display:block}
 #radar-big .close{position:absolute;right:14px;top:14px}
-#nws-big{width:min(94vw,900px);height:min(92vh,960px);-webkit-user-select:text;user-select:text}
-#nws-big[open]{display:flex;flex-direction:column}
-#nws-big .bar{flex:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px 14px 28px;border-bottom:1px solid #DCE3E7}
-#nws-big h2{font-size:24px;line-height:30px}#nws-big .when{font-size:15px;font-weight:600;color:var(--dim)}
+#reader{width:min(94vw,900px);height:min(92vh,960px);-webkit-user-select:text;user-select:text}
+#reader[open]{display:flex;flex-direction:column}
+#reader .bar{flex:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px 14px 28px;border-bottom:1px solid #DCE3E7}
+#reader h2{font-size:24px;line-height:30px}#reader .when{font-size:15px;font-weight:600;color:var(--dim)}
 .afd{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:6px 28px 28px;font-size:19px;line-height:28px;font-weight:500}
 .afd h3{margin:22px 0 6px;font-size:20px;line-height:26px;font-weight:800}
 .afd p{margin:0 0 12px}.afd ul{margin:0 0 12px;padding-left:24px}.afd li{margin-bottom:8px}
+#reader.framed .afd{padding:0;display:flex;flex-direction:column;overflow:hidden}
+#reader.framed .openpost{margin:0;padding:10px 28px;font-size:16px;line-height:22px;border-bottom:1px solid #DCE3E7}
+#reader.framed .openpost a{color:#1F6FA8;font-weight:700;margin-left:8px}
+#reader iframe{flex:1;width:100%;border:0}
+#picker{width:min(92vw,520px);padding:24px}
+#picker h2{font-size:24px;line-height:30px;margin-bottom:14px}
+.choices{display:grid;gap:10px}
+.choices button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;height:auto;min-height:64px;padding:12px 18px;background:#EDF1F3;color:var(--ink);text-align:left}
+.choices button b{font-size:20px;line-height:24px}.choices button span{font-size:15px;font-weight:600;color:var(--dim)}
+.choices button.on{background:var(--ink);color:#fff}.choices button.on span{color:#D3DCE1}
+#picker .note{margin:14px 0 0;font-size:15px;line-height:21px;color:var(--dim);font-weight:500}
 .afd pre{margin:0 0 12px;font:500 15px/21px ui-monospace,Menlo,monospace;overflow-x:auto}
 dialog button{min-height:44px;padding:0 20px;border:0;border-radius:14px;background:var(--ink);color:#fff;font-size:17px;font-weight:700}
 dialog button.plain{background:#E4EAED;color:var(--ink)}
@@ -118,3 +131,21 @@ input:focus-visible,button:focus-visible{outline:3px solid #2F86C4;outline-offse
 .talk{max-height:46vh;overflow:auto;font-size:19px;line-height:28px;font-weight:500}
 .talk p{margin:0 0 12px}.talk button.say{min-height:36px;padding:0 14px;font-size:15px;vertical-align:middle}.talk button.say.nudge{background:var(--ink);color:#fff}.talk .me{font-weight:800}.talk .err{color:#A6261C;font-weight:700}
 #ask-form{display:flex;gap:10px}#ask-form input{margin:0;flex:1}
+
+/* Phones: the same boxes, stacked in one scrolling column. */
+@media (max-width: 760px){
+  html,body{height:auto;overflow:auto}
+  #board{position:static;width:auto;height:auto;transform:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 10px max(10px,env(safe-area-inset-bottom))}
+  #board>.box{position:relative;left:auto;top:auto;width:auto;height:auto}
+  .now,.alert,.avalanche,.lifts,.forecast,.opensnow,.nws,.radar{grid-column:1/-1}
+  .alert{min-height:52px;padding:8px 16px}
+  .road89,.i80{min-height:52px;padding:8px 14px}
+  #board>.traffic{height:280px}
+  #board>.avalanche{padding-bottom:12px}
+  #board>.lifts{padding-bottom:12px}
+  #board>.forecast{height:224px;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch}
+  .forecast header,.forecast .days{width:744px}
+  #board>.opensnow,#board>.nws{min-height:150px}
+  #board>.radar{height:240px}
+  .avalanche .lvl{width:auto;min-width:96px}
+}

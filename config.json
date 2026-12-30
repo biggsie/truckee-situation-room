@@ -51,5 +51,35 @@
     "nws_office": "REV",
     "opensnow_feed": "https://blog.palisadestahoe.com/category/weather/feed/",
     "summary_model": "claude-haiku-5-5"
+  },
+  "places": {
+    "serene-lakes": {
+      "name": "Serene Lakes",
+      "lat": 39.2953,
+      "lon": -120.3847,
+      "resort": "sugarbowl"
+    }
+  },
+  "sugarbowl": {
+    "conditions_url": "https://www.sugarbowl.com/conditions_report",
+    "judah": [
+      "Jerome Hill Express",
+      "Mt. Judah Express",
+      "Summit Chair",
+      "White Pine",
+      "Flume Carpet"
+    ],
+    "village": [
+      "Mt. Lincoln Express",
+      "Christmas Tree Express",
+      "Mt. Disney Express",
+      "Nob Hill",
+      "Gondola",
+      "Village Tow",
+      "Crow's Peak"
+    ],
+    "hidden": [
+      "Flume Carpet"
+    ]
   }
 }

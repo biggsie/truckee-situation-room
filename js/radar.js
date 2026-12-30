@@ -8,9 +8,9 @@ const LINES = {
   i80: [[-122.3, 38.1], [-121.74, 38.54], [-121.494, 38.6], [-121.29, 38.75], [-121.077, 38.897], [-120.953, 39.1], [-120.672, 39.297], [-120.46, 39.32], [-120.325, 39.342], [-120.183, 39.328], [-120.021, 39.395], [-119.988, 39.518], [-119.814, 39.53], [-119.25, 39.608], [-118.6, 40.0]],
   us50: [[-121.494, 38.57], [-121.1, 38.66], [-120.798, 38.73], [-120.297, 38.775], [-120.03, 38.813], [-119.985, 38.94], [-119.95, 38.96], [-119.93, 39.08], [-119.767, 39.164]],
 };
-const PLACES = [['Truckee', -120.19, 39.328, 'top'], ['Palisades', -120.235, 39.196, 'left'], ['Reno', -119.81, 39.53, 'right'], ['Auburn', -121.077, 38.897, 'left'], ['Sacramento', -121.49, 38.58, 'left'], ['South Lake', -119.985, 38.93, 'right'], ['Quincy', -120.947, 39.937, 'top'], ['Carson City', -119.767, 39.164, 'right']];
+const PLACES = [['Truckee', -120.19, 39.328, 'top'], ['Serene Lakes', -120.383, 39.299, 'left'], ['Palisades', -120.235, 39.196, 'left'], ['Reno', -119.81, 39.53, 'right'], ['Auburn', -121.077, 38.897, 'left'], ['Sacramento', -121.49, 38.58, 'left'], ['South Lake', -119.985, 38.93, 'right'], ['Quincy', -120.947, 39.937, 'top'], ['Carson City', -119.767, 39.164, 'right']];
 
-export function radar(host, lonSpan, center = [-120.33, 39.29]) {
+export function radar(host, lonSpan, center = [-120.33, 39.29], home = 'Truckee') {
   const scope = host.querySelector('.scope'), when = host.querySelector('.when');
   let base = 0, shots = [], at = 0, timer = 0;
   function build() {
@@ -24,9 +24,9 @@ export function radar(host, lonSpan, center = [-120.33, 39.29]) {
     const line = (p) => 'M' + p.map(([a, b]) => `${X(a)} ${Y(b)}`).join(' L');
     const big = w > 600, size = big ? 18 : 13;
     const box = [west, north - h / perLat, west + lonSpan, north].map((n) => n.toFixed(4)).join(',');
-    const labels = PLACES.filter(([n]) => big || ['Truckee', 'Reno', 'Auburn', 'South Lake'].includes(n)).map(([n, lon, lat, side]) => {
-      const dx = side === 'left' ? -8 : side === 'right' ? 8 : 0, dy = side === 'top' ? -9 : size / 3, home = n === 'Truckee';
-      return `<circle cx="${X(lon)}" cy="${Y(lat)}" r="${home ? 5 : 3.2}" fill="${home ? '#D5161D' : '#17242B'}" stroke="#fff" stroke-width="1.5"/><text x="${+X(lon) + dx}" y="${+Y(lat) + dy}" text-anchor="${side === 'left' ? 'end' : side === 'right' ? 'start' : 'middle'}" font-size="${home ? size + 2 : size}" font-weight="${home ? 800 : 700}">${n}</text>`;
+    const labels = PLACES.filter(([n]) => n === home || (big ? !(home === 'Serene Lakes' && n === 'Palisades') : ['Reno', 'Auburn', 'South Lake'].includes(n))).map(([n, lon, lat, side]) => {
+      const dx = side === 'left' ? -8 : side === 'right' ? 8 : 0, dy = side === 'top' ? -9 : size / 3, mine = n === home;
+      return `<circle cx="${X(lon)}" cy="${Y(lat)}" r="${mine ? 5 : 3.2}" fill="${mine ? '#D5161D' : '#17242B'}" stroke="#fff" stroke-width="1.5"/><text x="${+X(lon) + dx}" y="${+Y(lat) + dy}" text-anchor="${side === 'left' ? 'end' : side === 'right' ? 'start' : 'middle'}" font-size="${mine ? size + 2 : size}" font-weight="${mine ? 800 : 700}">${n}</text>`;
     }).join('');
     const svg = (inner) => `<svg viewBox="0 0 ${w} ${h}" aria-hidden="true">${inner}</svg>`;
     const holder = document.createElement('div');

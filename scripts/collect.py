@@ -4,6 +4,7 @@
 Each source is fetched on its own. If one fails, its last good reading is kept and
 marked stale, and the others still update. Standard library only.
 """
+import html as htmllib
 import json
 import os
 import re
@@ -200,17 +201,17 @@ def parse_forecast(grid, old=None, now=None):
             "snow_blocks": [{"from": iso(s), "to": iso(e), "inches": round(v, 2)} for s, e, v in sorted(blocks) if e > midnight]}
 
 
-def forecast(old):
-    return parse_forecast(fetch_json(f"https://api.weather.gov/gridpoints/{CONFIG['weather']['gridpoint']}"), old)
+def forecast(old, gridpoint=None):
+    return parse_forecast(fetch_json(f"https://api.weather.gov/gridpoints/{gridpoint or CONFIG['weather']['gridpoint']}"), old)
 
 
-def current(old):
+def current(old, gridpoint=None):
     """The house's own NWS point forecast for this hour, not a station reading.
 
     The nearest station (TADC1) sits on the ridge about 780 ft above the house and reads
     colder, so the gridpoint for the house is the better guess at what it's like outside.
     """
-    p = fetch_json(f"https://api.weather.gov/gridpoints/{CONFIG['weather']['gridpoint']}")["properties"]
+    p = fetch_json(f"https://api.weather.gov/gridpoints/{gridpoint or CONFIG['weather']['gridpoint']}")["properties"]
     return current_from_grid(p)
 
 
@@ -229,8 +230,8 @@ def current_from_grid(p, now=None):
             "wind_mph": kmh("windSpeed"), "gust_mph": kmh("windGust"), "source": "NWS point forecast"}
 
 
-def alerts(old):
-    d = fetch_json(f"https://api.weather.gov/alerts/active?zone={CONFIG['weather']['alert_zone']}")
+def alerts(old, zone=None):
+    d = fetch_json(f"https://api.weather.gov/alerts/active?zone={zone or CONFIG['weather']['alert_zone']}")
     out = [{"event": a["properties"]["event"], "severity": a["properties"]["severity"],
             "ends": a["properties"].get("ends") or a["properties"].get("expires"),
             "headline": a["properties"].get("headline")} for a in d["features"]]
@@ -320,10 +321,43 @@ def parse_avalanche(d):
             "danger": danger, "problems": problems}
 
 
+AVY_OUT = ROOT / "data" / "avalanche-text.json"
+
+
+def html_text(s):
+    """Simple HTML to plain paragraphs: one per line, list items starting with a bullet."""
+    s = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", s or "")
+    s = re.sub(r"(?i)<li[^>]*>", "\n• ", s)
+    s = re.sub(r"(?i)<br\s*/?>|</(p|li|div|h\d|ul|ol|tr)>", "\n", s)
+    s = htmllib.unescape(re.sub(r"<[^>]+>", "", s))
+    lines = [re.sub(r"[ \t\xa0]+", " ", x).strip() for x in s.split("\n")]
+    return "\n".join(x for x in lines if x and x != "•")
+
+
+def avalanche_text(d):
+    """The forecast's own words, for the pop-up: bottom line, each problem, then the discussion."""
+    parts = []
+    def add(title, body):
+        body = html_text(body)
+        if body:
+            parts.append({"title": title, "text": body})
+    add("Bottom line", d.get("bottom_line"))
+    for x in sorted(d.get("forecast_avalanche_problems") or [], key=lambda x: x.get("rank", 9)):
+        add(str(x.get("name", "Avalanche problem")).capitalize(), x.get("discussion"))
+    add("Forecast discussion", d.get("hazard_discussion"))
+    add("Weather", d.get("weather_discussion"))
+    add("Announcement", d.get("announcement"))
+    return {"published": d.get("published_time"), "author": d.get("author"), "parts": parts}
+
+
 def avalanche(old):
     a = CONFIG["avalanche"]
-    return parse_avalanche(fetch_json(
-        f"https://api.avalanche.org/v2/public/product?type=forecast&center_id={a['center']}&zone_id={a['zone']}"))
+    d = fetch_json(f"https://api.avalanche.org/v2/public/product?type=forecast&center_id={a['center']}&zone_id={a['zone']}")
+    try:
+        save_json(AVY_OUT, avalanche_text(d))
+    except Exception as e:
+        print(f"  avalanche text failed: {type(e).__name__}: {e}")
+    return parse_avalanche(d)
 
 
 # ---------------------------------------------------------------- written forecasts
@@ -400,19 +434,20 @@ def afd_body(text):
     return (text[m.end():] if m else text).strip("\n")
 
 
-def save_afd(issued, text):
-    """The whole discussion goes in its own file, so board.json stays small.
-
-    It changes only when Reno issues a new discussion, a few times a day.
-    """
-    new = {"issued": issued, "office": CONFIG["discussions"]["nws_office"], "text": afd_body(text)}
+def save_json(path, new):
+    """Full texts go in their own files, so board.json stays small. Rewritten only on change."""
     try:
-        if json.loads(AFD_OUT.read_text()) == new:
+        if json.loads(path.read_text()) == new:
             return
     except (FileNotFoundError, json.JSONDecodeError):
         pass
-    AFD_OUT.parent.mkdir(exist_ok=True)
-    AFD_OUT.write_text(json.dumps(new, indent=1, ensure_ascii=False) + "\n")
+    path.parent.mkdir(exist_ok=True)
+    path.write_text(json.dumps(new, indent=1, ensure_ascii=False) + "\n")
+
+
+def save_afd(issued, text):
+    """The whole discussion changes only when Reno issues a new one, a few times a day."""
+    save_json(AFD_OUT, {"issued": issued, "office": CONFIG["discussions"]["nws_office"], "text": afd_body(text)})
 
 
 def nws_discussion(old):
@@ -436,6 +471,93 @@ def opensnow(old):
     return with_summary(new, old, "today's OpenSnow forecast for Palisades Tahoe by Bryan Allegretto", text)
 
 
+# ---------------------------------------------------------------- other places
+
+def page_text(html):
+    html = re.sub(r"(?is)<(script|style|noscript)\b.*?</\1>", " ", html)
+    text = htmllib.unescape(re.sub(r"<[^>]+>", " ", html)).replace("\u2019", "'").replace("\xa0", " ")
+    return re.sub(r"\s+", " ", text)
+
+
+SB_STATES = {"open": "open", "hold": "hold", "on hold": "hold", "on-hold": "hold", "wind hold": "hold",
+             "delayed": "hold", "scheduled": "planned"}
+
+
+def parse_sugarbowl(html, old=None, now=None):
+    """Sugar Bowl's own conditions page: each lift's status, and Old 40 from Truckee."""
+    sb, text, old = CONFIG["sugarbowl"], page_text(html), old or {}
+    m = re.search(r"Last Updated:\s*(\d{1,2}/\d{1,2}/\d{4} \d{1,2}:\d{2} [AP]M)", text)
+    as_of = datetime.strptime(m.group(1), "%m/%d/%Y %I:%M %p").replace(tzinfo=TZ) if m else (now or datetime.now(TZ))
+    start = text.find("Lift & Trail Status")
+    section = text[start:] if start >= 0 else text
+    names = [n for n in sb["judah"] + sb["village"] if n not in sb["hidden"]]
+    lifts = []
+    for name in names:
+        hit = re.search(re.escape(name) + r"\s+(Open|Closed|On[ -]Hold|Wind Hold|Hold|Scheduled|Delayed)\b", section, re.I)
+        if hit:
+            status = hit.group(1).title().replace("-", " ")
+            lifts.append({"id": name, "name": short_name(name), "side": "judah" if name in sb["judah"] else "village",
+                          "status": status, "state": SB_STATES.get(status.lower(), "closed")})
+    if len(lifts) < len(names) / 2:
+        raise ValueError(f"Found only {len(lifts)} of {len(names)} Sugar Bowl lifts on the page")
+    stamp = (now or datetime.now(TZ)).isoformat(timespec="minutes")
+    before = {x["id"]: x["state"] for x in old.get("lifts", [])}
+    same_day = old.get("as_of", "")[:10] == as_of.date().isoformat()
+    changes = list(old.get("changes", [])) if same_day else []
+    for x in lifts:
+        was = before.get(x["id"])
+        if same_day and was and was != x["state"]:
+            changes.append({"time": stamp, "lift": x["name"], "side": x["side"], "from": was, "to": x["state"],
+                            "status": x["status"]})
+    order = {"open": 0, "hold": 1, "planned": 2, "closed": 3}
+    lifts.sort(key=lambda x: order[x["state"]])
+    road = re.search(r"Old 40\s+(Open|Closed)\b\s*:?\s*(.*?)\s+(?:To receive|Summit\b|$)", text)
+    old40 = {"status": road.group(1), "open": road.group(1) == "Open", "detail": road.group(2).strip()[:120]} if road else None
+    return {"as_of": as_of.isoformat(timespec="minutes"), "showing": "today", "lifts": lifts, "changes": changes}, old40
+
+
+def point(place, old):
+    """The NWS grid square and alert zone for a place, looked up once and then reused."""
+    if old and old.get("lat") == place["lat"] and old.get("lon") == place["lon"] and old.get("gridpoint"):
+        return old
+    p = fetch_json(f"https://api.weather.gov/points/{place['lat']:.4f},{place['lon']:.4f}")["properties"]
+    return {"lat": place["lat"], "lon": place["lon"], "gridpoint": f"{p['gridId']}/{p['gridX']},{p['gridY']}",
+            "zone": p["forecastZone"].rstrip("/").rsplit("/", 1)[-1]}
+
+
+def run(container, name, get, old_entry, now, failed):
+    old = old_entry or {}
+    try:
+        container[name] = {"ok": True, "checked": now, "error": None, "data": get(old.get("data"))}
+    except Exception as e:
+        failed.append(name)
+        container[name] = {"ok": False, "checked": old.get("checked"), "error": f"{type(e).__name__}: {e}"[:200],
+                           "data": old.get("data")}
+    print(f"{name:15} {'ok' if container[name]['ok'] else container[name]['error']}")
+
+
+def collect_place(key, place, board, now, failed):
+    here = board.setdefault("places", {}).setdefault(key, {})
+    old = dict(here)
+    run(here, "point", lambda o: point(place, o), old.get("point"), now, failed)
+    grid = (here.get("point") or {}).get("data") or {}
+    if grid.get("gridpoint"):
+        run(here, "forecast", lambda o: forecast(o, grid["gridpoint"]), old.get("forecast"), now, failed)
+        run(here, "current", lambda o: current(o, grid["gridpoint"]), old.get("current"), now, failed)
+        run(here, "alerts", lambda o: alerts(o, grid["zone"]), old.get("alerts"), now, failed)
+    if place.get("resort") == "sugarbowl":
+        road = {}
+        def lifts_sb(o):
+            data, road["old_40"] = parse_sugarbowl(fetch(CONFIG["sugarbowl"]["conditions_url"]), o)
+            return data
+        def old40(o):
+            if not road.get("old_40"):
+                raise ValueError("No Old 40 status on the page")
+            return road["old_40"]
+        run(here, "lifts", lifts_sb, old.get("lifts"), now, failed)
+        run(here, "road", old40, old.get("road"), now, failed)
+
+
 SOURCES = {"lifts": lifts, "forecast": forecast, "current": current, "alerts": alerts, "roads": roads,
            "avalanche": avalanche, "nws_discussion": nws_discussion, "opensnow": opensnow}
 
@@ -448,18 +570,17 @@ def main():
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     failed = []
     for name, get in SOURCES.items():
-        old = board.get(name) or {}
+        run(board, name, get, board.get(name), now, failed)
+    for key, place in CONFIG.get("places", {}).items():
+        print(f"-- {key}")
         try:
-            board[name] = {"ok": True, "checked": now, "error": None, "data": get(old.get("data"))}
+            collect_place(key, place, board, now, [])
         except Exception as e:
-            failed.append(name)
-            board[name] = {"ok": False, "checked": old.get("checked"), "error": f"{type(e).__name__}: {e}"[:200],
-                           "data": old.get("data")}
-        print(f"{name:15} {'ok' if name not in failed else board[name]['error']}")
+            print(f"  {key} failed: {type(e).__name__}: {e}")
     board["generated"] = now
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(board, indent=1, ensure_ascii=False) + "\n")
-    return 1 if len(failed) == len(SOURCES) else 0
+    return 1 if all(n in failed for n in SOURCES) else 0
 
 
 if __name__ == "__main__":
