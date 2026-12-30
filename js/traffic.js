@@ -1,12 +1,14 @@
 // Two small Google maps, one for each direction, between this place and its resort. The key
 // lives only on this device, and Google's answers are drawn and then dropped, never saved.
-import { $, store, local, time, ago } from './util.js';
+import { $, store, local, time, ago, siteConfig } from './util.js';
 import { HERE } from './places.js';
 const COLOR = { NORMAL: '#1E9E57', SLOW: '#F4B400', TRAFFIC_JAM: '#D93025' };
 const STYLE = [{ featureType: 'poi', stylers: [{ visibility: 'off' }] }, { featureType: 'transit', stylers: [{ visibility: 'off' }] }, { featureType: 'administrative.neighborhood', stylers: [{ visibility: 'off' }] }];
 const cards = [...document.querySelectorAll('.traffic')], maps = {};
 export const trafficNow = {};
-let loading, last = 0, openSettings = () => {};
+let loading, last = 0, openSettings = () => {}, shared = null;
+// This device's own key wins; otherwise the board's shared key.
+const mapsKey = () => settings().maps || shared;
 
 const settings = () => store.get('settings', {});
 const month = () => local().date.slice(0, 7);
@@ -19,7 +21,7 @@ function google_() {
     window.__mapsReady = () => ok(window.google.maps);
     window.gm_authFailure = () => { cards.forEach((c) => say(c, '--', 'Google refused the key')); };
     const s = document.createElement('script');
-    s.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(settings().maps)}&v=weekly&loading=async&callback=__mapsReady`;
+    s.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(mapsKey())}&v=weekly&loading=async&callback=__mapsReady`;
     s.onerror = () => { loading = null; no(new Error('Google Maps did not load')); };
     document.head.append(s);
   });
@@ -68,8 +70,9 @@ async function draw(card) {
   trafficNow[way === 'out' ? `${HERE.name} to ${HERE.resort}` : `${HERE.resort} to ${HERE.name}`] = { minutes: mins, minutes_without_traffic: mins - extra, checked: time(new Date()) };
 }
 export async function traffic(force = false) {
-  const s = settings(), h = local().hour, touched = store.get('touched', 0);
-  if (!s.maps) { cards.forEach((c) => { say(c, '--', 'Needs setup'); prompt(c, 'Add your Google Maps key', openSettings); }); return; }
+  shared ??= (await siteConfig()).maps_key || null;
+  const h = local().hour, touched = store.get('touched', 0);
+  if (!mapsKey()) { cards.forEach((c) => { say(c, '--', 'Needs setup'); prompt(c, 'Add your Google Maps key', openSettings); }); return; }
   const busy = (h >= 6 && h < 10) || (h >= 14 && h < 18), every = busy ? 10 : 30;
   if (!force) {
     if (document.hidden || h < 6 || h >= 20 || Date.now() - last < every * 60e3 - 15e3) return;

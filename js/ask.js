@@ -1,5 +1,5 @@
 // Ask Claude about what is on the board, by typing or talking, and hear the answer.
-import { $, store, esc, local, time, longDay } from './util.js';
+import { $, store, esc, local, time, longDay, siteConfig } from './util.js';
 import { trafficNow } from './traffic.js';
 import { HERE } from './places.js';
 const MODEL = 'claude-sonnet-5-6';
@@ -72,15 +72,17 @@ function line(cls, text) {
 }
 let released = Promise.resolve(); // settles once the microphone has been let go
 async function ask(question) {
-  const key = store.get('settings', {}).claude;
+  const key = store.get('settings', {}).claude, relay = (await siteConfig()).ask_url;
   line('me', question);
-  if (!key) { line('err', 'Add a Claude API key in Settings first.'); return; }
+  if (!key && !relay) { line('err', 'Add a Claude API key in Settings first.'); return; }
   const wait = line('it', 'Checking the board...');
   turns.push({ role: 'user', content: question });
   try {
-    const r = await fetch('https://api.anthropic.com/v1/messages', {
+    // The board's Cloudflare Worker holds the Claude key, so no device needs one. A key typed
+    // into this device's Settings still works, and is used first.
+    const r = await fetch(key ? 'https://api.anthropic.com/v1/messages' : relay, {
       method: 'POST',
-      headers: { 'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json', 'anthropic-dangerous-direct-browser-access': 'true' },
+      headers: key ? { 'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json', 'anthropic-dangerous-direct-browser-access': 'true' } : { 'content-type': 'application/json' },
       body: JSON.stringify({ model: MODEL, max_tokens: 500, system: `${RULES}\n\n<board_data>\n${context()}\n</board_data>`, messages: turns.slice(-9) }),
     });
     const d = await r.json();
@@ -137,7 +139,7 @@ function talk(auto) {
 export function setupAsk(getBoard, openSettings) {
   board = getBoard;
   const box = $('ask');
-  $('ask-open').onclick = () => { unlock(); turns = []; $('talk').replaceChildren(); box.showModal(); if (!store.get('settings', {}).claude) line('err', 'Add a Claude API key in Settings first.'); };
+  $('ask-open').onclick = async () => { unlock(); turns = []; $('talk').replaceChildren(); box.showModal(); if (!store.get('settings', {}).claude && !(await siteConfig()).ask_url) line('err', 'Add a Claude API key in Settings first.'); };
   $('ask-form').onsubmit = (e) => { e.preventDefault(); release(); convo = false; unlock(); const q = $('q').value.trim(); $('q').value = ''; if (q) ask(q); };
   $('mic').onclick = () => talk(false);
   $('hush').onclick = () => { convo = false; release(); speechSynthesis?.cancel(); };

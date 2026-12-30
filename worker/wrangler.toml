@@ -1,0 +1,4 @@
+name = "truckee-ask"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+# The Claude key is a secret, set with: npx wrangler secret put ANTHROPIC_API_KEY

@@ -37,3 +37,9 @@ export function ago(s) {
   const h = Math.floor(m / 60);
   return h < 48 ? `${h}H ago` : `${Math.floor(h / 24)}D ago`;
 }
+/** Settings every device shares (data/site-config.json), loaded once. */
+let site;
+export function siteConfig() {
+  site ??= fetch(`data/site-config.json?t=${Math.floor(Date.now() / 3600e3)}`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+  return site;
+}

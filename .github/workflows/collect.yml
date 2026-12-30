@@ -40,6 +40,7 @@ jobs:
       - name: Refresh every 10 minutes
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GOOGLE_MAPS_KEY: ${{ secrets.GOOGLE_MAPS_KEY }}
         run: bash scripts/loop.sh
       - name: Start the next run if queuing failed
         if: ${{ !cancelled() && steps.handoff.outcome == 'failure' }}

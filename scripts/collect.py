@@ -585,6 +585,17 @@ def main():
             collect_place(key, place, board, now, [])
         except Exception as e:
             print(f"  {key} failed: {type(e).__name__}: {e}")
+    # Settings every device shares. The Maps key is meant to be public (restrict it to the
+    # board's address in Google Cloud); it comes from the repository secret GOOGLE_MAPS_KEY.
+    site = {"ask_url": CONFIG.get("site", {}).get("ask_url") or None}
+    if os.environ.get("GOOGLE_MAPS_KEY"):
+        site["maps_key"] = os.environ["GOOGLE_MAPS_KEY"].strip()
+    else:
+        try:
+            site["maps_key"] = json.loads((ROOT / "data" / "site-config.json").read_text()).get("maps_key")
+        except (FileNotFoundError, json.JSONDecodeError):
+            site["maps_key"] = None
+    save_json(ROOT / "data" / "site-config.json", site)
     board["generated"] = now
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(board, indent=1, ensure_ascii=False) + "\n")
