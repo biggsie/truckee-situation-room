@@ -30,6 +30,7 @@ function read(sky, night) {
 }
 const icon = (s) => `<svg aria-hidden="true" width="34" height="32" viewBox="0 0 36 33">${s}</svg>`;
 const deg = (n) => (n == null ? '&ndash;' : `${n}°`);
+const wind = (d) => (d.wind_mph == null ? '<div class="w">&nbsp;</div>' : `<div class="w"><b>${d.wind_mph}</b> mph${d.gust_mph > d.wind_mph ? `, gusts <b>${d.gust_mph}</b>` : ''}</div>`);
 export function days(host, f) {
   if (!f) { host.innerHTML = ''; return; }
   const today = local().date;
@@ -37,12 +38,12 @@ export function days(host, f) {
     const at = new Date(`${d.date}T12:00:00Z`), a = read(d.day, false), b = read(d.night, true), n = d.snow_in;
     const name = d.date === today ? 'Today' : `${at.toLocaleDateString('en-US', { weekday: 'short', timeZone: 'UTC' })} ${at.getUTCDate()}`;
     const words = n >= 8 ? 'Heavy snow' : a.words, amount = n >= 1 ? `${Math.round(n)}"` : n >= 0.1 ? '<1"' : '0"';
-    return `<div class="day"><div class="d">${name}</div><div class="icons">${icon(a.svg)}${icon(b.svg)}</div><div class="c">${words}</div><div class="t">${deg(d.high)} <i>|</i> ${deg(d.low)}</div><div class="s">${d.chance ?? '&ndash;'}% <b>${amount}</b></div></div>`;
+    return `<div class="day"><div class="d">${name}</div><div class="icons">${icon(a.svg)}${icon(b.svg)}</div><div class="c">${words}</div><div class="t">${deg(d.high)} <i>|</i> ${deg(d.low)}</div><div class="s">${d.chance ?? '&ndash;'}% <b>${amount}</b></div>${wind(d)}</div>`;
   }).join('');
 }
 export function chart(host, f) {
   if (!f?.hourly?.length) { host.innerHTML = ''; return; }
-  const W = 744, H = 84, t0 = parse(f.hourly.find((h) => h.t.startsWith(local().date))?.t ?? f.hourly[0].t), begin = t0.getTime() - local(t0).hour * 3600e3;
+  const W = 744, H = 66, t0 = parse(f.hourly.find((h) => h.t.startsWith(local().date))?.t ?? f.hourly[0].t), begin = t0.getTime() - local(t0).hour * 3600e3;
   const X = (t) => ((t - begin) / (168 * 3600e3)) * W;
   const pts = f.hourly.map((h) => ({ x: X(parse(h.t).getTime() + 18e5), hour: local(parse(h.t)).hour, d: h.t.slice(0, 10), temp: h.temp, p: h.chance })).filter((p) => p.x >= 0 && p.x <= W + 5);
   const temps = pts.map((p) => p.temp).filter((v) => v != null), lo = Math.min(...temps) - 4, hi = Math.max(...temps) + 6;

@@ -138,6 +138,12 @@ def f(c):
     return None if c is None else round(c * 9 / 5 + 32)
 
 
+def peak(layer, a, b):
+    """Highest value in mph of a km/h layer over the hours a to b, or None."""
+    vals = [v for s, e, v in spans(layer or {"values": []}) if s < b and e > a and v is not None]
+    return round(max(vals) * 0.621371) if vals else None
+
+
 def parse_forecast(grid, old=None, now=None):
     """Seven days, each running 4 AM to 4 AM so the night belongs to the day before it.
 
@@ -188,8 +194,13 @@ def parse_forecast(grid, old=None, now=None):
             was = next((d for d in old.get("days", []) if d["date"] == day.isoformat()), {})
             seen = [x for x in (high, was.get("high")) if x is not None]
             high = max(seen) if seen else (max(daytime) if daytime else None)
+        wind, gust = peak(p.get("windSpeed"), a, b), peak(p.get("windGust"), a, b)
+        if n == 0:
+            wind = max((x for x in (wind, was.get("wind_mph")) if x is not None), default=None)
+            gust = max((x for x in (gust, was.get("gust_mph")) if x is not None), default=None)
         days.append({"date": day.isoformat(), "high": high, "low": f(at("minTemperature", night)),
                      "chance": max(chances) if chances else None, "snow_in": round(snow, 1),
+                     "wind_mph": wind, "gust_mph": gust,
                      "day": sky(noon) if first <= noon or n else (was.get("day") or sky(first)), "night": sky(night)})
     end = midnight + timedelta(days=7)
     iso = lambda t: t.isoformat(timespec="minutes")
@@ -388,8 +399,34 @@ def afd_opening(text):
     return out[:420]
 
 
+AFD_OUT = ROOT / "data" / "nws-discussion.json"
+
+
+def afd_body(text):
+    """The discussion without its transmission header, which ends at the issue-time line."""
+    text = text.replace("\r", "")
+    m = re.search(r"^\d{3,4} [AP]M [A-Z]{3,4} \w{3} \w{3} \d{1,2} \d{4}\s*$", text, re.M)
+    return (text[m.end():] if m else text).strip("\n")
+
+
+def save_afd(issued, text):
+    """The whole discussion goes in its own file, so board.json stays small.
+
+    It changes only when Reno issues a new discussion, a few times a day.
+    """
+    new = {"issued": issued, "office": CONFIG["discussions"]["nws_office"], "text": afd_body(text)}
+    try:
+        if json.loads(AFD_OUT.read_text()) == new:
+            return
+    except (FileNotFoundError, json.JSONDecodeError):
+        pass
+    AFD_OUT.parent.mkdir(exist_ok=True)
+    AFD_OUT.write_text(json.dumps(new, indent=1, ensure_ascii=False) + "\n")
+
+
 def nws_discussion(old):
     d = fetch_json(f"https://api.weather.gov/products/types/AFD/locations/{CONFIG['discussions']['nws_office']}/latest")
+    save_afd(d["issuanceTime"], d["productText"])
     new = {"id": d["issuanceTime"], "issued": d["issuanceTime"], "opening": afd_opening(d["productText"])}
     return with_summary(new, old, "the National Weather Service forecast discussion from Reno", d["productText"])
 

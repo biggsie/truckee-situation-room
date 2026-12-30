@@ -4,6 +4,7 @@ import { traffic, onSettings, resetTraffic, used, cap } from './traffic.js';
 import { setupAsk } from './ask.js';
 import { days, chart } from './forecast.js';
 import { avalanche } from './avalanche.js';
+import { setupDiscussion } from './discussion.js';
 let board = {};
 
 // ------------------------------------------------------------ frame
@@ -113,6 +114,7 @@ const small = radar($('radar'), 2.6), big = radar($('radar-big'), 5);
 $('radar').onclick = () => { $('radar-big').showModal(); big.start(); };
 $('radar-big').addEventListener('close', () => big.stop());
 onSettings(openSettings);
+setupDiscussion();
 setupAsk(() => board, openSettings);
 addEventListener('resize', fit);
 fit(); clock(); load(); awake(); small.start(); traffic();

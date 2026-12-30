@@ -77,6 +77,7 @@ button{font:inherit;color:inherit}
 .day .c{font-size:13px;line-height:15px;font-weight:600;color:#D3DCE1}
 .day .t{font-size:18px;line-height:20px;font-weight:700}.day .t i{font-style:normal;font-weight:500;color:#9FB0B8}
 .day .s{font-size:14px;line-height:20px;font-weight:700;color:#7CCBF2}.day .s b{font-size:19px;font-weight:800;color:#fff;margin-left:4px}
+.day .w{font-size:13px;line-height:16px;font-weight:600;color:#D3DCE1}.day .w b{font-weight:800;color:#fff}
 #chart svg{position:absolute;left:0;bottom:0;display:block}
 
 .opensnow,.nws{top:640px;width:366px;height:166px;padding:10px 16px}
@@ -84,6 +85,7 @@ button{font:inherit;color:inherit}
 .opensnow .src{color:#2C4C5C}.nws .src{color:#36564B}
 .opensnow p,.nws p{margin:4px 0 0;font-size:15px;line-height:20px;font-weight:500;text-wrap:pretty;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
 .opensnow p b,.nws p b{font-weight:800}
+.nws{cursor:pointer}.nws:active{filter:brightness(.95)}
 
 .radar{left:770px;top:620px;width:396px;height:186px;padding:0;text-align:left}
 .scope{position:absolute;inset:0;background:#EEF2F4;overflow:hidden}
@@ -97,6 +99,14 @@ dialog::backdrop{background:rgba(16,28,34,.55)}
 #radar-big{width:min(94vw,1300px);height:min(92vh,900px)}
 #radar-big[open]{display:block}
 #radar-big .close{position:absolute;right:14px;top:14px}
+#nws-big{width:min(94vw,900px);height:min(92vh,960px);-webkit-user-select:text;user-select:text}
+#nws-big[open]{display:flex;flex-direction:column}
+#nws-big .bar{flex:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px 14px 28px;border-bottom:1px solid #DCE3E7}
+#nws-big h2{font-size:24px;line-height:30px}#nws-big .when{font-size:15px;font-weight:600;color:var(--dim)}
+.afd{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:6px 28px 28px;font-size:19px;line-height:28px;font-weight:500}
+.afd h3{margin:22px 0 6px;font-size:20px;line-height:26px;font-weight:800}
+.afd p{margin:0 0 12px}.afd ul{margin:0 0 12px;padding-left:24px}.afd li{margin-bottom:8px}
+.afd pre{margin:0 0 12px;font:500 15px/21px ui-monospace,Menlo,monospace;overflow-x:auto}
 dialog button{min-height:44px;padding:0 20px;border:0;border-radius:14px;background:var(--ink);color:#fff;font-size:17px;font-weight:700}
 dialog button.plain{background:#E4EAED;color:var(--ink)}
 dialog button.live{background:var(--stop);color:#fff}

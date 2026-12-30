@@ -32,11 +32,16 @@
   <section class="box lifts"><header><h2>Lift status</h2><span class="src" id="lift-src"></span></header><div class="liftcols" id="lifts"></div></section>
   <section class="box forecast"><header><h2>Daily forecast</h2><span class="src"><i class="key snow"></i>Chance of snow <i class="key temp"></i>Temperature <span id="fc-src" class="gap"></span></span></header><div class="days" id="days"></div><div id="chart"></div></section>
   <section class="box opensnow"><header><h2>OpenSnow</h2><span class="src" id="os-src"></span></header><p id="os"></p></section>
-  <section class="box nws"><header><h2>National Weather Service</h2><span class="src" id="nws-src"></span></header><p id="nws"></p></section>
+  <section class="box nws" role="button" tabindex="0" aria-label="National Weather Service. Opens the full forecast discussion."><header><h2>National Weather Service</h2><span class="src" id="nws-src"></span></header><p id="nws"></p></section>
   <button class="box radar" id="radar" type="button" aria-label="Radar. Opens a larger view."><div class="scope"></div><span class="tag"><b>Radar</b> <span class="when"></span></span></button>
 </main>
 
 <dialog id="radar-big" aria-label="Radar"><div class="scope"></div><span class="tag"><b>Radar</b> <span class="when"></span></span><button type="button" class="close">Close</button></dialog>
+
+<dialog id="nws-big" aria-label="Forecast discussion">
+  <div class="bar"><div><h2>Forecast discussion</h2><div class="when" id="nws-when">National Weather Service</div></div><button type="button" class="close">Close</button></div>
+  <div class="afd" id="nws-text"></div>
+</dialog>
 
 <dialog id="settings" aria-label="Settings">
   <form method="dialog" id="settings-form">
