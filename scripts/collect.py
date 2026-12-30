@@ -138,12 +138,6 @@ def f(c):
     return None if c is None else round(c * 9 / 5 + 32)
 
 
-def peak(layer, a, b):
-    """Highest value in mph of a km/h layer over the hours a to b, or None."""
-    vals = [v for s, e, v in spans(layer or {"values": []}) if s < b and e > a and v is not None]
-    return round(max(vals) * 0.621371) if vals else None
-
-
 def parse_forecast(grid, old=None, now=None):
     """Seven days, each running 4 AM to 4 AM so the night belongs to the day before it.
 
@@ -155,17 +149,19 @@ def parse_forecast(grid, old=None, now=None):
     today = (now or datetime.now(TZ)).date()
     midnight = datetime(today.year, today.month, today.day, tzinfo=TZ)
     pop = list(spans(p["probabilityOfPrecipitation"]))
+    winds = list(spans(p.get("windSpeed") or {"values": []}))
     hours = {}
     for s, e, v in spans(p["temperature"]):
         while s < e:
             chance = next((x for a, b, x in pop if a <= s < b), None)
-            hours[s.astimezone(TZ)] = (f(v), chance)
+            wind = next((round(x * 0.621371) for a, b, x in winds if a <= s < b and x is not None), None)
+            hours[s.astimezone(TZ)] = (f(v), chance, wind)
             s += timedelta(hours=1)
     first = min(hours)
     for h in old.get("hourly", []):
         t = datetime.fromisoformat(h["t"]).astimezone(TZ)
         if t < first:
-            hours[t] = (h["temp"], h["chance"])
+            hours[t] = (h["temp"], h["chance"], h.get("wind"))
     blocks = [(s.astimezone(TZ), e.astimezone(TZ), (v or 0) / 25.4) for s, e, v in spans(p["snowfallAmount"])]
     start = min(b[0] for b in blocks)
     for x in old.get("snow_blocks", []):
@@ -194,18 +190,13 @@ def parse_forecast(grid, old=None, now=None):
             was = next((d for d in old.get("days", []) if d["date"] == day.isoformat()), {})
             seen = [x for x in (high, was.get("high")) if x is not None]
             high = max(seen) if seen else (max(daytime) if daytime else None)
-        wind, gust = peak(p.get("windSpeed"), a, b), peak(p.get("windGust"), a, b)
-        if n == 0:
-            wind = max((x for x in (wind, was.get("wind_mph")) if x is not None), default=None)
-            gust = max((x for x in (gust, was.get("gust_mph")) if x is not None), default=None)
         days.append({"date": day.isoformat(), "high": high, "low": f(at("minTemperature", night)),
                      "chance": max(chances) if chances else None, "snow_in": round(snow, 1),
-                     "wind_mph": wind, "gust_mph": gust,
                      "day": sky(noon) if first <= noon or n else (was.get("day") or sky(first)), "night": sky(night)})
     end = midnight + timedelta(days=7)
     iso = lambda t: t.isoformat(timespec="minutes")
     return {"as_of": iso(datetime.fromisoformat(p["updateTime"]).astimezone(TZ)), "days": days,
-            "hourly": [{"t": iso(t), "temp": v[0], "chance": v[1]} for t, v in sorted(hours.items()) if midnight <= t <= end],
+            "hourly": [{"t": iso(t), "temp": v[0], "chance": v[1], "wind": v[2]} for t, v in sorted(hours.items()) if midnight <= t <= end],
             "snow_blocks": [{"from": iso(s), "to": iso(e), "inches": round(v, 2)} for s, e, v in sorted(blocks) if e > midnight]}
 
 

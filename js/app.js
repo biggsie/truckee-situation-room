@@ -77,7 +77,7 @@ function written(b) {
 function render() {
   outside(board.current); alerts(board.alerts); roads(board.roads); lifts(board.lifts);
   avalanche(board.avalanche, src);
-  src('fc-src', board.forecast, 'National Weather Service, at the house', 90);
+  src('fc-src', board.forecast, 'NWS, at the house', 90);
   days($('days'), board.forecast?.data); chart($('chart'), board.forecast?.data);
   written(board);
 }

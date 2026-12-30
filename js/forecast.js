@@ -30,7 +30,6 @@ function read(sky, night) {
 }
 const icon = (s) => `<svg aria-hidden="true" width="34" height="32" viewBox="0 0 36 33">${s}</svg>`;
 const deg = (n) => (n == null ? '&ndash;' : `${n}°`);
-const wind = (d) => (d.wind_mph == null ? '<div class="w">&nbsp;</div>' : `<div class="w"><b>${d.wind_mph}</b> mph${d.gust_mph > d.wind_mph ? `, gusts <b>${d.gust_mph}</b>` : ''}</div>`);
 export function days(host, f) {
   if (!f) { host.innerHTML = ''; return; }
   const today = local().date;
@@ -38,15 +37,16 @@ export function days(host, f) {
     const at = new Date(`${d.date}T12:00:00Z`), a = read(d.day, false), b = read(d.night, true), n = d.snow_in;
     const name = d.date === today ? 'Today' : `${at.toLocaleDateString('en-US', { weekday: 'short', timeZone: 'UTC' })} ${at.getUTCDate()}`;
     const words = n >= 8 ? 'Heavy snow' : a.words, amount = n >= 1 ? `${Math.round(n)}"` : n >= 0.1 ? '<1"' : '0"';
-    return `<div class="day"><div class="d">${name}</div><div class="icons">${icon(a.svg)}${icon(b.svg)}</div><div class="c">${words}</div><div class="t">${deg(d.high)} <i>|</i> ${deg(d.low)}</div><div class="s">${d.chance ?? '&ndash;'}% <b>${amount}</b></div>${wind(d)}</div>`;
+    return `<div class="day"><div class="d">${name}</div><div class="icons">${icon(a.svg)}${icon(b.svg)}</div><div class="c">${words}</div><div class="t">${deg(d.high)} <i>|</i> ${deg(d.low)}</div><div class="s">${d.chance ?? '&ndash;'}% <b>${amount}</b></div></div>`;
   }).join('');
 }
 export function chart(host, f) {
   if (!f?.hourly?.length) { host.innerHTML = ''; return; }
-  const W = 744, H = 66, t0 = parse(f.hourly.find((h) => h.t.startsWith(local().date))?.t ?? f.hourly[0].t), begin = t0.getTime() - local(t0).hour * 3600e3;
+  const W = 744, H = 84, t0 = parse(f.hourly.find((h) => h.t.startsWith(local().date))?.t ?? f.hourly[0].t), begin = t0.getTime() - local(t0).hour * 3600e3;
   const X = (t) => ((t - begin) / (168 * 3600e3)) * W;
-  const pts = f.hourly.map((h) => ({ x: X(parse(h.t).getTime() + 18e5), hour: local(parse(h.t)).hour, d: h.t.slice(0, 10), temp: h.temp, p: h.chance })).filter((p) => p.x >= 0 && p.x <= W + 5);
+  const pts = f.hourly.map((h) => ({ x: X(parse(h.t).getTime() + 18e5), hour: local(parse(h.t)).hour, d: h.t.slice(0, 10), temp: h.temp, p: h.chance, wind: h.wind })).filter((p) => p.x >= 0 && p.x <= W + 5);
   const temps = pts.map((p) => p.temp).filter((v) => v != null), lo = Math.min(...temps) - 4, hi = Math.max(...temps) + 6;
+  const wTop = Math.max(40, ...pts.map((p) => p.wind ?? 0)) + 5, yW = (v) => H - 4 - (v / wTop) * (H - 18);
   const yT = (v) => H - 8 - ((v - lo) / (hi - lo)) * (H - 22), yP = (v) => H - (v / 100) * (H - 10), n = (v) => v.toFixed(1);
   // The forecast gives one chance per 6-hour block; joining block centers reads as a smooth curve.
   const blocks = [];
@@ -61,6 +61,8 @@ export function chart(host, f) {
     for (const q of [a.length && a.reduce((m, p) => (p.temp > m.temp ? p : m)), b.length && b.reduce((m, p) => (p.temp < m.temp ? p : m))]) if (q) dots += `<circle cx="${n(q.x)}" cy="${n(yT(q.temp))}" r="3.4" fill="#1C2930" stroke="#FF8D85" stroke-width="2"/>`;
   }
   const grid = [25, 50, 75, 100].map((v) => `<path d="M0 ${n(yP(v))}H${W}" stroke="#fff" stroke-opacity=".28" stroke-dasharray="4 6"/>`).join('');
+  const wl = pts.filter((p) => p.wind != null).map((p) => [p.x, p.wind]);
+  const wind = wl.length > 1 ? `<path d="M${path(wl, yW)}" fill="none" stroke="#C3B5F7" stroke-width="2" stroke-linejoin="round"/>` : '';
   const area = rain.length ? `<path d="M${n(rain[0][0])} ${H} L${path(rain, yP)} L${n(rain.at(-1)[0])} ${H}Z" fill="#5DB7E8" fill-opacity=".3"/><path d="M${path(rain, yP)}" fill="none" stroke="#7CCBF2" stroke-width="2.2" stroke-linejoin="round"/>` : '';
-  host.innerHTML = `<svg role="img" aria-label="Chance of snow and temperature by hour for seven days" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${back}${area}${grid}<path d="M${path(pts.filter((p) => p.temp != null).map((p) => [p.x, p.temp]), yT)}" fill="none" stroke="#FF8D85" stroke-width="2.4" stroke-linejoin="round"/>${dots}<path d="M${n(X(Date.now()))} 0V${H}" stroke="#fff" stroke-width="2"/></svg>`;
+  host.innerHTML = `<svg role="img" aria-label="Chance of snow, temperature and wind by hour for seven days" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${back}${area}${grid}<path d="M${path(pts.filter((p) => p.temp != null).map((p) => [p.x, p.temp]), yT)}" fill="none" stroke="#FF8D85" stroke-width="2.4" stroke-linejoin="round"/>${wind}${dots}<path d="M${n(X(Date.now()))} 0V${H}" stroke="#fff" stroke-width="2"/></svg>`;
 }
