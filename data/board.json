@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2026-12-30T16:40:00+00:00",
+  "checked": "2026-12-30T16:50:00+00:00",
   "error": null,
   "data": {
    "id": "2026-12-30T10:58:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2026-12-30T16:40:00+00:00",
+  "checked": "2026-12-30T16:50:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/4-inches-gets-us-started/",
@@ -24,10 +24,10 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2026-12-30T16:40:00+00:00",
+  "checked": "2026-12-30T16:50:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2026-12-30T08:29:25-0800",
+   "as_of": "2026-12-30T08:44:21-0800",
    "showing": "plan",
    "lifts": [
     {
@@ -274,7 +274,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2026-12-30T16:40:00+00:00",
+  "checked": "2026-12-30T16:50:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-30T03:30-08:00",
@@ -1651,7 +1651,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2026-12-30T16:40:00+00:00",
+  "checked": "2026-12-30T16:50:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-30T16:00+00:00",
@@ -1664,7 +1664,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2026-12-30T16:40:00+00:00",
+  "checked": "2026-12-30T16:50:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1685,7 +1685,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2026-12-30T16:40:00+00:00",
+  "checked": "2026-12-30T16:50:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1718,7 +1718,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2026-12-30T16:40:00+00:00",
+  "checked": "2026-12-30T16:50:00+00:00",
   "error": null,
   "data": {
    "published": "2026-12-30T15:00:00+00:00",
@@ -1898,12 +1898,12 @@
    ]
   }
  },
- "generated": "2026-12-30T16:40:00+00:00",
+ "generated": "2026-12-30T16:50:00+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2026-12-30T16:40:00+00:00",
+    "checked": "2026-12-30T16:50:00+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -1914,7 +1914,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2026-12-30T16:40:00+00:00",
+    "checked": "2026-12-30T16:50:00+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-30T01:00-08:00",
@@ -3291,7 +3291,7 @@
    },
    "current": {
     "ok": true,
-    "checked": "2026-12-30T16:40:00+00:00",
+    "checked": "2026-12-30T16:50:00+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-30T16:00+00:00",
@@ -3304,7 +3304,7 @@
    },
    "alerts": {
     "ok": true,
-    "checked": "2026-12-30T16:40:00+00:00",
+    "checked": "2026-12-30T16:50:00+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3320,7 +3320,7 @@
    "lifts": {
     "ok": false,
     "checked": null,
-    "error": "ValueError: Found only 0 of 11 Sugar Bowl lifts on the page",
+    "error": "ValueError: Found 0 of 11 Sugar Bowl lifts. Page 304699 chars, title 'App - Conditions - Sugar Bowl Resort', status section True, near Jerome: 'Jerome for lift access. Play hard, tread lightly, and apprec'",
     "data": null
    },
    "road": {
