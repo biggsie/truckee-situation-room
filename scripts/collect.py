@@ -406,9 +406,13 @@ def with_summary(new, old, what, text):
         return new
     try:
         new["summary"] = summarize(what, text)
+        if new["summary"] is None:
+            new["summary_error"] = "No ANTHROPIC_API_KEY secret in this run"
     except Exception as e:
         new["summary"] = None
-        print(f"  summary failed: {type(e).__name__}: {e}")
+        detail = e.read().decode("utf-8", "replace")[:160] if hasattr(e, "read") else ""
+        new["summary_error"] = f"{type(e).__name__}: {e} {detail}".strip()[:240]
+        print(f"  summary failed: {new['summary_error']}")
     return new
 
 
