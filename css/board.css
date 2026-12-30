@@ -77,7 +77,7 @@ button{font:inherit;color:inherit}
 .day .c{font-size:13px;line-height:15px;font-weight:600;color:#D3DCE1}
 .day .t{font-size:18px;line-height:20px;font-weight:700}.day .t i{font-style:normal;font-weight:500;color:#9FB0B8}
 .day .s{font-size:14px;line-height:20px;font-weight:700;color:#7CCBF2}.day .s b{font-size:19px;font-weight:800;color:#fff;margin-left:4px}
-.day .w{font-size:13px;line-height:16px;font-weight:600;color:#D3DCE1}.day .w b{font-weight:800;color:#fff}
+.day .w{font-size:12px;line-height:15px;font-weight:600;color:#D3DCE1;letter-spacing:-.1px}.day .w b{font-weight:800;color:#fff}
 #chart svg{position:absolute;left:0;bottom:0;display:block}
 
 .opensnow,.nws{top:640px;width:366px;height:166px;padding:10px 16px}
