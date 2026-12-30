@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2026-12-30T16:50:00+00:00",
+  "checked": "2026-12-30T17:00:01+00:00",
   "error": null,
   "data": {
    "id": "2026-12-30T10:58:00+00:00",
@@ -12,19 +12,19 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2026-12-30T16:50:00+00:00",
+  "checked": "2026-12-30T17:00:01+00:00",
   "error": null,
   "data": {
-   "id": "https://blog.palisadestahoe.com/weather/4-inches-gets-us-started/",
-   "title": "4 Inches Gets Us Started",
-   "link": "https://blog.palisadestahoe.com/weather/4-inches-gets-us-started/",
-   "issued": "2026-12-29T16:45:44+00:00",
-   "summary": "Heavy snow runs from tonight through Wednesday night, with **45 to 54 inches** at mid-mountain by Thursday morning. Rain may mix in at the base on Wednesday. Friday adds **23 to 29 inches**, likely the low end. Saturday clears before the next storm on Sunday."
+   "id": "https://blog.palisadestahoe.com/weather/wet-wednesday-morning-closed/",
+   "title": "Wet Wednesday Morning (Closed)",
+   "link": "https://blog.palisadestahoe.com/weather/wet-wednesday-morning-closed/",
+   "issued": "2026-12-30T16:45:58+00:00",
+   "summary": null
   }
  },
  "lifts": {
   "ok": true,
-  "checked": "2026-12-30T16:50:00+00:00",
+  "checked": "2026-12-30T17:00:01+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-30T08:44:21-0800",
@@ -274,7 +274,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2026-12-30T16:50:00+00:00",
+  "checked": "2026-12-30T17:00:01+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-30T03:30-08:00",
@@ -1651,7 +1651,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2026-12-30T16:50:00+00:00",
+  "checked": "2026-12-30T17:00:01+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-30T16:00+00:00",
@@ -1664,7 +1664,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2026-12-30T16:50:00+00:00",
+  "checked": "2026-12-30T17:00:01+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1685,7 +1685,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2026-12-30T16:50:00+00:00",
+  "checked": "2026-12-30T17:00:01+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1718,7 +1718,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2026-12-30T16:50:00+00:00",
+  "checked": "2026-12-30T17:00:01+00:00",
   "error": null,
   "data": {
    "published": "2026-12-30T15:00:00+00:00",
@@ -1898,12 +1898,12 @@
    ]
   }
  },
- "generated": "2026-12-30T16:50:00+00:00",
+ "generated": "2026-12-30T17:00:01+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2026-12-30T16:50:00+00:00",
+    "checked": "2026-12-30T17:00:01+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -1914,7 +1914,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2026-12-30T16:50:00+00:00",
+    "checked": "2026-12-30T17:00:01+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-30T01:00-08:00",
@@ -3291,12 +3291,12 @@
    },
    "current": {
     "ok": true,
-    "checked": "2026-12-30T16:50:00+00:00",
+    "checked": "2026-12-30T17:00:01+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-30T16:00+00:00",
      "temp": 30,
-     "feels_like": 15,
+     "feels_like": 16,
      "wind_mph": 29,
      "gust_mph": 62,
      "source": "NWS point forecast"
@@ -3304,7 +3304,7 @@
    },
    "alerts": {
     "ok": true,
-    "checked": "2026-12-30T16:50:00+00:00",
+    "checked": "2026-12-30T17:00:01+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3318,16 +3318,103 @@
     }
    },
    "lifts": {
-    "ok": false,
-    "checked": null,
-    "error": "ValueError: Found 0 of 11 Sugar Bowl lifts. Page 304699 chars, title 'App - Conditions - Sugar Bowl Resort', status section True, near Jerome: 'Jerome for lift access. Play hard, tread lightly, and apprec'",
-    "data": null
+    "ok": true,
+    "checked": "2026-12-30T17:00:01+00:00",
+    "error": null,
+    "data": {
+     "as_of": "2026-12-30T06:05-08:00",
+     "showing": "today",
+     "lifts": [
+      {
+       "id": "Jerome Hill Express",
+       "name": "Jerome Hill",
+       "side": "judah",
+       "status": "Closed",
+       "state": "closed"
+      },
+      {
+       "id": "Mt. Judah Express",
+       "name": "Mt. Judah",
+       "side": "judah",
+       "status": "Closed",
+       "state": "closed"
+      },
+      {
+       "id": "Summit Chair",
+       "name": "Summit",
+       "side": "judah",
+       "status": "Closed",
+       "state": "closed"
+      },
+      {
+       "id": "White Pine",
+       "name": "White Pine",
+       "side": "judah",
+       "status": "Closed",
+       "state": "closed"
+      },
+      {
+       "id": "Mt. Lincoln Express",
+       "name": "Mt. Lincoln",
+       "side": "village",
+       "status": "Closed",
+       "state": "closed"
+      },
+      {
+       "id": "Christmas Tree Express",
+       "name": "Christmas Tree",
+       "side": "village",
+       "status": "Closed",
+       "state": "closed"
+      },
+      {
+       "id": "Mt. Disney Express",
+       "name": "Mt. Disney",
+       "side": "village",
+       "status": "Closed",
+       "state": "closed"
+      },
+      {
+       "id": "Nob Hill",
+       "name": "Nob Hill",
+       "side": "village",
+       "status": "Closed",
+       "state": "closed"
+      },
+      {
+       "id": "Gondola",
+       "name": "Gondola",
+       "side": "village",
+       "status": "Closed",
+       "state": "closed"
+      },
+      {
+       "id": "Village Tow",
+       "name": "Village Tow",
+       "side": "village",
+       "status": "Closed",
+       "state": "closed"
+      },
+      {
+       "id": "Crow's Peak",
+       "name": "Crow's Peak",
+       "side": "village",
+       "status": "Closed",
+       "state": "closed"
+      }
+     ],
+     "changes": []
+    }
    },
    "road": {
-    "ok": false,
-    "checked": null,
-    "error": "ValueError: No Old 40 status on the page",
-    "data": null
+    "ok": true,
+    "checked": "2026-12-30T17:00:01+00:00",
+    "error": null,
+    "data": {
+     "status": "Closed",
+     "open": false,
+     "detail": "Highway Currently Closed"
+    }
    }
   }
  }
