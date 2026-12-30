@@ -14,9 +14,9 @@ button{font:inherit;color:inherit}
 .none{font-size:14.5px;font-weight:600;color:var(--dim)}
 
 .now{left:14px;top:14px;width:392px;height:52px;padding:0 10px 0 16px;display:flex;align-items:center;gap:14px}
-.clock{font-size:33px;line-height:38px;font-weight:800;letter-spacing:-1px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.clock{font-size:31px;line-height:38px;font-weight:800;letter-spacing:-1px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .nowtext{flex:1;min-width:0;font-size:13px;line-height:16px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.place{display:flex;align-items:center;gap:6px;margin:0 0 1px;padding:0;border:0;background:none;font-size:17px;line-height:21px;font-weight:800;cursor:pointer}
+.place{display:flex;align-items:center;gap:5px;margin:0 0 1px;padding:0;border:0;background:none;font-size:16px;letter-spacing:-.2px;line-height:21px;font-weight:800;cursor:pointer}
 .place svg{flex:none;color:var(--dim)}
 .mug{flex:none;width:38px;height:38px;padding:0;border:0;border-radius:12px;background:#EDF1F3;color:var(--ink);display:grid;place-items:center;cursor:pointer}
 .now{gap:10px}
