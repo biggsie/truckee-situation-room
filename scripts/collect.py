@@ -493,17 +493,18 @@ def parse_sugarbowl(html, old=None, now=None):
     names = [n for n in sb["judah"] + sb["village"] if n not in sb["hidden"]]
     lifts = []
     for name in names:
-        hit = re.search(re.escape(name) + r"\s+(Open|Closed|On[ -]Hold|Wind Hold|Hold|Scheduled|Delayed)\b", section, re.I)
+        pat = re.escape(name).replace("'", "['’]?") + r"((?:(?!Trail Status).){0,80}?)\b(Open|Closed|On[ -]Hold|Wind Hold|Hold|Scheduled|Delayed)\b"
+        hit = re.search(pat, section, re.I)
         if hit:
-            status = hit.group(1).title().replace("-", " ")
+            status = hit.group(2).title().replace("-", " ")
             lifts.append({"id": name, "name": short_name(name), "side": "judah" if name in sb["judah"] else "village",
                           "status": status, "state": SB_STATES.get(status.lower(), "closed")})
     if len(lifts) < len(names) / 2:
         title = re.search(r"(?is)<title>(.*?)</title>", html)
-        i = text.find("Jerome")
+        i = section.lower().find("jerome hill")
         raise ValueError(f"Found {len(lifts)} of {len(names)} Sugar Bowl lifts. Page {len(html)} chars, "
                          f"title {title.group(1).strip()[:40] if title else None!r}, status section {start >= 0}, "
-                         f"near Jerome: {text[i:i + 60] if i >= 0 else None!r}")
+                         f"near Jerome: {section[i:i + 140] if i >= 0 else None!r}")
     stamp = (now or datetime.now(TZ)).isoformat(timespec="minutes")
     before = {x["id"]: x["state"] for x in old.get("lifts", [])}
     same_day = old.get("as_of", "")[:10] == as_of.date().isoformat()
@@ -515,8 +516,11 @@ def parse_sugarbowl(html, old=None, now=None):
                             "status": x["status"]})
     order = {"open": 0, "hold": 1, "planned": 2, "closed": 3}
     lifts.sort(key=lambda x: order[x["state"]])
-    road = re.search(r"Old 40\s+(Open|Closed)\b\s*:?\s*(.*?)\s+(?:To receive|Summit\b|$)", text)
-    old40 = {"status": road.group(1), "open": road.group(1) == "Open", "detail": road.group(2).strip()[:120]} if road else None
+    road = re.search(r"Old 40((?:(?!Summit).){0,80}?)\b(Open|Closed)\b\s*:?\s*(.*?)\s+(?:To receive|Summit\b|$)", text)
+    old40 = {"status": road.group(2), "open": road.group(2) == "Open", "detail": road.group(3).strip()[:120]} if road else None
+    if not road:
+        j = text.find("Old 40")
+        old40 = {"unread": text[j:j + 160] if j >= 0 else None}
     return {"as_of": as_of.isoformat(timespec="minutes"), "showing": "today", "lifts": lifts, "changes": changes}, old40
 
 
@@ -555,8 +559,8 @@ def collect_place(key, place, board, now, failed):
             data, road["old_40"] = parse_sugarbowl(fetch(CONFIG["sugarbowl"]["conditions_url"]), o)
             return data
         def old40(o):
-            if not road.get("old_40"):
-                raise ValueError("No Old 40 status on the page")
+            if not road.get("old_40") or "unread" in road["old_40"]:
+                raise ValueError(f"No Old 40 status on the page: {(road.get('old_40') or {}).get('unread')!r}")
             return road["old_40"]
         run(here, "lifts", lifts_sb, old.get("lifts"), now, failed)
         run(here, "road", old40, old.get("road"), now, failed)
