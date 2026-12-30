@@ -389,7 +389,7 @@ def summarize(what, text):
     key = (os.environ.get("ANTHROPIC_API_KEY") or "").strip()
     if not key:
         return None
-    body = {"model": CONFIG["discussions"]["summary_model"], "max_tokens": 400,
+    body = {"model": CONFIG["discussions"]["summary_model"], "max_tokens": 4000,
             "messages": [{"role": "user", "content": PROMPT.format(what=what, text=text[:24000])}]}
     req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=json.dumps(body).encode(),
                                  headers={"x-api-key": key, "anthropic-version": "2023-06-01",
