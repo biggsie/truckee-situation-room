@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2026-12-30T15:00:01+00:00",
+  "checked": "2026-12-30T15:10:00+00:00",
   "error": null,
   "data": {
    "id": "2026-12-30T10:58:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2026-12-30T15:00:01+00:00",
+  "checked": "2026-12-30T15:10:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/4-inches-gets-us-started/",
@@ -24,10 +24,10 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2026-12-30T15:00:01+00:00",
+  "checked": "2026-12-30T15:10:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2026-12-30T06:44:22-0800",
+   "as_of": "2026-12-30T06:59:19-0800",
    "showing": "plan",
    "lifts": [
     {
@@ -274,7 +274,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2026-12-30T15:00:01+00:00",
+  "checked": "2026-12-30T15:10:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-30T03:30-08:00",
@@ -1482,7 +1482,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2026-12-30T15:00:01+00:00",
+  "checked": "2026-12-30T15:10:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-30T14:00+00:00",
@@ -1495,7 +1495,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2026-12-30T15:00:01+00:00",
+  "checked": "2026-12-30T15:10:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1516,7 +1516,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2026-12-30T15:00:01+00:00",
+  "checked": "2026-12-30T15:10:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1549,25 +1549,25 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2026-12-30T15:00:01+00:00",
+  "checked": "2026-12-30T15:10:00+00:00",
   "error": null,
   "data": {
-   "published": "2026-12-29T15:00:00+00:00",
-   "expires": "2026-12-30T12:00:00+00:00",
+   "published": "2026-12-30T15:00:00+00:00",
+   "expires": "2026-12-31T12:00:00+00:00",
    "author": "Andy Anderson",
    "danger": {
     "current": {
      "above": {
-      "level": 3,
-      "name": "Considerable"
+      "level": 5,
+      "name": "Extreme"
      },
      "near": {
-      "level": 3,
-      "name": "Considerable"
+      "level": 5,
+      "name": "Extreme"
      },
      "below": {
-      "level": 3,
-      "name": "Considerable"
+      "level": 5,
+      "name": "Extreme"
      }
     },
     "tomorrow": {
@@ -1588,7 +1588,7 @@
    "problems": [
     {
      "name": "Persistent Slab",
-     "likelihood": "likely",
+     "likelihood": "certain",
      "size": [
       "2",
       "3"
@@ -1621,11 +1621,11 @@
      ]
     },
     {
-     "name": "Wind Slab",
-     "likelihood": "likely",
+     "name": "Storm Slab",
+     "likelihood": "certain",
      "size": [
-      "1",
-      "2.5"
+      "1.5",
+      "3"
      ],
      "where": [
       [
@@ -1667,11 +1667,67 @@
       [
        "southeast",
        "near"
+      ],
+      [
+       "south",
+       "above"
+      ],
+      [
+       "southwest",
+       "above"
+      ],
+      [
+       "west",
+       "above"
+      ],
+      [
+       "south",
+       "near"
+      ],
+      [
+       "southwest",
+       "near"
+      ],
+      [
+       "west",
+       "near"
+      ],
+      [
+       "north",
+       "below"
+      ],
+      [
+       "northeast",
+       "below"
+      ],
+      [
+       "east",
+       "below"
+      ],
+      [
+       "southeast",
+       "below"
+      ],
+      [
+       "south",
+       "below"
+      ],
+      [
+       "southwest",
+       "below"
+      ],
+      [
+       "west",
+       "below"
+      ],
+      [
+       "northwest",
+       "below"
       ]
      ]
     }
    ]
   }
  },
- "generated": "2026-12-30T15:00:01+00:00"
+ "generated": "2026-12-30T15:10:00+00:00"
 }
