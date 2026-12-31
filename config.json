@@ -85,6 +85,9 @@
   "site": {
     "ask_url": "https://truckee-ask.brianbiggs.workers.dev"
   },
+  "palisades": {
+    "ops_feed": "https://blog.palisadestahoe.com/category/operations/feed/"
+  },
   "alibi": {
     "menu_url": "https://alibialeworks.com/truckee-public-house/alibi-truckee-menu/"
   }

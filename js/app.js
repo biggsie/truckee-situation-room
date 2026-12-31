@@ -73,6 +73,14 @@ function lifts(entry) {
   $('lifts').innerHTML = `<div>${col(a, an)}</div><div>${col(b, bn)}${log}</div>`;
 }
 
+// A notice from the Palisades operations blog, shown only while a day it covers is today or later.
+function notice(entry) {
+  const n = entry?.data, box = $('lift-notice');
+  const show = KEY === 'tahoe-donner' && n?.notice && (n.dates ?? []).some((d) => d >= local().date);
+  box.hidden = !show; $('lift-box').classList.toggle('has-notice', !!show);
+  if (show) box.innerHTML = `<b>${esc(n.notice)}</b> <span>Palisades blog, ${ago(n.issued)}</span>`;
+}
+
 // ------------------------------------------------------------ written forecasts
 const bold = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
 function written(b) {
@@ -86,7 +94,7 @@ function written(b) {
 // ------------------------------------------------------------ data
 function render() {
   board = view(raw);
-  outside(board.current); alerts(board.alerts); roads(board.roads, KEY === 'serene-lakes' ? (board.old_40 ?? {}) : null); lifts(board.lifts);
+  outside(board.current); alerts(board.alerts); roads(board.roads, KEY === 'serene-lakes' ? (board.old_40 ?? {}) : null); lifts(board.lifts); notice(board.palisades_notice);
   avalanche(board.avalanche, src);
   src('fc-src', board.forecast, board.forecast?.data ? `NWS, ${ago(board.forecast.data.as_of)}` : 'NWS', 90);
   days($('days'), board.forecast?.data); chart($('chart'), board.forecast?.data);

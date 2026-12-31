@@ -67,6 +67,11 @@ const SOURCES = {
     const items = d.beers.map((b) => `<li><b>${esc(b.name)}</b>${b.abv != null ? ` <span class="abv">${b.abv}%</span>` : ''}${b.tags.map((t) => `<span class="chip">${esc(t)}</span>`).join('')}<br>${esc(b.about)}</li>`).join('');
     return { when: `Alibi Ale Works menu, checked ${ago(e.checked)}`, html: `<ul class="tap">${items}</ul><p><a href="${esc(d.source)}" target="_blank" rel="noopener">Open Alibi's full menu</a></p>` };
   } },
+  palisades: { title: 'Palisades operations', wide: true, async fill(board) {
+    const n = board().palisades_notice?.data;
+    if (!n?.link) return { when: '', html: missing };
+    return { when: `Palisades Tahoe, ${ago(n.issued)}`, html: `<p class="openpost"><b>${esc(n.title)}</b> <a href="${esc(n.link)}" target="_blank" rel="noopener">Open in Safari</a></p><iframe src="${esc(n.link)}" title="${esc(n.title)}" referrerpolicy="no-referrer"></iframe>` };
+  } },
   opensnow: { title: 'OpenSnow', wide: true, async fill(board) {
     const o = board().opensnow?.data;
     if (!o?.link) return { when: '', html: missing };

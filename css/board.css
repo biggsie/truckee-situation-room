@@ -69,6 +69,10 @@ button{font:inherit;color:inherit}
 .lift.limited i{background:var(--slow)}.lift.limited em{color:#7A5300}
 .lift.hold i{border:0;border-radius:2px;background:#E8590C}.lift.hold em{color:#A83B00;font-weight:700}
 .lift.planned i{border-color:var(--go)}.lift.planned em{color:var(--dim);font-weight:700}
+.notice{margin:2px 0 7px;padding:7px 10px;border-radius:12px;background:#FFE7B8;color:#5A3A00;font-size:13.5px;line-height:17.5px;cursor:pointer}
+.notice b{font-weight:800}.notice span{font-size:12px;font-weight:600;opacity:.75;white-space:nowrap}
+.has-notice .lift{height:16.5px;font-size:13px}.has-notice .lift em{font-size:12px}.has-notice .lifthead b{font-size:16px;line-height:19px}
+.has-notice .changes{margin-top:8px;line-height:17px}
 .changes{margin-top:12px;padding:9px 10px;border-radius:14px;background:#EDF1F3;font-size:13px;line-height:18.5px;font-weight:700;white-space:nowrap;overflow:hidden}
 .changes b{display:block;font-size:14.5px;font-weight:800;margin-bottom:2px}
 .changes span{display:inline-block;width:37px;font-weight:600;color:var(--dim);font-variant-numeric:tabular-nums}
