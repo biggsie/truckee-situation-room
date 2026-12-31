@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2026-12-31T21:40:00+00:00",
+  "checked": "2026-12-31T21:50:00+00:00",
   "error": null,
   "data": {
    "id": "2026-12-31T10:28:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2026-12-31T21:40:00+00:00",
+  "checked": "2026-12-31T21:50:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/over-4-feet-2-days-to-go/",
@@ -24,10 +24,10 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2026-12-31T21:40:00+00:00",
+  "checked": "2026-12-31T21:50:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2026-12-31T13:29:09-0800",
+   "as_of": "2026-12-31T13:44:12-0800",
    "showing": "today",
    "lifts": [
     {
@@ -347,7 +347,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2026-12-31T21:40:00+00:00",
+  "checked": "2026-12-31T21:50:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-31T10:30-08:00",
@@ -1717,7 +1717,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2026-12-31T21:40:00+00:00",
+  "checked": "2026-12-31T21:50:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-31T19:00+00:00",
@@ -1730,7 +1730,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2026-12-31T21:40:00+00:00",
+  "checked": "2026-12-31T21:50:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1763,7 +1763,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2026-12-31T21:40:00+00:00",
+  "checked": "2026-12-31T21:50:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1783,12 +1783,12 @@
    "i80": {
     "eastbound": {
      "open": false,
-     "why": "Closed at Alta",
+     "why": "Is closed from Colfax (Placer Co) to the Nevada State line at 1332 hrs on",
      "chains": "R-2"
     },
     "westbound": {
      "open": false,
-     "why": "Closed at Truckee",
+     "why": "Is closed from Colfax (Placer Co) to the Nevada State line at 1332 hrs on",
      "chains": "R-2"
     }
    }
@@ -1796,7 +1796,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2026-12-31T21:40:00+00:00",
+  "checked": "2026-12-31T21:50:00+00:00",
   "error": null,
   "data": {
    "published": "2026-12-31T14:52:00+00:00",
@@ -1976,12 +1976,12 @@
    ]
   }
  },
- "generated": "2026-12-31T21:40:00+00:00",
+ "generated": "2026-12-31T21:50:00+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2026-12-31T21:40:00+00:00",
+    "checked": "2026-12-31T21:50:00+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -1992,17 +1992,17 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2026-12-31T21:40:00+00:00",
+    "checked": "2026-12-31T21:50:00+00:00",
     "error": null,
     "data": {
-     "as_of": "2026-12-31T10:31-08:00",
+     "as_of": "2026-12-31T13:41-08:00",
      "days": [
       {
        "date": "2026-12-31",
        "high": 28,
        "low": 18,
        "chance": 100,
-       "snow_in": 13.8,
+       "snow_in": 9.2,
        "day": {
         "weather": [
          {
@@ -3208,9 +3208,9 @@
        "inches": 3.2
       },
       {
-       "from": "2026-12-31T04:00-08:00",
+       "from": "2026-12-31T07:00-08:00",
        "to": "2026-12-31T10:00-08:00",
-       "inches": 9.2
+       "inches": 4.6
       },
       {
        "from": "2026-12-31T10:00-08:00",
@@ -3362,7 +3362,7 @@
    },
    "current": {
     "ok": true,
-    "checked": "2026-12-31T21:40:00+00:00",
+    "checked": "2026-12-31T21:50:00+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-31T21:00+00:00",
@@ -3375,7 +3375,7 @@
    },
    "alerts": {
     "ok": true,
-    "checked": "2026-12-31T21:40:00+00:00",
+    "checked": "2026-12-31T21:50:00+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3390,7 +3390,7 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2026-12-31T21:40:00+00:00",
+    "checked": "2026-12-31T21:50:00+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-31T12:47-08:00",
@@ -3568,7 +3568,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2026-12-31T21:40:00+00:00",
+    "checked": "2026-12-31T21:50:00+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3580,7 +3580,7 @@
  },
  "alibi": {
   "ok": true,
-  "checked": "2026-12-31T21:40:00+00:00",
+  "checked": "2026-12-31T21:50:00+00:00",
   "error": null,
   "data": {
    "beers": [
@@ -3754,7 +3754,7 @@
  },
  "palisades_notice": {
   "ok": true,
-  "checked": "2026-12-31T21:40:00+00:00",
+  "checked": "2026-12-31T21:50:00+00:00",
   "error": null,
   "data": {
    "ids": [
