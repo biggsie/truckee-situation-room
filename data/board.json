@@ -1,18 +1,18 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2026-12-31T22:10:00+00:00",
+  "checked": "2026-12-31T22:20:00+00:00",
   "error": null,
   "data": {
-   "id": "2026-12-31T10:28:00+00:00",
-   "issued": "2026-12-31T10:28:00+00:00",
-   "opening": "While the peak winds have already passed, periods of heavy snow will continue in the Sierra through this afternoon, with another push of snow into most lower elevations during the day today.",
-   "summary": "Heavy snow and blizzard winds in the Sierra peak today, with up to 3 inches an hour through mid-afternoon. Light snow lingers in Tahoe until about midday Friday, then Saturday brings a break. Another storm arrives late Saturday night, bringing **3 to 8 inches** to Tahoe and about a foot near the crest."
+   "id": "2026-12-31T22:14:00+00:00",
+   "issued": "2026-12-31T22:14:00+00:00",
+   "opening": "Peak winds have subsided, but heavy Sierra snow continues through this afternoon, with more snow for lower elevations such as the foothills, and rain/snow mix possible on valley floors. Expect a brief break tonight before snow spreads back north on Friday. Snow tapers as it moves east Friday night.",
+   "summary": "Blizzard winds on high peaks ease this afternoon, and snow tapers. A brief break comes tonight, then snow returns Friday, with **4-10 inches** for Tahoe by Friday night. Saturday is quiet, then late Saturday night into Sunday brings about **a foot** up high."
   }
  },
  "opensnow": {
   "ok": true,
-  "checked": "2026-12-31T22:10:00+00:00",
+  "checked": "2026-12-31T22:20:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/over-4-feet-2-days-to-go/",
@@ -24,10 +24,10 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2026-12-31T22:10:00+00:00",
+  "checked": "2026-12-31T22:20:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2026-12-31T13:59:09-0800",
+   "as_of": "2026-12-31T14:14:10-0800",
    "showing": "today",
    "lifts": [
     {
@@ -347,7 +347,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2026-12-31T22:10:00+00:00",
+  "checked": "2026-12-31T22:20:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-31T10:30-08:00",
@@ -1717,7 +1717,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2026-12-31T22:10:00+00:00",
+  "checked": "2026-12-31T22:20:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-31T22:00+00:00",
@@ -1730,7 +1730,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2026-12-31T22:10:00+00:00",
+  "checked": "2026-12-31T22:20:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1763,7 +1763,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2026-12-31T22:10:00+00:00",
+  "checked": "2026-12-31T22:20:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1796,7 +1796,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2026-12-31T22:10:00+00:00",
+  "checked": "2026-12-31T22:20:00+00:00",
   "error": null,
   "data": {
    "published": "2026-12-31T14:52:00+00:00",
@@ -1976,12 +1976,12 @@
    ]
   }
  },
- "generated": "2026-12-31T22:10:00+00:00",
+ "generated": "2026-12-31T22:20:00+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2026-12-31T22:10:00+00:00",
+    "checked": "2026-12-31T22:20:00+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -1992,7 +1992,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2026-12-31T22:10:00+00:00",
+    "checked": "2026-12-31T22:20:00+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-31T13:41-08:00",
@@ -3362,7 +3362,7 @@
    },
    "current": {
     "ok": true,
-    "checked": "2026-12-31T22:10:00+00:00",
+    "checked": "2026-12-31T22:20:00+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-31T22:00+00:00",
@@ -3375,7 +3375,7 @@
    },
    "alerts": {
     "ok": true,
-    "checked": "2026-12-31T22:10:00+00:00",
+    "checked": "2026-12-31T22:20:00+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3390,7 +3390,7 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2026-12-31T22:10:00+00:00",
+    "checked": "2026-12-31T22:20:00+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-31T12:47-08:00",
@@ -3568,7 +3568,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2026-12-31T22:10:00+00:00",
+    "checked": "2026-12-31T22:20:00+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3580,7 +3580,7 @@
  },
  "alibi": {
   "ok": true,
-  "checked": "2026-12-31T22:10:00+00:00",
+  "checked": "2026-12-31T22:20:00+00:00",
   "error": null,
   "data": {
    "beers": [
@@ -3754,7 +3754,7 @@
  },
  "palisades_notice": {
   "ok": true,
-  "checked": "2026-12-31T22:10:00+00:00",
+  "checked": "2026-12-31T22:20:00+00:00",
   "error": null,
   "data": {
    "ids": [
