@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2026-12-31T13:30:01+00:00",
+  "checked": "2026-12-31T13:40:00+00:00",
   "error": null,
   "data": {
    "id": "2026-12-31T10:28:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2026-12-31T13:30:01+00:00",
+  "checked": "2026-12-31T13:40:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/wet-wednesday-morning-closed/",
@@ -24,10 +24,10 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2026-12-31T13:30:01+00:00",
+  "checked": "2026-12-31T13:40:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2026-12-31T05:14:22-0800",
+   "as_of": "2026-12-31T05:23:24-0800",
    "showing": "plan",
    "lifts": [
     {
@@ -274,7 +274,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2026-12-31T13:30:01+00:00",
+  "checked": "2026-12-31T13:40:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-31T03:30-08:00",
@@ -1650,7 +1650,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2026-12-31T13:30:01+00:00",
+  "checked": "2026-12-31T13:40:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-31T13:00+00:00",
@@ -1663,7 +1663,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2026-12-31T13:30:01+00:00",
+  "checked": "2026-12-31T13:40:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1684,7 +1684,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2026-12-31T13:30:01+00:00",
+  "checked": "2026-12-31T13:40:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1717,7 +1717,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2026-12-31T13:30:01+00:00",
+  "checked": "2026-12-31T13:40:00+00:00",
   "error": null,
   "data": {
    "published": "2026-12-30T15:00:00+00:00",
@@ -1897,12 +1897,12 @@
    ]
   }
  },
- "generated": "2026-12-31T13:30:01+00:00",
+ "generated": "2026-12-31T13:40:00+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2026-12-31T13:30:01+00:00",
+    "checked": "2026-12-31T13:40:00+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -1913,7 +1913,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2026-12-31T13:30:01+00:00",
+    "checked": "2026-12-31T13:40:00+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-31T01:00-08:00",
@@ -3284,7 +3284,7 @@
    },
    "current": {
     "ok": true,
-    "checked": "2026-12-31T13:30:01+00:00",
+    "checked": "2026-12-31T13:40:00+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-31T13:00+00:00",
@@ -3297,7 +3297,7 @@
    },
    "alerts": {
     "ok": true,
-    "checked": "2026-12-31T13:30:01+00:00",
+    "checked": "2026-12-31T13:40:00+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3312,25 +3312,74 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2026-12-31T13:30:01+00:00",
+    "checked": "2026-12-31T13:40:00+00:00",
     "error": null,
     "data": {
-     "as_of": "2026-12-30T15:33-08:00",
+     "as_of": "2026-12-31T05:27-08:00",
      "showing": "today",
      "lifts": [
       {
        "id": "Jerome Hill Express",
        "name": "Jerome Hill",
        "side": "judah",
-       "status": "Closed",
-       "state": "closed"
+       "status": "Hold",
+       "state": "hold"
       },
       {
        "id": "Mt. Judah Express",
        "name": "Mt. Judah",
        "side": "judah",
-       "status": "Closed",
-       "state": "closed"
+       "status": "Hold",
+       "state": "hold"
+      },
+      {
+       "id": "White Pine",
+       "name": "White Pine",
+       "side": "judah",
+       "status": "Hold",
+       "state": "hold"
+      },
+      {
+       "id": "Mt. Lincoln Express",
+       "name": "Mt. Lincoln",
+       "side": "village",
+       "status": "Hold",
+       "state": "hold"
+      },
+      {
+       "id": "Christmas Tree Express",
+       "name": "Christmas Tree",
+       "side": "village",
+       "status": "Hold",
+       "state": "hold"
+      },
+      {
+       "id": "Mt. Disney Express",
+       "name": "Mt. Disney",
+       "side": "village",
+       "status": "Hold",
+       "state": "hold"
+      },
+      {
+       "id": "Nob Hill",
+       "name": "Nob Hill",
+       "side": "village",
+       "status": "Hold",
+       "state": "hold"
+      },
+      {
+       "id": "Village Tow",
+       "name": "Village Tow",
+       "side": "village",
+       "status": "Hold",
+       "state": "hold"
+      },
+      {
+       "id": "Crow's Peak",
+       "name": "Crow's Peak",
+       "side": "village",
+       "status": "Hold",
+       "state": "hold"
       },
       {
        "id": "Summit Chair",
@@ -3340,57 +3389,8 @@
        "state": "closed"
       },
       {
-       "id": "White Pine",
-       "name": "White Pine",
-       "side": "judah",
-       "status": "Closed",
-       "state": "closed"
-      },
-      {
-       "id": "Mt. Lincoln Express",
-       "name": "Mt. Lincoln",
-       "side": "village",
-       "status": "Closed",
-       "state": "closed"
-      },
-      {
-       "id": "Christmas Tree Express",
-       "name": "Christmas Tree",
-       "side": "village",
-       "status": "Closed",
-       "state": "closed"
-      },
-      {
-       "id": "Mt. Disney Express",
-       "name": "Mt. Disney",
-       "side": "village",
-       "status": "Closed",
-       "state": "closed"
-      },
-      {
-       "id": "Nob Hill",
-       "name": "Nob Hill",
-       "side": "village",
-       "status": "Closed",
-       "state": "closed"
-      },
-      {
        "id": "Gondola",
        "name": "Gondola",
-       "side": "village",
-       "status": "Closed",
-       "state": "closed"
-      },
-      {
-       "id": "Village Tow",
-       "name": "Village Tow",
-       "side": "village",
-       "status": "Closed",
-       "state": "closed"
-      },
-      {
-       "id": "Crow's Peak",
-       "name": "Crow's Peak",
        "side": "village",
        "status": "Closed",
        "state": "closed"
@@ -3401,7 +3401,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2026-12-31T13:30:01+00:00",
+    "checked": "2026-12-31T13:40:00+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3413,7 +3413,7 @@
  },
  "alibi": {
   "ok": true,
-  "checked": "2026-12-31T13:30:01+00:00",
+  "checked": "2026-12-31T13:40:00+00:00",
   "error": null,
   "data": {
    "beers": [
