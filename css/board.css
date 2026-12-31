@@ -63,7 +63,7 @@ button{font:inherit;color:inherit}
 .lifthead b{font-size:17px;line-height:21px;font-weight:800}.lifthead span{font-size:13.5px;font-weight:600}
 .lift{display:flex;align-items:center;height:20.6px;font-size:14px;font-weight:500;color:var(--mute);white-space:nowrap}
 .lift i{flex:none;width:10px;height:10px;border-radius:5px;margin-right:7px;border:2px solid #9AA8AF}
-.lift span{flex:1}.lift em{font-style:normal;font-size:13px}
+.lift span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}.lift em{font-style:normal;font-size:13px;margin-left:6px}
 .lift.open,.lift.hold,.lift.planned{color:var(--ink);font-weight:800}
 .lift.open i{border:0;background:var(--go)}.lift.open em{color:#0F6B39;font-weight:700}
 .lift.limited i{background:var(--slow)}.lift.limited em{color:#7A5300}
