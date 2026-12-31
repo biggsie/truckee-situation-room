@@ -2,6 +2,7 @@
 import { $, store, esc, local, time, longDay, siteConfig } from './util.js';
 import { trafficNow } from './traffic.js';
 import { HERE } from './places.js';
+import { track } from './track.js';
 const MODEL = 'claude-sonnet-5-6';
 const RULES = `You answer questions for a family standing at a kitchen display in their house near Truckee and Palisades Tahoe. Your answer is read aloud.
 - One to four short spoken sentences. No lists, headings, links or symbols. Say numbers the way a person would.
@@ -71,7 +72,9 @@ function line(cls, text) {
   return p;
 }
 let released = Promise.resolve(); // settles once the microphone has been let go
-async function ask(question) {
+async function ask(question, via = 'typed') {
+  // GA4 keeps at most 100 characters of a parameter.
+  track('ask_question', { question: question.slice(0, 100), question_length: question.length, input: via });
   const key = store.get('settings', {}).claude, relay = (await siteConfig()).ask_url;
   line('me', question);
   if (!key && !relay) { line('err', 'Add a Claude API key in Settings first.'); return; }
@@ -117,7 +120,7 @@ function release() {
 function talk(auto) {
   const R = window.SpeechRecognition || window.webkitSpeechRecognition, mic = $('mic');
   // A second tap means "done talking": ask straight away rather than waiting on onend.
-  if (hearing) { const said = release(); $('q').value = ''; if (said) ask(said); else convo = false; return; }
+  if (hearing) { const said = release(); $('q').value = ''; if (said) ask(said, 'voice'); else convo = false; return; }
   if (!auto) convo = true;
   speechSynthesis?.cancel();
   try { if (navigator.audioSession) navigator.audioSession.type = 'auto'; } catch {}
@@ -132,7 +135,7 @@ function talk(auto) {
     if (auto) line('err', 'Tap Talk to answer.');
     else { line('err', 'The microphone did not work here. Tap the microphone key on the keyboard instead.'); $('q').focus(); }
   };
-  rec.onend = () => { const said = release(); $('q').value = ''; if (said) ask(said); else convo = false; };
+  rec.onend = () => { const said = release(); $('q').value = ''; if (said) ask(said, 'voice'); else convo = false; };
   rec.auto = !!auto;
   try { rec.start(); } catch { release(); convo = false; if (auto) line('err', 'Tap Talk to answer.'); }
 }

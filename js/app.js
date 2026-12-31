@@ -2,6 +2,7 @@ import { $, esc, parse, time, local, until, store, ago } from './util.js';
 import { radar } from './radar.js';
 import { traffic, onSettings, resetTraffic, used, cap } from './traffic.js';
 import { setupAsk } from './ask.js';
+import './track.js';
 import { days, chart } from './forecast.js';
 import { avalanche } from './avalanche.js';
 import { setupReader } from './reader.js';
