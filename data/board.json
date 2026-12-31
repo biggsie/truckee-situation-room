@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2026-12-31T21:50:00+00:00",
+  "checked": "2026-12-31T22:00:01+00:00",
   "error": null,
   "data": {
    "id": "2026-12-31T10:28:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2026-12-31T21:50:00+00:00",
+  "checked": "2026-12-31T22:00:01+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/over-4-feet-2-days-to-go/",
@@ -24,7 +24,7 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2026-12-31T21:50:00+00:00",
+  "checked": "2026-12-31T22:00:01+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-31T13:44:12-0800",
@@ -347,7 +347,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2026-12-31T21:50:00+00:00",
+  "checked": "2026-12-31T22:00:01+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-31T10:30-08:00",
@@ -1717,12 +1717,12 @@
  },
  "current": {
   "ok": true,
-  "checked": "2026-12-31T21:50:00+00:00",
+  "checked": "2026-12-31T22:00:01+00:00",
   "error": null,
   "data": {
-   "as_of": "2026-12-31T19:00+00:00",
-   "temp": 28,
-   "feels_like": 19,
+   "as_of": "2026-12-31T22:00+00:00",
+   "temp": 29,
+   "feels_like": 20,
    "wind_mph": 9,
    "gust_mph": 22,
    "source": "NWS point forecast"
@@ -1730,7 +1730,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2026-12-31T21:50:00+00:00",
+  "checked": "2026-12-31T22:00:01+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1763,7 +1763,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2026-12-31T21:50:00+00:00",
+  "checked": "2026-12-31T22:00:01+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1796,7 +1796,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2026-12-31T21:50:00+00:00",
+  "checked": "2026-12-31T22:00:01+00:00",
   "error": null,
   "data": {
    "published": "2026-12-31T14:52:00+00:00",
@@ -1976,12 +1976,12 @@
    ]
   }
  },
- "generated": "2026-12-31T21:50:00+00:00",
+ "generated": "2026-12-31T22:00:01+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2026-12-31T21:50:00+00:00",
+    "checked": "2026-12-31T22:00:01+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -1992,7 +1992,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2026-12-31T21:50:00+00:00",
+    "checked": "2026-12-31T22:00:01+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-31T13:41-08:00",
@@ -3362,20 +3362,20 @@
    },
    "current": {
     "ok": true,
-    "checked": "2026-12-31T21:50:00+00:00",
+    "checked": "2026-12-31T22:00:01+00:00",
     "error": null,
     "data": {
-     "as_of": "2026-12-31T21:00+00:00",
-     "temp": 27,
-     "feels_like": 17,
+     "as_of": "2026-12-31T22:00+00:00",
+     "temp": 26,
+     "feels_like": 16,
      "wind_mph": 10,
-     "gust_mph": 30,
+     "gust_mph": 29,
      "source": "NWS point forecast"
     }
    },
    "alerts": {
     "ok": true,
-    "checked": "2026-12-31T21:50:00+00:00",
+    "checked": "2026-12-31T22:00:01+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3390,7 +3390,7 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2026-12-31T21:50:00+00:00",
+    "checked": "2026-12-31T22:00:01+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-31T12:47-08:00",
@@ -3568,7 +3568,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2026-12-31T21:50:00+00:00",
+    "checked": "2026-12-31T22:00:01+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3580,7 +3580,7 @@
  },
  "alibi": {
   "ok": true,
-  "checked": "2026-12-31T21:50:00+00:00",
+  "checked": "2026-12-31T22:00:01+00:00",
   "error": null,
   "data": {
    "beers": [
@@ -3754,23 +3754,22 @@
  },
  "palisades_notice": {
   "ok": true,
-  "checked": "2026-12-31T21:50:00+00:00",
+  "checked": "2026-12-31T22:00:01+00:00",
   "error": null,
   "data": {
    "ids": [
     "https://blog.palisadestahoe.com/operations/december-31-operations-update/",
-    "https://blog.palisadestahoe.com/operations/december-30-operations-update/",
-    "https://blog.palisadestahoe.com/operations/december-29-operations-update/"
+    "https://blog.palisadestahoe.com/operations/december-30-operations-update/"
    ],
-   "notice": "Thursday: Palisades closed, Alpine open on Treeline Cirque and Roundhouse only. Delays expected Friday and Saturday at both mountains.",
+   "notice": "Palisades closed Thursday; Alpine open on limited terrain only. Delayed openings expected Friday and Saturday at both mountains.",
    "dates": [
     "2026-12-31",
     "2027-01-01",
     "2027-01-02"
    ],
-   "link": "https://blog.palisadestahoe.com/operations/december-30-operations-update/",
-   "title": "Operations Update: Working Through the Storm",
-   "issued": "2026-12-31T17:16:59+00:00"
+   "link": "https://blog.palisadestahoe.com/operations/december-31-operations-update/",
+   "title": "Operations Update: New Year, Fresh Snow, & the Holiday Weekend Outlook",
+   "issued": "2026-12-31T21:30:17+00:00"
   }
  }
 }
