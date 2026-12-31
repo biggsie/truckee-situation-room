@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2026-12-31T16:30:01+00:00",
+  "checked": "2026-12-31T16:40:00+00:00",
   "error": null,
   "data": {
    "id": "2026-12-31T10:28:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2026-12-31T16:30:01+00:00",
+  "checked": "2026-12-31T16:40:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/wet-wednesday-morning-closed/",
@@ -24,10 +24,10 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2026-12-31T16:30:01+00:00",
+  "checked": "2026-12-31T16:40:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2026-12-31T08:14:22-0800",
+   "as_of": "2026-12-31T08:29:29-0800",
    "showing": "plan",
    "lifts": [
     {
@@ -274,7 +274,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2026-12-31T16:30:01+00:00",
+  "checked": "2026-12-31T16:40:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-31T03:30-08:00",
@@ -1650,7 +1650,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2026-12-31T16:30:01+00:00",
+  "checked": "2026-12-31T16:40:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-31T16:00+00:00",
@@ -1663,7 +1663,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2026-12-31T16:30:01+00:00",
+  "checked": "2026-12-31T16:40:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1729,7 +1729,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2026-12-31T16:30:01+00:00",
+  "checked": "2026-12-31T16:40:00+00:00",
   "error": null,
   "data": {
    "published": "2026-12-31T14:52:00+00:00",
@@ -1909,12 +1909,12 @@
    ]
   }
  },
- "generated": "2026-12-31T16:30:01+00:00",
+ "generated": "2026-12-31T16:40:00+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2026-12-31T16:30:01+00:00",
+    "checked": "2026-12-31T16:40:00+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -1925,7 +1925,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2026-12-31T16:30:01+00:00",
+    "checked": "2026-12-31T16:40:00+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-31T01:00-08:00",
@@ -3296,7 +3296,7 @@
    },
    "current": {
     "ok": true,
-    "checked": "2026-12-31T16:30:01+00:00",
+    "checked": "2026-12-31T16:40:00+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-31T16:00+00:00",
@@ -3309,7 +3309,7 @@
    },
    "alerts": {
     "ok": true,
-    "checked": "2026-12-31T16:30:01+00:00",
+    "checked": "2026-12-31T16:40:00+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3324,7 +3324,7 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2026-12-31T16:30:01+00:00",
+    "checked": "2026-12-31T16:40:00+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-31T05:27-08:00",
@@ -3413,7 +3413,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2026-12-31T16:30:01+00:00",
+    "checked": "2026-12-31T16:40:00+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3425,7 +3425,7 @@
  },
  "alibi": {
   "ok": true,
-  "checked": "2026-12-31T16:30:01+00:00",
+  "checked": "2026-12-31T16:40:00+00:00",
   "error": null,
   "data": {
    "beers": [
@@ -3595,6 +3595,24 @@
     }
    ],
    "source": "https://alibialeworks.com/truckee-public-house/alibi-truckee-menu/"
+  }
+ },
+ "palisades_notice": {
+  "ok": true,
+  "checked": "2026-12-31T16:40:00+00:00",
+  "error": null,
+  "data": {
+   "ids": [
+    "https://blog.palisadestahoe.com/operations/december-30-operations-update/",
+    "https://blog.palisadestahoe.com/operations/december-29-operations-update/"
+   ],
+   "notice": "Palisades is closed Thursday. Alpine hopes to open only Treeline Cirque to mid-station, with big delays, if conditions allow.",
+   "dates": [
+    "2026-12-31"
+   ],
+   "link": "https://blog.palisadestahoe.com/operations/december-30-operations-update/",
+   "title": "Operations Update: Working Through the Storm",
+   "issued": "2026-12-30T23:05:28+00:00"
   }
  }
 }
