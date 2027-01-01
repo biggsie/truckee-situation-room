@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2027-01-01T17:00:00+00:00",
+  "checked": "2027-01-01T17:10:01+00:00",
   "error": null,
   "data": {
    "id": "2027-01-01T10:14:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2027-01-01T17:00:00+00:00",
+  "checked": "2027-01-01T17:10:01+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/7-feet-counting-for-the-week/",
@@ -24,116 +24,109 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2027-01-01T17:00:00+00:00",
+  "checked": "2027-01-01T17:10:01+00:00",
   "error": null,
   "data": {
-   "as_of": "2027-01-01T08:44:05-0800",
-   "showing": "plan",
+   "as_of": "2027-01-01T09:00:18-0800",
+   "showing": "today",
    "lifts": [
-    {
-     "id": "summit-express",
-     "name": "Summit",
-     "side": "alpine",
-     "status": "Delayed",
-     "state": "hold"
-    },
-    {
-     "id": "ahsoka",
-     "name": "Ahsoka",
-     "side": "palisades",
-     "status": "Anticipated Weather Impact",
-     "state": "planned"
-    },
-    {
-     "id": "far-east-express",
-     "name": "Far East",
-     "side": "palisades",
-     "status": "Anticipated Weather Impact",
-     "state": "planned"
-    },
-    {
-     "id": "first-venture",
-     "name": "First Venture",
-     "side": "palisades",
-     "status": "Anticipated Weather Impact",
-     "state": "planned"
-    },
-    {
-     "id": "red-dog",
-     "name": "Red Dog",
-     "side": "palisades",
-     "status": "Anticipated Weather Impact",
-     "state": "planned"
-    },
-    {
-     "id": "resort-chair",
-     "name": "Resort Chair",
-     "side": "palisades",
-     "status": "Anticipated Weather Impact",
-     "state": "planned"
-    },
-    {
-     "id": "base-to-base-gondola-to-alpine",
-     "name": "Base to Base",
-     "side": "palisades",
-     "status": "Anticipated Weather Impact",
-     "state": "planned"
-    },
-    {
-     "id": "exhibition",
-     "name": "Exhibition",
-     "side": "palisades",
-     "status": "Anticipated Weather Impact",
-     "state": "planned"
-    },
-    {
-     "id": "kt-22-express",
-     "name": "KT-22",
-     "side": "palisades",
-     "status": "Anticipated Weather Impact",
-     "state": "planned"
-    },
-    {
-     "id": "roundhouse",
-     "name": "Roundhouse",
-     "side": "alpine",
-     "status": "Scheduled",
-     "state": "planned"
-    },
-    {
-     "id": "yellow",
-     "name": "Yellow",
-     "side": "alpine",
-     "status": "Anticipated Weather Impact",
-     "state": "planned"
-    },
     {
      "id": "meadow",
      "name": "Meadow",
      "side": "alpine",
-     "status": "Scheduled",
-     "state": "planned"
-    },
-    {
-     "id": "scott",
-     "name": "Scott",
-     "side": "alpine",
-     "status": "Anticipated Weather Impact",
-     "state": "planned"
+     "status": "Open",
+     "state": "open"
     },
     {
      "id": "subway",
      "name": "Subway",
      "side": "alpine",
-     "status": "Scheduled",
-     "state": "planned"
+     "status": "Open",
+     "state": "open"
     },
     {
      "id": "treeline-cirque",
      "name": "Treeline Cirque",
      "side": "alpine",
-     "status": "Scheduled",
-     "state": "planned"
+     "status": "Open to Mid-Station Only",
+     "state": "open"
+    },
+    {
+     "id": "ahsoka",
+     "name": "Ahsoka",
+     "side": "palisades",
+     "status": "Delayed",
+     "state": "hold"
+    },
+    {
+     "id": "far-east-express",
+     "name": "Far East",
+     "side": "palisades",
+     "status": "Delayed",
+     "state": "hold"
+    },
+    {
+     "id": "first-venture",
+     "name": "First Venture",
+     "side": "palisades",
+     "status": "Delayed",
+     "state": "hold"
+    },
+    {
+     "id": "red-dog",
+     "name": "Red Dog",
+     "side": "palisades",
+     "status": "Delayed",
+     "state": "hold"
+    },
+    {
+     "id": "resort-chair",
+     "name": "Resort Chair",
+     "side": "palisades",
+     "status": "Delayed",
+     "state": "hold"
+    },
+    {
+     "id": "base-to-base-gondola-to-alpine",
+     "name": "Base to Base",
+     "side": "palisades",
+     "status": "Delayed",
+     "state": "hold"
+    },
+    {
+     "id": "exhibition",
+     "name": "Exhibition",
+     "side": "palisades",
+     "status": "Delayed",
+     "state": "hold"
+    },
+    {
+     "id": "kt-22-express",
+     "name": "KT-22",
+     "side": "palisades",
+     "status": "Delayed",
+     "state": "hold"
+    },
+    {
+     "id": "base-to-base-gondola-to-palisades",
+     "name": "Base to Base",
+     "side": "alpine",
+     "status": "Delayed",
+     "state": "hold"
+    },
+    {
+     "id": "summit-express",
+     "name": "Summit",
+     "side": "alpine",
+     "status": "Wind Hold",
+     "state": "hold"
+    },
+    {
+     "id": "scott",
+     "name": "Scott",
+     "side": "alpine",
+     "status": "Delayed",
+     "state": "hold"
     },
     {
      "id": "headwall-express",
@@ -241,17 +234,24 @@
      "state": "closed"
     },
     {
-     "id": "base-to-base-gondola-to-palisades",
-     "name": "Base to Base",
+     "id": "kangaroo",
+     "name": "Kangaroo",
      "side": "alpine",
      "status": "Closed",
      "state": "closed"
     },
     {
-     "id": "kangaroo",
-     "name": "Kangaroo",
+     "id": "roundhouse",
+     "name": "Roundhouse",
      "side": "alpine",
-     "status": "Closed",
+     "status": "Patrol Hold",
+     "state": "closed"
+    },
+    {
+     "id": "yellow",
+     "name": "Yellow",
+     "side": "alpine",
+     "status": "Mechanical Hold",
      "state": "closed"
     },
     {
@@ -269,12 +269,117 @@
      "state": "closed"
     }
    ],
-   "changes": []
+   "changes": [
+    {
+     "time": "2027-01-01T09:00-08:00",
+     "lift": "Ahsoka",
+     "side": "palisades",
+     "from": "planned",
+     "to": "hold",
+     "status": "Delayed"
+    },
+    {
+     "time": "2027-01-01T09:00-08:00",
+     "lift": "Far East",
+     "side": "palisades",
+     "from": "planned",
+     "to": "hold",
+     "status": "Delayed"
+    },
+    {
+     "time": "2027-01-01T09:00-08:00",
+     "lift": "First Venture",
+     "side": "palisades",
+     "from": "planned",
+     "to": "hold",
+     "status": "Delayed"
+    },
+    {
+     "time": "2027-01-01T09:00-08:00",
+     "lift": "Red Dog",
+     "side": "palisades",
+     "from": "planned",
+     "to": "hold",
+     "status": "Delayed"
+    },
+    {
+     "time": "2027-01-01T09:00-08:00",
+     "lift": "Resort Chair",
+     "side": "palisades",
+     "from": "planned",
+     "to": "hold",
+     "status": "Delayed"
+    },
+    {
+     "time": "2027-01-01T09:00-08:00",
+     "lift": "Base to Base",
+     "side": "palisades",
+     "from": "planned",
+     "to": "hold",
+     "status": "Delayed"
+    },
+    {
+     "time": "2027-01-01T09:00-08:00",
+     "lift": "Exhibition",
+     "side": "palisades",
+     "from": "planned",
+     "to": "hold",
+     "status": "Delayed"
+    },
+    {
+     "time": "2027-01-01T09:00-08:00",
+     "lift": "KT-22",
+     "side": "palisades",
+     "from": "planned",
+     "to": "hold",
+     "status": "Delayed"
+    },
+    {
+     "time": "2027-01-01T09:00-08:00",
+     "lift": "Base to Base",
+     "side": "alpine",
+     "from": "closed",
+     "to": "hold",
+     "status": "Delayed"
+    },
+    {
+     "time": "2027-01-01T09:00-08:00",
+     "lift": "Meadow",
+     "side": "alpine",
+     "from": "planned",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2027-01-01T09:00-08:00",
+     "lift": "Scott",
+     "side": "alpine",
+     "from": "planned",
+     "to": "hold",
+     "status": "Delayed"
+    },
+    {
+     "time": "2027-01-01T09:00-08:00",
+     "lift": "Subway",
+     "side": "alpine",
+     "from": "planned",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2027-01-01T09:00-08:00",
+     "lift": "Treeline Cirque",
+     "side": "alpine",
+     "from": "planned",
+     "to": "open",
+     "status": "Open to Mid-Station Only"
+    }
+   ]
   }
  },
  "forecast": {
   "ok": true,
-  "checked": "2027-01-01T17:00:00+00:00",
+  "checked": "2027-01-01T17:10:01+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T03:30-08:00",
@@ -1650,7 +1755,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2027-01-01T17:00:00+00:00",
+  "checked": "2027-01-01T17:10:01+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T17:00+00:00",
@@ -1663,7 +1768,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2027-01-01T17:00:00+00:00",
+  "checked": "2027-01-01T17:10:01+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1678,7 +1783,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2027-01-01T17:00:00+00:00",
+  "checked": "2027-01-01T17:10:01+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1711,7 +1816,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2027-01-01T17:00:00+00:00",
+  "checked": "2027-01-01T17:10:01+00:00",
   "error": null,
   "data": {
    "published": "2027-01-01T14:57:00+00:00",
@@ -1891,12 +1996,12 @@
    ]
   }
  },
- "generated": "2027-01-01T17:00:00+00:00",
+ "generated": "2027-01-01T17:10:01+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2027-01-01T17:00:00+00:00",
+    "checked": "2027-01-01T17:10:01+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -1907,7 +2012,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2027-01-01T17:00:00+00:00",
+    "checked": "2027-01-01T17:10:01+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T01:00-08:00",
@@ -3283,7 +3388,7 @@
    },
    "current": {
     "ok": true,
-    "checked": "2027-01-01T17:00:00+00:00",
+    "checked": "2027-01-01T17:10:01+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T17:00+00:00",
@@ -3296,7 +3401,7 @@
    },
    "alerts": {
     "ok": true,
-    "checked": "2027-01-01T17:00:00+00:00",
+    "checked": "2027-01-01T17:10:01+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3311,7 +3416,7 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2027-01-01T17:00:00+00:00",
+    "checked": "2027-01-01T17:10:01+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T06:01-08:00",
@@ -3400,7 +3505,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2027-01-01T17:00:00+00:00",
+    "checked": "2027-01-01T17:10:01+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3412,7 +3517,7 @@
  },
  "alibi": {
   "ok": true,
-  "checked": "2027-01-01T17:00:00+00:00",
+  "checked": "2027-01-01T17:10:01+00:00",
   "error": null,
   "data": {
    "beers": [
@@ -3586,7 +3691,7 @@
  },
  "palisades_notice": {
   "ok": true,
-  "checked": "2027-01-01T17:00:00+00:00",
+  "checked": "2027-01-01T17:10:01+00:00",
   "error": null,
   "data": {
    "key": "ade4d395e3e84a8a",
