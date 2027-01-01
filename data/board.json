@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2027-01-01T19:00:01+00:00",
+  "checked": "2027-01-01T19:10:00+00:00",
   "error": null,
   "data": {
    "id": "2027-01-01T10:14:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2027-01-01T19:00:01+00:00",
+  "checked": "2027-01-01T19:10:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/7-feet-counting-for-the-week/",
@@ -24,19 +24,12 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2027-01-01T19:00:01+00:00",
+  "checked": "2027-01-01T19:10:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2027-01-01T10:44:18-0800",
+   "as_of": "2027-01-01T10:53:23-0800",
    "showing": "today",
    "lifts": [
-    {
-     "id": "ahsoka",
-     "name": "Ahsoka",
-     "side": "palisades",
-     "status": "Open",
-     "state": "open"
-    },
     {
      "id": "far-east-express",
      "name": "Far East",
@@ -231,6 +224,13 @@
      "name": "Solitude",
      "side": "palisades",
      "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "ahsoka",
+     "name": "Ahsoka",
+     "side": "palisades",
+     "status": "Mechanical Hold",
      "state": "closed"
     },
     {
@@ -493,13 +493,21 @@
      "from": "hold",
      "to": "open",
      "status": "Open"
+    },
+    {
+     "time": "2027-01-01T10:53-08:00",
+     "lift": "Ahsoka",
+     "side": "palisades",
+     "from": "open",
+     "to": "closed",
+     "status": "Mechanical Hold"
     }
    ]
   }
  },
  "forecast": {
   "ok": true,
-  "checked": "2027-01-01T19:00:01+00:00",
+  "checked": "2027-01-01T19:10:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T03:30-08:00",
@@ -1875,7 +1883,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2027-01-01T19:00:01+00:00",
+  "checked": "2027-01-01T19:10:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T19:00+00:00",
@@ -1888,7 +1896,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2027-01-01T19:00:01+00:00",
+  "checked": "2027-01-01T19:10:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1903,7 +1911,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2027-01-01T19:00:01+00:00",
+  "checked": "2027-01-01T19:10:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1936,7 +1944,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2027-01-01T19:00:01+00:00",
+  "checked": "2027-01-01T19:10:00+00:00",
   "error": null,
   "data": {
    "published": "2027-01-01T14:57:00+00:00",
@@ -2116,12 +2124,12 @@
    ]
   }
  },
- "generated": "2027-01-01T19:00:01+00:00",
+ "generated": "2027-01-01T19:10:00+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2027-01-01T19:00:01+00:00",
+    "checked": "2027-01-01T19:10:00+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -2132,7 +2140,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2027-01-01T19:00:01+00:00",
+    "checked": "2027-01-01T19:10:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T10:31-08:00",
@@ -3519,7 +3527,7 @@
    },
    "current": {
     "ok": true,
-    "checked": "2027-01-01T19:00:01+00:00",
+    "checked": "2027-01-01T19:10:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T18:00+00:00",
@@ -3532,7 +3540,7 @@
    },
    "alerts": {
     "ok": true,
-    "checked": "2027-01-01T19:00:01+00:00",
+    "checked": "2027-01-01T19:10:00+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3547,10 +3555,10 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2027-01-01T19:00:01+00:00",
+    "checked": "2027-01-01T19:10:00+00:00",
     "error": null,
     "data": {
-     "as_of": "2027-01-01T10:55-08:00",
+     "as_of": "2027-01-01T11:00-08:00",
      "showing": "today",
      "lifts": [
       {
@@ -3571,6 +3579,13 @@
        "id": "White Pine",
        "name": "White Pine",
        "side": "judah",
+       "status": "Open",
+       "state": "open"
+      },
+      {
+       "id": "Mt. Lincoln Express",
+       "name": "Mt. Lincoln",
+       "side": "village",
        "status": "Open",
        "state": "open"
       },
@@ -3601,13 +3616,6 @@
        "side": "village",
        "status": "Open",
        "state": "open"
-      },
-      {
-       "id": "Mt. Lincoln Express",
-       "name": "Mt. Lincoln",
-       "side": "village",
-       "status": "Hold",
-       "state": "hold"
       },
       {
        "id": "Crow's Peak",
@@ -3703,13 +3711,21 @@
        "from": "planned",
        "to": "open",
        "status": "Open"
+      },
+      {
+       "time": "2027-01-01T11:10-08:00",
+       "lift": "Mt. Lincoln",
+       "side": "village",
+       "from": "hold",
+       "to": "open",
+       "status": "Open"
       }
      ]
     }
    },
    "road": {
     "ok": true,
-    "checked": "2027-01-01T19:00:01+00:00",
+    "checked": "2027-01-01T19:10:00+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3721,7 +3737,7 @@
  },
  "alibi": {
   "ok": true,
-  "checked": "2027-01-01T19:00:01+00:00",
+  "checked": "2027-01-01T19:10:00+00:00",
   "error": null,
   "data": {
    "beers": [
@@ -3895,7 +3911,7 @@
  },
  "palisades_notice": {
   "ok": true,
-  "checked": "2027-01-01T19:00:01+00:00",
+  "checked": "2027-01-01T19:10:00+00:00",
   "error": null,
   "data": {
    "key": "ade4d395e3e84a8a",
