@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2027-01-01T17:40:01+00:00",
+  "checked": "2027-01-01T17:50:01+00:00",
   "error": null,
   "data": {
    "id": "2027-01-01T10:14:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2027-01-01T17:40:01+00:00",
+  "checked": "2027-01-01T17:50:01+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/7-feet-counting-for-the-week/",
@@ -24,15 +24,78 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2027-01-01T17:40:01+00:00",
+  "checked": "2027-01-01T17:50:01+00:00",
   "error": null,
   "data": {
-   "as_of": "2027-01-01T09:29:07-0800",
+   "as_of": "2027-01-01T09:44:11-0800",
    "showing": "today",
    "lifts": [
     {
+     "id": "ahsoka",
+     "name": "Ahsoka",
+     "side": "palisades",
+     "status": "Open",
+     "state": "open"
+    },
+    {
+     "id": "far-east-express",
+     "name": "Far East",
+     "side": "palisades",
+     "status": "Open",
+     "state": "open"
+    },
+    {
+     "id": "red-dog",
+     "name": "Red Dog",
+     "side": "palisades",
+     "status": "Open",
+     "state": "open"
+    },
+    {
+     "id": "resort-chair",
+     "name": "Resort Chair",
+     "side": "palisades",
+     "status": "Open",
+     "state": "open"
+    },
+    {
+     "id": "exhibition",
+     "name": "Exhibition",
+     "side": "palisades",
+     "status": "Open",
+     "state": "open"
+    },
+    {
+     "id": "kt-22-express",
+     "name": "KT-22",
+     "side": "palisades",
+     "status": "Open",
+     "state": "open"
+    },
+    {
+     "id": "roundhouse",
+     "name": "Roundhouse",
+     "side": "alpine",
+     "status": "Open",
+     "state": "open"
+    },
+    {
+     "id": "yellow",
+     "name": "Yellow",
+     "side": "alpine",
+     "status": "Open",
+     "state": "open"
+    },
+    {
      "id": "meadow",
      "name": "Meadow",
+     "side": "alpine",
+     "status": "Open",
+     "state": "open"
+    },
+    {
+     "id": "scott",
+     "name": "Scott",
      "side": "alpine",
      "status": "Open",
      "state": "open"
@@ -52,50 +115,8 @@
      "state": "open"
     },
     {
-     "id": "ahsoka",
-     "name": "Ahsoka",
-     "side": "palisades",
-     "status": "Delayed",
-     "state": "hold"
-    },
-    {
-     "id": "far-east-express",
-     "name": "Far East",
-     "side": "palisades",
-     "status": "Delayed",
-     "state": "hold"
-    },
-    {
      "id": "first-venture",
      "name": "First Venture",
-     "side": "palisades",
-     "status": "Delayed",
-     "state": "hold"
-    },
-    {
-     "id": "red-dog",
-     "name": "Red Dog",
-     "side": "palisades",
-     "status": "Delayed",
-     "state": "hold"
-    },
-    {
-     "id": "resort-chair",
-     "name": "Resort Chair",
-     "side": "palisades",
-     "status": "Delayed",
-     "state": "hold"
-    },
-    {
-     "id": "exhibition",
-     "name": "Exhibition",
-     "side": "palisades",
-     "status": "Delayed",
-     "state": "hold"
-    },
-    {
-     "id": "kt-22-express",
-     "name": "KT-22",
      "side": "palisades",
      "status": "Delayed",
      "state": "hold"
@@ -234,31 +255,10 @@
      "state": "closed"
     },
     {
-     "id": "roundhouse",
-     "name": "Roundhouse",
-     "side": "alpine",
-     "status": "Patrol Hold",
-     "state": "closed"
-    },
-    {
-     "id": "yellow",
-     "name": "Yellow",
-     "side": "alpine",
-     "status": "Mechanical Hold",
-     "state": "closed"
-    },
-    {
      "id": "lakeview",
      "name": "Lakeview",
      "side": "alpine",
      "status": "Closed",
-     "state": "closed"
-    },
-    {
-     "id": "scott",
-     "name": "Scott",
-     "side": "alpine",
-     "status": "Patrol Hold",
      "state": "closed"
     },
     {
@@ -397,13 +397,85 @@
      "from": "hold",
      "to": "closed",
      "status": "Patrol Hold"
+    },
+    {
+     "time": "2027-01-01T09:44-08:00",
+     "lift": "Ahsoka",
+     "side": "palisades",
+     "from": "hold",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2027-01-01T09:44-08:00",
+     "lift": "Far East",
+     "side": "palisades",
+     "from": "hold",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2027-01-01T09:44-08:00",
+     "lift": "Red Dog",
+     "side": "palisades",
+     "from": "hold",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2027-01-01T09:44-08:00",
+     "lift": "Resort Chair",
+     "side": "palisades",
+     "from": "hold",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2027-01-01T09:44-08:00",
+     "lift": "Exhibition",
+     "side": "palisades",
+     "from": "hold",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2027-01-01T09:44-08:00",
+     "lift": "KT-22",
+     "side": "palisades",
+     "from": "hold",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2027-01-01T09:44-08:00",
+     "lift": "Roundhouse",
+     "side": "alpine",
+     "from": "closed",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2027-01-01T09:44-08:00",
+     "lift": "Yellow",
+     "side": "alpine",
+     "from": "closed",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2027-01-01T09:44-08:00",
+     "lift": "Scott",
+     "side": "alpine",
+     "from": "closed",
+     "to": "open",
+     "status": "Open"
     }
    ]
   }
  },
  "forecast": {
   "ok": true,
-  "checked": "2027-01-01T17:40:01+00:00",
+  "checked": "2027-01-01T17:50:01+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T03:30-08:00",
@@ -1779,7 +1851,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2027-01-01T17:40:01+00:00",
+  "checked": "2027-01-01T17:50:01+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T17:00+00:00",
@@ -1792,7 +1864,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2027-01-01T17:40:01+00:00",
+  "checked": "2027-01-01T17:50:01+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1807,7 +1879,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2027-01-01T17:40:01+00:00",
+  "checked": "2027-01-01T17:50:01+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1840,7 +1912,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2027-01-01T17:40:01+00:00",
+  "checked": "2027-01-01T17:50:01+00:00",
   "error": null,
   "data": {
    "published": "2027-01-01T14:57:00+00:00",
@@ -2020,12 +2092,12 @@
    ]
   }
  },
- "generated": "2027-01-01T17:40:01+00:00",
+ "generated": "2027-01-01T17:50:01+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2027-01-01T17:40:01+00:00",
+    "checked": "2027-01-01T17:50:01+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -2036,7 +2108,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2027-01-01T17:40:01+00:00",
+    "checked": "2027-01-01T17:50:01+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T01:00-08:00",
@@ -3412,7 +3484,7 @@
    },
    "current": {
     "ok": true,
-    "checked": "2027-01-01T17:40:01+00:00",
+    "checked": "2027-01-01T17:50:01+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T17:00+00:00",
@@ -3425,7 +3497,7 @@
    },
    "alerts": {
     "ok": true,
-    "checked": "2027-01-01T17:40:01+00:00",
+    "checked": "2027-01-01T17:50:01+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3440,7 +3512,7 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2027-01-01T17:40:01+00:00",
+    "checked": "2027-01-01T17:50:01+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T06:01-08:00",
@@ -3594,7 +3666,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2027-01-01T17:40:01+00:00",
+    "checked": "2027-01-01T17:50:01+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3606,7 +3678,7 @@
  },
  "alibi": {
   "ok": true,
-  "checked": "2027-01-01T17:40:01+00:00",
+  "checked": "2027-01-01T17:50:01+00:00",
   "error": null,
   "data": {
    "beers": [
@@ -3780,7 +3852,7 @@
  },
  "palisades_notice": {
   "ok": true,
-  "checked": "2027-01-01T17:40:01+00:00",
+  "checked": "2027-01-01T17:50:01+00:00",
   "error": null,
   "data": {
    "key": "ade4d395e3e84a8a",
