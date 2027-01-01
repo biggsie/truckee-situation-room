@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2026-12-31T23:50:00+00:00",
+  "checked": "2027-01-01T00:00:00+00:00",
   "error": null,
   "data": {
    "id": "2026-12-31T22:14:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2026-12-31T23:50:00+00:00",
+  "checked": "2027-01-01T00:00:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/over-4-feet-2-days-to-go/",
@@ -24,7 +24,7 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2026-12-31T23:50:00+00:00",
+  "checked": "2027-01-01T00:00:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-31T15:44:11-0800",
@@ -347,7 +347,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2026-12-31T23:50:00+00:00",
+  "checked": "2027-01-01T00:00:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-31T10:30-08:00",
@@ -1717,20 +1717,20 @@
  },
  "current": {
   "ok": true,
-  "checked": "2026-12-31T23:50:00+00:00",
+  "checked": "2027-01-01T00:00:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-31T23:00+00:00",
    "temp": 28,
-   "feels_like": 19,
-   "wind_mph": 9,
-   "gust_mph": 22,
+   "feels_like": 21,
+   "wind_mph": 7,
+   "gust_mph": 20,
    "source": "NWS point forecast"
   }
  },
  "alerts": {
   "ok": true,
-  "checked": "2026-12-31T23:50:00+00:00",
+  "checked": "2027-01-01T00:00:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1763,7 +1763,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2026-12-31T23:50:00+00:00",
+  "checked": "2027-01-01T00:00:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1796,7 +1796,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2026-12-31T23:50:00+00:00",
+  "checked": "2027-01-01T00:00:00+00:00",
   "error": null,
   "data": {
    "published": "2026-12-31T14:52:00+00:00",
@@ -1976,12 +1976,12 @@
    ]
   }
  },
- "generated": "2026-12-31T23:50:00+00:00",
+ "generated": "2027-01-01T00:00:00+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2026-12-31T23:50:00+00:00",
+    "checked": "2027-01-01T00:00:00+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -1992,7 +1992,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2026-12-31T23:50:00+00:00",
+    "checked": "2027-01-01T00:00:00+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-31T14:51-08:00",
@@ -3362,20 +3362,20 @@
    },
    "current": {
     "ok": true,
-    "checked": "2026-12-31T23:50:00+00:00",
+    "checked": "2027-01-01T00:00:00+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-31T22:00+00:00",
      "temp": 26,
-     "feels_like": 17,
-     "wind_mph": 9,
-     "gust_mph": 28,
+     "feels_like": 19,
+     "wind_mph": 6,
+     "gust_mph": 21,
      "source": "NWS point forecast"
     }
    },
    "alerts": {
     "ok": true,
-    "checked": "2026-12-31T23:50:00+00:00",
+    "checked": "2027-01-01T00:00:00+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3390,7 +3390,7 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2026-12-31T23:50:00+00:00",
+    "checked": "2027-01-01T00:00:00+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-31T12:47-08:00",
@@ -3576,7 +3576,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2026-12-31T23:50:00+00:00",
+    "checked": "2027-01-01T00:00:00+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3588,7 +3588,7 @@
  },
  "alibi": {
   "ok": true,
-  "checked": "2026-12-31T23:50:00+00:00",
+  "checked": "2027-01-01T00:00:00+00:00",
   "error": null,
   "data": {
    "beers": [
@@ -3762,7 +3762,7 @@
  },
  "palisades_notice": {
   "ok": true,
-  "checked": "2026-12-31T23:50:00+00:00",
+  "checked": "2027-01-01T00:00:00+00:00",
   "error": null,
   "data": {
    "ids": [
