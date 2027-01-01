@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2027-01-01T14:50:01+00:00",
+  "checked": "2027-01-01T15:00:00+00:00",
   "error": null,
   "data": {
    "id": "2027-01-01T10:14:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2027-01-01T14:50:01+00:00",
+  "checked": "2027-01-01T15:00:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/over-4-feet-2-days-to-go/",
@@ -24,7 +24,7 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2027-01-01T14:50:01+00:00",
+  "checked": "2027-01-01T15:00:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T06:44:05-0800",
@@ -274,7 +274,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2027-01-01T14:50:01+00:00",
+  "checked": "2027-01-01T15:00:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T03:30-08:00",
@@ -1650,20 +1650,20 @@
  },
  "current": {
   "ok": true,
-  "checked": "2027-01-01T14:50:01+00:00",
+  "checked": "2027-01-01T15:00:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2027-01-01T14:00+00:00",
-   "temp": 20,
-   "feels_like": 15,
-   "wind_mph": 3,
-   "gust_mph": 10,
+   "as_of": "2027-01-01T15:00+00:00",
+   "temp": 22,
+   "feels_like": 16,
+   "wind_mph": 5,
+   "gust_mph": 14,
    "source": "NWS point forecast"
   }
  },
  "alerts": {
   "ok": true,
-  "checked": "2027-01-01T14:50:01+00:00",
+  "checked": "2027-01-01T15:00:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1672,19 +1672,13 @@
      "severity": "Severe",
      "ends": "2027-01-02T04:00:00-08:00",
      "headline": "Winter Storm Warning issued January 1 at 12:19AM PST until January 2 at 4:00AM PST by NWS Reno NV"
-    },
-    {
-     "event": "Avalanche Warning",
-     "severity": "Unknown",
-     "ends": "2027-01-01T07:00:00-08:00",
-     "headline": "Avalanche Warning issued December 31 at 7:47AM PST by NWS Reno NV"
     }
    ]
   }
  },
  "roads": {
   "ok": true,
-  "checked": "2027-01-01T14:50:01+00:00",
+  "checked": "2027-01-01T15:00:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1717,25 +1711,25 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2027-01-01T14:50:01+00:00",
+  "checked": "2027-01-01T15:00:00+00:00",
   "error": null,
   "data": {
-   "published": "2026-12-31T14:52:00+00:00",
-   "expires": "2027-01-01T12:00:00+00:00",
+   "published": "2027-01-01T14:57:00+00:00",
+   "expires": "2027-01-02T12:00:00+00:00",
    "author": "Brandon Schwartz",
    "danger": {
     "current": {
      "above": {
-      "level": 5,
-      "name": "Extreme"
+      "level": 3,
+      "name": "Considerable"
      },
      "near": {
-      "level": 5,
-      "name": "Extreme"
+      "level": 3,
+      "name": "Considerable"
      },
      "below": {
-      "level": 5,
-      "name": "Extreme"
+      "level": 3,
+      "name": "Considerable"
      }
     },
     "tomorrow": {
@@ -1755,10 +1749,10 @@
    },
    "problems": [
     {
-     "name": "Persistent Slab",
-     "likelihood": "certain",
+     "name": "Deep Persistent Slab",
+     "likelihood": "possible",
      "size": [
-      "2",
+      "3",
       "3.5"
      ],
      "where": [
@@ -1790,10 +1784,10 @@
     },
     {
      "name": "Storm Slab",
-     "likelihood": "very likely",
+     "likelihood": "likely",
      "size": [
-      "1.5",
-      "3"
+      "1",
+      "2"
      ],
      "where": [
       [
@@ -1897,12 +1891,12 @@
    ]
   }
  },
- "generated": "2027-01-01T14:50:01+00:00",
+ "generated": "2027-01-01T15:00:00+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2027-01-01T14:50:01+00:00",
+    "checked": "2027-01-01T15:00:00+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -1913,7 +1907,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2027-01-01T14:50:01+00:00",
+    "checked": "2027-01-01T15:00:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T01:00-08:00",
@@ -3289,20 +3283,20 @@
    },
    "current": {
     "ok": true,
-    "checked": "2027-01-01T14:50:01+00:00",
+    "checked": "2027-01-01T15:00:00+00:00",
     "error": null,
     "data": {
-     "as_of": "2027-01-01T14:00+00:00",
-     "temp": 20,
-     "feels_like": 9,
+     "as_of": "2027-01-01T15:00+00:00",
+     "temp": 23,
+     "feels_like": 12,
      "wind_mph": 10,
-     "gust_mph": 22,
+     "gust_mph": 25,
      "source": "NWS point forecast"
     }
    },
    "alerts": {
     "ok": true,
-    "checked": "2027-01-01T14:50:01+00:00",
+    "checked": "2027-01-01T15:00:00+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3317,7 +3311,7 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2027-01-01T14:50:01+00:00",
+    "checked": "2027-01-01T15:00:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T06:01-08:00",
@@ -3406,7 +3400,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2027-01-01T14:50:01+00:00",
+    "checked": "2027-01-01T15:00:00+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3418,7 +3412,7 @@
  },
  "alibi": {
   "ok": true,
-  "checked": "2027-01-01T14:50:01+00:00",
+  "checked": "2027-01-01T15:00:00+00:00",
   "error": null,
   "data": {
    "beers": [
@@ -3592,7 +3586,7 @@
  },
  "palisades_notice": {
   "ok": true,
-  "checked": "2027-01-01T14:50:01+00:00",
+  "checked": "2027-01-01T15:00:00+00:00",
   "error": null,
   "data": {
    "ids": [
