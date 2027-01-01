@@ -1,18 +1,18 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2027-01-01T21:00:00+00:00",
+  "checked": "2027-01-01T21:10:01+00:00",
   "error": null,
   "data": {
-   "id": "2027-01-01T10:14:00+00:00",
-   "issued": "2027-01-01T10:14:00+00:00",
-   "opening": "A deformation snow band will set up across the region today, bringing heavy Sierra snow and accumulating valley snow across western NV and northeast CA.",
-   "summary": "Snow falls today into tonight, with about 2 to 6 inches near Palisades Tahoe and Truckee, tapering off by **4 AM Saturday**. Saturday is a brief break. Another storm brings **4 to 8 inches** to Sierra towns like Truckee, starting around 2 AM Sunday."
+   "id": "2027-01-01T21:02:00+00:00",
+   "issued": "2027-01-01T21:02:00+00:00",
+   "opening": "A robust deformation snow band will deposit more new snowfall across western Nevada and northeastern California today, with heavy snow continuing in the Sierra. A lull in the action for Saturday will offer a well-deserved break from snowfall. This is the best window for travel and clean-up.",
+   "summary": "Heavy, wet snow falls around Tahoe today. Saturday offers the best break for travel, though roads may stay slushy. Sunday brings another storm, with **8-12 inches** on the Sierra crest, ending early Monday. Warmer weather Tuesday to Thursday could bring rain and flooding risk."
   }
  },
  "opensnow": {
   "ok": true,
-  "checked": "2027-01-01T21:00:00+00:00",
+  "checked": "2027-01-01T21:10:01+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/7-feet-counting-for-the-week/",
@@ -24,10 +24,10 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2027-01-01T21:00:00+00:00",
+  "checked": "2027-01-01T21:10:01+00:00",
   "error": null,
   "data": {
-   "as_of": "2027-01-01T12:44:19-0800",
+   "as_of": "2027-01-01T12:59:18-0800",
    "showing": "today",
    "lifts": [
     {
@@ -515,7 +515,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2027-01-01T21:00:00+00:00",
+  "checked": "2027-01-01T21:10:01+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T10:30-08:00",
@@ -1901,7 +1901,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2027-01-01T21:00:00+00:00",
+  "checked": "2027-01-01T21:10:01+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T20:00+00:00",
@@ -1914,7 +1914,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2027-01-01T21:00:00+00:00",
+  "checked": "2027-01-01T21:10:01+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1922,14 +1922,20 @@
      "event": "Winter Storm Warning",
      "severity": "Severe",
      "ends": "2027-01-02T04:00:00-08:00",
-     "headline": "Winter Storm Warning issued January 1 at 12:19AM PST until January 2 at 4:00AM PST by NWS Reno NV"
+     "headline": "Winter Storm Warning issued January 1 at 1:00PM PST until January 2 at 4:00AM PST by NWS Reno NV"
+    },
+    {
+     "event": "Winter Storm Watch",
+     "severity": "Severe",
+     "ends": "2027-01-03T22:00:00-08:00",
+     "headline": "Winter Storm Watch issued January 1 at 1:00PM PST until January 3 at 10:00PM PST by NWS Reno NV"
     }
    ]
   }
  },
  "roads": {
   "ok": true,
-  "checked": "2027-01-01T21:00:00+00:00",
+  "checked": "2027-01-01T21:10:01+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1962,7 +1968,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2027-01-01T21:00:00+00:00",
+  "checked": "2027-01-01T21:10:01+00:00",
   "error": null,
   "data": {
    "published": "2027-01-01T14:57:00+00:00",
@@ -2142,12 +2148,12 @@
    ]
   }
  },
- "generated": "2027-01-01T21:00:00+00:00",
+ "generated": "2027-01-01T21:10:01+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2027-01-01T21:00:00+00:00",
+    "checked": "2027-01-01T21:10:01+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -2158,7 +2164,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2027-01-01T21:00:00+00:00",
+    "checked": "2027-01-01T21:10:01+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T12:11-08:00",
@@ -3545,7 +3551,7 @@
    },
    "current": {
     "ok": true,
-    "checked": "2027-01-01T21:00:00+00:00",
+    "checked": "2027-01-01T21:10:01+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T20:00+00:00",
@@ -3558,7 +3564,7 @@
    },
    "alerts": {
     "ok": true,
-    "checked": "2027-01-01T21:00:00+00:00",
+    "checked": "2027-01-01T21:10:01+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3579,7 +3585,7 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2027-01-01T21:00:00+00:00",
+    "checked": "2027-01-01T21:10:01+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T12:19-08:00",
@@ -3749,7 +3755,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2027-01-01T21:00:00+00:00",
+    "checked": "2027-01-01T21:10:01+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3761,7 +3767,7 @@
  },
  "alibi": {
   "ok": true,
-  "checked": "2027-01-01T21:00:00+00:00",
+  "checked": "2027-01-01T21:10:01+00:00",
   "error": null,
   "data": {
    "beers": [
@@ -3935,7 +3941,7 @@
  },
  "palisades_notice": {
   "ok": true,
-  "checked": "2027-01-01T21:00:00+00:00",
+  "checked": "2027-01-01T21:10:01+00:00",
   "error": null,
   "data": {
    "key": "ade4d395e3e84a8a",
