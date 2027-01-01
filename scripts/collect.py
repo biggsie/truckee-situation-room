@@ -4,6 +4,7 @@
 Each source is fetched on its own. If one fails, its last good reading is kept and
 marked stale, and the others still update. Standard library only.
 """
+import hashlib
 import html as htmllib
 import json
 import os
@@ -490,13 +491,15 @@ announced something out of the ordinary for lift operations: the whole resort or
 closed, a partial or limited opening, a delayed opening, an early closure, or a lift that normally runs \
 being closed for a named day.
 
-Read the posts, newest first; a newer post replaces what an older one said about the same day. Ignore \
-weather forecasts, snow totals, events, parking, lodging and normal day-to-day openings.
+Read the posts, newest first; a newer post replaces what an older one said about the same day. Posts are \
+often updated during the day, so trust the latest update in a post over its earlier text. Leave out days that \
+have already passed. When a post lists which lifts are planned for a day, name them briefly. Ignore weather \
+forecasts, snow totals, events, parking, lodging and normal day-to-day openings.
 
 Answer with JSON only, no other text:
 - When there is such an announcement for today or a later day:
   {{"notice": "...", "dates": ["YYYY-MM-DD", ...], "link": "the post's link"}}
-  "notice" is 1 or 2 short sentences, 140 characters at most, in plain everyday words, naming the day \
+  "notice" is 1 or 2 short sentences, 150 characters at most, in plain everyday words, naming the day \
 (like "Thursday") and both sides when the post covers both. "dates" lists every day it covers.
 - Otherwise: {{"notice": null}}
 
@@ -515,7 +518,7 @@ def parse_ops_feed(xml, now):
         body = item.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or ""
         text = re.sub(r"\s+", " ", htmllib.unescape(re.sub(r"<[^>]+>", " ", body))).strip()
         posts.append({"title": item.findtext("title"), "link": item.findtext("link"),
-                      "issued": when.isoformat(), "text": text[:8000]})
+                      "issued": when.isoformat(), "text": text[:15000]})
     return posts
 
 
@@ -524,11 +527,14 @@ def palisades_notice(old):
     now = datetime.now(timezone.utc)
     posts = parse_ops_feed(fetch(CONFIG["palisades"]["ops_feed"]), now)
     ids = [p["link"] for p in posts]
-    if old and old.get("ids") == ids and "notice" in old:
+    today = datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%A, %B %d, %Y")
+    # Palisades often rewrites a post in place, so read it again whenever any post's text changes,
+    # and once each morning so the notice speaks about the right day.
+    key = hashlib.sha256(json.dumps([today] + [[p["link"], p["text"]] for p in posts]).encode()).hexdigest()[:16]
+    if old and old.get("key") == key and "notice" in old:
         return old
     if not posts:
-        return {"ids": ids, "notice": None}
-    today = datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%A, %B %d, %Y")
+        return {"key": key, "ids": ids, "notice": None}
     text = "\n\n".join(f"<post>\nTitle: {p['title']}\nLink: {p['link']}\nPublished: {p['issued']}\n{p['text']}\n</post>"
                        for p in posts)
     reply = ask_claude(NOTICE_PROMPT.format(today=today, posts=text))
@@ -539,11 +545,11 @@ def palisades_notice(old):
         raise ValueError(f"Claude's answer had no JSON: {reply[:120]}")
     got = json.loads(m.group(0))
     if not got.get("notice"):
-        return {"ids": ids, "notice": None}
+        return {"key": key, "ids": ids, "notice": None}
     dates = [d for d in got.get("dates") or [] if re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(d))]
     link = got.get("link") if got.get("link") in ids else ids[0]
     post = next(p for p in posts if p["link"] == link)
-    return {"ids": ids, "notice": str(got["notice"])[:240], "dates": dates, "link": link,
+    return {"key": key, "ids": ids, "notice": str(got["notice"])[:240], "dates": dates, "link": link,
             "title": post["title"], "issued": post["issued"]}
 
 

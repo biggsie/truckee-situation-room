@@ -18,7 +18,7 @@ up and is marked with the time it was last checked.
 | Highway 89 and I-80 | Caltrans chain control feed and written road conditions |
 | Avalanche danger | Sierra Avalanche Center, `api.avalanche.org` |
 | OpenSnow | Bryan Allegretto's daily post on the Palisades Tahoe blog, summarized with a link |
-| Palisades notice | The Palisades operations blog, read by Claude each time a post comes out. A notice shows above the lifts only when the resort announces a closure, a partial or delayed opening or an early close for today or later (Tahoe Donner view) |
+| Palisades notice | The Palisades operations blog, read by Claude whenever a post is added or rewritten, and again each morning. A notice shows above the lifts only when the resort announces a closure, a partial or delayed opening or an early close for today or later (Tahoe Donner view) |
 | National Weather Service | Reno forecast discussion, summarized; tap for the full text |
 | Radar | National Weather Service, loaded by the page itself |
 | Traffic | Google, loaded by the page itself using the key saved on the iPad |
