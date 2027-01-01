@@ -532,6 +532,7 @@ def palisades_notice(old):
     # Palisades often rewrites a post in place, so read it again whenever any post's text changes,
     # and once each morning so the notice speaks about the right day.
     key = hashlib.sha256(json.dumps([today, NOTICE_PROMPT] + [[p["link"], p["text"]] for p in posts]).encode()).hexdigest()[:16]
+    text_key = hashlib.sha256(json.dumps([[p["link"], p["text"]] for p in posts]).encode()).hexdigest()[:16]
     if old and old.get("key") == key and "notice" in old:
         return old
     if not posts:
@@ -550,8 +551,11 @@ def palisades_notice(old):
     dates = [d for d in got.get("dates") or [] if re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(d))]
     link = got.get("link") if got.get("link") in ids else ids[0]
     post = next(p for p in posts if p["link"] == link)
-    return {"key": key, "ids": ids, "notice": str(got["notice"])[:240], "dates": dates, "link": link,
-            "title": post["title"], "issued": post["issued"]}
+    # Palisades rewrites posts without changing their date, so "seen" (when this text first showed up)
+    # is the honest age for the notice.
+    seen = old.get("seen") if old and old.get("text_key") == text_key else now.isoformat(timespec="seconds")
+    return {"key": key, "text_key": text_key, "ids": ids, "notice": str(got["notice"])[:240], "dates": dates,
+            "link": link, "title": post["title"], "issued": post["issued"], "seen": seen}
 
 
 # ---------------------------------------------------------------- other places

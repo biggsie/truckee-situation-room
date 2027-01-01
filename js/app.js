@@ -79,7 +79,7 @@ function notice(entry) {
   const n = entry?.data, box = $('lift-notice');
   const show = KEY === 'tahoe-donner' && n?.notice && (n.dates ?? []).some((d) => d >= local().date);
   box.hidden = !show; $('lift-box').classList.toggle('has-notice', !!show);
-  if (show) box.innerHTML = `<b>${esc(n.notice)}</b> <span>Palisades blog, ${ago(n.issued)}</span>`;
+  if (show) box.innerHTML = `<b>${esc(n.notice)}</b> <span>Palisades blog, ${ago(n.seen ?? n.issued)}</span>`;
 }
 
 // ------------------------------------------------------------ written forecasts
