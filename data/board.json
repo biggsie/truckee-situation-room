@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2027-01-01T21:40:00+00:00",
+  "checked": "2027-01-01T21:50:00+00:00",
   "error": null,
   "data": {
    "id": "2027-01-01T21:02:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2027-01-01T21:40:00+00:00",
+  "checked": "2027-01-01T21:50:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/7-feet-counting-for-the-week/",
@@ -24,10 +24,10 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2027-01-01T21:40:00+00:00",
+  "checked": "2027-01-01T21:50:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2027-01-01T13:29:24-0800",
+   "as_of": "2027-01-01T13:44:20-0800",
    "showing": "today",
    "lifts": [
     {
@@ -134,13 +134,6 @@
      "side": "alpine",
      "status": "Open to Mid-Station Only",
      "state": "open"
-    },
-    {
-     "id": "summit-express",
-     "name": "Summit",
-     "side": "alpine",
-     "status": "Wind Hold",
-     "state": "hold"
     },
     {
      "id": "headwall-express",
@@ -250,6 +243,13 @@
     {
      "id": "kangaroo",
      "name": "Kangaroo",
+     "side": "alpine",
+     "status": "Closed",
+     "state": "closed"
+    },
+    {
+     "id": "summit-express",
+     "name": "Summit",
      "side": "alpine",
      "status": "Closed",
      "state": "closed"
@@ -509,13 +509,21 @@
      "from": "closed",
      "to": "open",
      "status": "Open"
+    },
+    {
+     "time": "2027-01-01T13:44-08:00",
+     "lift": "Summit",
+     "side": "alpine",
+     "from": "hold",
+     "to": "closed",
+     "status": "Closed"
     }
    ]
   }
  },
  "forecast": {
   "ok": true,
-  "checked": "2027-01-01T21:40:00+00:00",
+  "checked": "2027-01-01T21:50:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T10:30-08:00",
@@ -1901,7 +1909,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2027-01-01T21:40:00+00:00",
+  "checked": "2027-01-01T21:50:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T20:00+00:00",
@@ -1914,7 +1922,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2027-01-01T21:40:00+00:00",
+  "checked": "2027-01-01T21:50:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1935,7 +1943,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2027-01-01T21:40:00+00:00",
+  "checked": "2027-01-01T21:50:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1968,7 +1976,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2027-01-01T21:40:00+00:00",
+  "checked": "2027-01-01T21:50:00+00:00",
   "error": null,
   "data": {
    "published": "2027-01-01T14:57:00+00:00",
@@ -2148,12 +2156,12 @@
    ]
   }
  },
- "generated": "2027-01-01T21:40:00+00:00",
+ "generated": "2027-01-01T21:50:00+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2027-01-01T21:40:00+00:00",
+    "checked": "2027-01-01T21:50:00+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -2164,17 +2172,17 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2027-01-01T21:40:00+00:00",
+    "checked": "2027-01-01T21:50:00+00:00",
     "error": null,
     "data": {
-     "as_of": "2027-01-01T12:11-08:00",
+     "as_of": "2027-01-01T13:01-08:00",
      "days": [
       {
        "date": "2027-01-01",
        "high": 28,
        "low": 17,
        "chance": 98,
-       "snow_in": 3.3,
+       "snow_in": 3.1,
        "day": {
         "weather": [
          {
@@ -3397,9 +3405,9 @@
        "inches": 0.1
       },
       {
-       "from": "2027-01-01T06:00-08:00",
+       "from": "2027-01-01T07:00-08:00",
        "to": "2027-01-01T10:00-08:00",
-       "inches": 0.8
+       "inches": 0.6
       },
       {
        "from": "2027-01-01T10:00-08:00",
@@ -3551,7 +3559,7 @@
    },
    "current": {
     "ok": true,
-    "checked": "2027-01-01T21:40:00+00:00",
+    "checked": "2027-01-01T21:50:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T20:00+00:00",
@@ -3564,7 +3572,7 @@
    },
    "alerts": {
     "ok": true,
-    "checked": "2027-01-01T21:40:00+00:00",
+    "checked": "2027-01-01T21:50:00+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3585,7 +3593,7 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2027-01-01T21:40:00+00:00",
+    "checked": "2027-01-01T21:50:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T12:19-08:00",
@@ -3755,7 +3763,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2027-01-01T21:40:00+00:00",
+    "checked": "2027-01-01T21:50:00+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3767,7 +3775,7 @@
  },
  "alibi": {
   "ok": true,
-  "checked": "2027-01-01T21:40:00+00:00",
+  "checked": "2027-01-01T21:50:00+00:00",
   "error": null,
   "data": {
    "beers": [
@@ -3941,7 +3949,7 @@
  },
  "palisades_notice": {
   "ok": true,
-  "checked": "2027-01-01T21:40:00+00:00",
+  "checked": "2027-01-01T21:50:00+00:00",
   "error": null,
   "data": {
    "key": "ade4d395e3e84a8a",
