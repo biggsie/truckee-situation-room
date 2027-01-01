@@ -534,6 +534,8 @@ def palisades_notice(old):
     key = hashlib.sha256(json.dumps([today, NOTICE_PROMPT] + [[p["link"], p["text"]] for p in posts]).encode()).hexdigest()[:16]
     text_key = hashlib.sha256(json.dumps([[p["link"], p["text"]] for p in posts]).encode()).hexdigest()[:16]
     if old and old.get("key") == key and "notice" in old:
+        if old.get("notice") and not old.get("seen"):  # notices saved before "seen" existed
+            old.update(text_key=text_key, seen=now.isoformat(timespec="seconds"))
         return old
     if not posts:
         return {"key": key, "ids": ids, "notice": None}
