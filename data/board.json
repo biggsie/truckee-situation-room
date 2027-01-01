@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2027-01-01T04:50:00+00:00",
+  "checked": "2027-01-01T05:00:00+00:00",
   "error": null,
   "data": {
    "id": "2026-12-31T22:14:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2027-01-01T04:50:00+00:00",
+  "checked": "2027-01-01T05:00:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/over-4-feet-2-days-to-go/",
@@ -24,7 +24,7 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2027-01-01T04:50:00+00:00",
+  "checked": "2027-01-01T05:00:00+00:00",
   "error": null,
   "data": {
    "as_of": "2026-12-31T20:44:06-0800",
@@ -352,17 +352,17 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2027-01-01T04:50:00+00:00",
+  "checked": "2027-01-01T05:00:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2026-12-31T15:30-08:00",
+   "as_of": "2026-12-31T20:34-08:00",
    "days": [
     {
      "date": "2026-12-31",
      "high": 30,
      "low": 19,
      "chance": 100,
-     "snow_in": 4.2,
+     "snow_in": 2.2,
      "day": {
       "weather": [
        {
@@ -375,89 +375,14 @@
      },
      "night": {
       "weather": [],
-      "cloud": 70
+      "cloud": 82
      }
     },
     {
      "date": "2027-01-01",
      "high": 30,
-     "low": 19,
-     "chance": 87,
-     "snow_in": 4.2,
-     "day": {
-      "weather": [
-       {
-        "what": "snow",
-        "how_likely": "definite",
-        "how_hard": "light"
-       }
-      ],
-      "cloud": 92
-     },
-     "night": {
-      "weather": [
-       {
-        "what": "snow",
-        "how_likely": "chance",
-        "how_hard": "light"
-       }
-      ],
-      "cloud": 69
-     }
-    },
-    {
-     "date": "2027-01-02",
-     "high": 30,
-     "low": 21,
-     "chance": 66,
-     "snow_in": 1.1,
-     "day": {
-      "weather": [],
-      "cloud": 43
-     },
-     "night": {
-      "weather": [
-       {
-        "what": "snow",
-        "how_likely": "likely",
-        "how_hard": "light"
-       }
-      ],
-      "cloud": 78
-     }
-    },
-    {
-     "date": "2027-01-03",
-     "high": 33,
-     "low": 25,
-     "chance": 100,
-     "snow_in": 8.0,
-     "day": {
-      "weather": [
-       {
-        "what": "snow",
-        "how_likely": "definite",
-        "how_hard": "moderate"
-       }
-      ],
-      "cloud": 100
-     },
-     "night": {
-      "weather": [
-       {
-        "what": "snow",
-        "how_likely": "likely",
-        "how_hard": "light"
-       }
-      ],
-      "cloud": 74
-     }
-    },
-    {
-     "date": "2027-01-04",
-     "high": 34,
-     "low": 28,
-     "chance": 76,
+     "low": 20,
+     "chance": 97,
      "snow_in": 3.0,
      "day": {
       "weather": [
@@ -467,7 +392,82 @@
         "how_hard": "light"
        }
       ],
-      "cloud": 84
+      "cloud": 98
+     },
+     "night": {
+      "weather": [
+       {
+        "what": "snow",
+        "how_likely": "chance",
+        "how_hard": "light"
+       }
+      ],
+      "cloud": 73
+     }
+    },
+    {
+     "date": "2027-01-02",
+     "high": 31,
+     "low": 20,
+     "chance": 63,
+     "snow_in": 0.6,
+     "day": {
+      "weather": [],
+      "cloud": 19
+     },
+     "night": {
+      "weather": [
+       {
+        "what": "snow",
+        "how_likely": "likely",
+        "how_hard": "light"
+       }
+      ],
+      "cloud": 76
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "high": 32,
+     "low": 24,
+     "chance": 100,
+     "snow_in": 9.3,
+     "day": {
+      "weather": [
+       {
+        "what": "snow",
+        "how_likely": "definite",
+        "how_hard": "moderate"
+       }
+      ],
+      "cloud": 97
+     },
+     "night": {
+      "weather": [
+       {
+        "what": "snow",
+        "how_likely": "chance",
+        "how_hard": "light"
+       }
+      ],
+      "cloud": 68
+     }
+    },
+    {
+     "date": "2027-01-04",
+     "high": 34,
+     "low": 28,
+     "chance": 74,
+     "snow_in": 3.0,
+     "day": {
+      "weather": [
+       {
+        "what": "snow",
+        "how_likely": "likely",
+        "how_hard": "light"
+       }
+      ],
+      "cloud": 78
      },
      "night": {
       "weather": [
@@ -645,577 +645,577 @@
     {
      "t": "2026-12-31T16:00-08:00",
      "temp": 28,
-     "chance": 60,
+     "chance": 44,
      "wind": 7
     },
     {
      "t": "2026-12-31T17:00-08:00",
      "temp": 28,
-     "chance": 60,
+     "chance": 44,
      "wind": 7
     },
     {
      "t": "2026-12-31T18:00-08:00",
      "temp": 26,
-     "chance": 60,
+     "chance": 44,
      "wind": 7
     },
     {
      "t": "2026-12-31T19:00-08:00",
      "temp": 25,
-     "chance": 27,
+     "chance": 1,
      "wind": 5
     },
     {
      "t": "2026-12-31T20:00-08:00",
      "temp": 24,
-     "chance": 27,
+     "chance": 1,
      "wind": 5
     },
     {
      "t": "2026-12-31T21:00-08:00",
      "temp": 23,
-     "chance": 27,
+     "chance": 1,
      "wind": 5
     },
     {
      "t": "2026-12-31T22:00-08:00",
      "temp": 23,
-     "chance": 11,
-     "wind": 3
+     "chance": 2,
+     "wind": 2
     },
     {
      "t": "2026-12-31T23:00-08:00",
      "temp": 22,
-     "chance": 11,
-     "wind": 3
+     "chance": 2,
+     "wind": 2
     },
     {
      "t": "2027-01-01T00:00-08:00",
-     "temp": 21,
-     "chance": 11,
-     "wind": 3
+     "temp": 22,
+     "chance": 2,
+     "wind": 2
     },
     {
      "t": "2027-01-01T01:00-08:00",
-     "temp": 21,
-     "chance": 12,
+     "temp": 22,
+     "chance": 19,
      "wind": 1
     },
     {
      "t": "2027-01-01T02:00-08:00",
      "temp": 21,
-     "chance": 12,
+     "chance": 19,
      "wind": 1
     },
     {
      "t": "2027-01-01T03:00-08:00",
      "temp": 21,
-     "chance": 12,
+     "chance": 19,
      "wind": 1
     },
     {
      "t": "2027-01-01T04:00-08:00",
      "temp": 21,
-     "chance": 66,
-     "wind": 2
+     "chance": 77,
+     "wind": 3
     },
     {
      "t": "2027-01-01T05:00-08:00",
      "temp": 21,
-     "chance": 66,
-     "wind": 2
+     "chance": 77,
+     "wind": 3
     },
     {
      "t": "2027-01-01T06:00-08:00",
      "temp": 20,
-     "chance": 66,
-     "wind": 2
+     "chance": 77,
+     "wind": 3
     },
     {
      "t": "2027-01-01T07:00-08:00",
-     "temp": 21,
-     "chance": 79,
+     "temp": 22,
+     "chance": 89,
      "wind": 5
     },
     {
      "t": "2027-01-01T08:00-08:00",
      "temp": 21,
-     "chance": 79,
+     "chance": 89,
      "wind": 5
     },
     {
      "t": "2027-01-01T09:00-08:00",
      "temp": 23,
-     "chance": 79,
+     "chance": 89,
      "wind": 5
     },
     {
      "t": "2027-01-01T10:00-08:00",
-     "temp": 24,
-     "chance": 87,
+     "temp": 25,
+     "chance": 97,
      "wind": 6
     },
     {
      "t": "2027-01-01T11:00-08:00",
      "temp": 26,
-     "chance": 87,
+     "chance": 97,
      "wind": 6
     },
     {
      "t": "2027-01-01T12:00-08:00",
      "temp": 27,
-     "chance": 87,
+     "chance": 97,
      "wind": 6
     },
     {
      "t": "2027-01-01T13:00-08:00",
      "temp": 28,
-     "chance": 86,
+     "chance": 93,
      "wind": 6
     },
     {
      "t": "2027-01-01T14:00-08:00",
      "temp": 28,
-     "chance": 86,
+     "chance": 93,
      "wind": 6
     },
     {
      "t": "2027-01-01T15:00-08:00",
      "temp": 29,
-     "chance": 86,
+     "chance": 93,
      "wind": 6
     },
     {
      "t": "2027-01-01T16:00-08:00",
      "temp": 28,
-     "chance": 60,
+     "chance": 71,
      "wind": 3
     },
     {
      "t": "2027-01-01T17:00-08:00",
      "temp": 28,
-     "chance": 60,
+     "chance": 71,
      "wind": 3
     },
     {
      "t": "2027-01-01T18:00-08:00",
-     "temp": 27,
-     "chance": 60,
+     "temp": 28,
+     "chance": 71,
      "wind": 3
     },
     {
      "t": "2027-01-01T19:00-08:00",
      "temp": 26,
-     "chance": 4,
+     "chance": 63,
      "wind": 3
     },
     {
      "t": "2027-01-01T20:00-08:00",
-     "temp": 25,
-     "chance": 4,
+     "temp": 26,
+     "chance": 63,
      "wind": 3
     },
     {
      "t": "2027-01-01T21:00-08:00",
      "temp": 25,
-     "chance": 4,
+     "chance": 63,
      "wind": 3
     },
     {
      "t": "2027-01-01T22:00-08:00",
-     "temp": 24,
-     "chance": 47,
-     "wind": 2
+     "temp": 25,
+     "chance": 38,
+     "wind": 1
     },
     {
      "t": "2027-01-01T23:00-08:00",
      "temp": 24,
-     "chance": 47,
-     "wind": 2
+     "chance": 38,
+     "wind": 1
     },
     {
      "t": "2027-01-02T00:00-08:00",
-     "temp": 23,
-     "chance": 47,
-     "wind": 2
+     "temp": 24,
+     "chance": 38,
+     "wind": 1
     },
     {
      "t": "2027-01-02T01:00-08:00",
      "temp": 23,
-     "chance": 50,
+     "chance": 16,
      "wind": 1
     },
     {
      "t": "2027-01-02T02:00-08:00",
      "temp": 23,
-     "chance": 50,
+     "chance": 16,
      "wind": 1
     },
     {
      "t": "2027-01-02T03:00-08:00",
-     "temp": 22,
-     "chance": 50,
+     "temp": 23,
+     "chance": 16,
      "wind": 1
     },
     {
      "t": "2027-01-02T04:00-08:00",
-     "temp": 22,
-     "chance": 21,
-     "wind": 2
+     "temp": 23,
+     "chance": 23,
+     "wind": 1
     },
     {
      "t": "2027-01-02T05:00-08:00",
-     "temp": 21,
-     "chance": 21,
-     "wind": 2
+     "temp": 22,
+     "chance": 23,
+     "wind": 1
     },
     {
      "t": "2027-01-02T06:00-08:00",
      "temp": 21,
-     "chance": 21,
-     "wind": 2
+     "chance": 23,
+     "wind": 1
     },
     {
      "t": "2027-01-02T07:00-08:00",
      "temp": 20,
-     "chance": 21,
-     "wind": 2
+     "chance": 3,
+     "wind": 3
     },
     {
      "t": "2027-01-02T08:00-08:00",
-     "temp": 21,
-     "chance": 21,
-     "wind": 2
+     "temp": 20,
+     "chance": 3,
+     "wind": 3
     },
     {
      "t": "2027-01-02T09:00-08:00",
-     "temp": 23,
-     "chance": 21,
-     "wind": 2
+     "temp": 22,
+     "chance": 3,
+     "wind": 3
     },
     {
      "t": "2027-01-02T10:00-08:00",
      "temp": 26,
-     "chance": 6,
-     "wind": 5
+     "chance": 0,
+     "wind": 8
     },
     {
      "t": "2027-01-02T11:00-08:00",
-     "temp": 27,
-     "chance": 6,
-     "wind": 5
+     "temp": 28,
+     "chance": 0,
+     "wind": 8
     },
     {
      "t": "2027-01-02T12:00-08:00",
-     "temp": 29,
-     "chance": 6,
-     "wind": 5
+     "temp": 28,
+     "chance": 0,
+     "wind": 8
     },
     {
      "t": "2027-01-02T13:00-08:00",
-     "temp": 29,
-     "chance": 6,
+     "temp": 30,
+     "chance": 0,
      "wind": 9
     },
     {
      "t": "2027-01-02T14:00-08:00",
      "temp": 29,
-     "chance": 6,
+     "chance": 0,
      "wind": 9
     },
     {
      "t": "2027-01-02T15:00-08:00",
      "temp": 28,
-     "chance": 6,
+     "chance": 0,
      "wind": 9
     },
     {
      "t": "2027-01-02T16:00-08:00",
      "temp": 27,
-     "chance": 4,
+     "chance": 2,
      "wind": 8
     },
     {
      "t": "2027-01-02T17:00-08:00",
      "temp": 25,
-     "chance": 4,
+     "chance": 2,
      "wind": 8
     },
     {
      "t": "2027-01-02T18:00-08:00",
      "temp": 24,
-     "chance": 4,
+     "chance": 2,
      "wind": 8
     },
     {
      "t": "2027-01-02T19:00-08:00",
      "temp": 23,
-     "chance": 4,
+     "chance": 2,
      "wind": 10
     },
     {
      "t": "2027-01-02T20:00-08:00",
      "temp": 22,
-     "chance": 4,
+     "chance": 2,
      "wind": 10
     },
     {
      "t": "2027-01-02T21:00-08:00",
      "temp": 22,
-     "chance": 4,
+     "chance": 2,
      "wind": 10
     },
     {
      "t": "2027-01-02T22:00-08:00",
-     "temp": 21,
-     "chance": 66,
+     "temp": 22,
+     "chance": 63,
      "wind": 12
     },
     {
      "t": "2027-01-02T23:00-08:00",
      "temp": 21,
-     "chance": 66,
+     "chance": 63,
      "wind": 12
     },
     {
      "t": "2027-01-03T00:00-08:00",
      "temp": 21,
-     "chance": 66,
+     "chance": 63,
      "wind": 12
     },
     {
      "t": "2027-01-03T01:00-08:00",
      "temp": 21,
-     "chance": 66,
+     "chance": 63,
      "wind": 13
     },
     {
      "t": "2027-01-03T02:00-08:00",
-     "temp": 22,
-     "chance": 66,
+     "temp": 21,
+     "chance": 63,
      "wind": 13
     },
     {
      "t": "2027-01-03T03:00-08:00",
-     "temp": 24,
-     "chance": 66,
+     "temp": 22,
+     "chance": 63,
      "wind": 13
     },
     {
      "t": "2027-01-03T04:00-08:00",
-     "temp": 25,
+     "temp": 23,
      "chance": 100,
-     "wind": 17
+     "wind": 16
     },
     {
      "t": "2027-01-03T05:00-08:00",
-     "temp": 26,
+     "temp": 25,
      "chance": 100,
-     "wind": 17
+     "wind": 16
     },
     {
      "t": "2027-01-03T06:00-08:00",
-     "temp": 27,
+     "temp": 26,
      "chance": 100,
-     "wind": 17
+     "wind": 16
     },
     {
      "t": "2027-01-03T07:00-08:00",
-     "temp": 28,
+     "temp": 27,
      "chance": 100,
-     "wind": 21
+     "wind": 18
     },
     {
      "t": "2027-01-03T08:00-08:00",
      "temp": 28,
      "chance": 100,
-     "wind": 21
+     "wind": 18
     },
     {
      "t": "2027-01-03T09:00-08:00",
      "temp": 28,
      "chance": 100,
-     "wind": 21
+     "wind": 18
     },
     {
      "t": "2027-01-03T10:00-08:00",
      "temp": 28,
-     "chance": 99,
+     "chance": 95,
      "wind": 17
     },
     {
      "t": "2027-01-03T11:00-08:00",
-     "temp": 29,
-     "chance": 99,
+     "temp": 28,
+     "chance": 95,
      "wind": 17
     },
     {
      "t": "2027-01-03T12:00-08:00",
      "temp": 29,
-     "chance": 99,
+     "chance": 95,
      "wind": 17
     },
     {
      "t": "2027-01-03T13:00-08:00",
-     "temp": 30,
-     "chance": 99,
-     "wind": 16
+     "temp": 29,
+     "chance": 95,
+     "wind": 15
     },
     {
      "t": "2027-01-03T14:00-08:00",
-     "temp": 30,
-     "chance": 99,
-     "wind": 16
+     "temp": 29,
+     "chance": 95,
+     "wind": 15
     },
     {
      "t": "2027-01-03T15:00-08:00",
-     "temp": 31,
-     "chance": 99,
-     "wind": 16
+     "temp": 30,
+     "chance": 95,
+     "wind": 15
     },
     {
      "t": "2027-01-03T16:00-08:00",
      "temp": 30,
-     "chance": 86,
-     "wind": 15
+     "chance": 78,
+     "wind": 14
     },
     {
      "t": "2027-01-03T17:00-08:00",
      "temp": 29,
-     "chance": 86,
-     "wind": 15
+     "chance": 78,
+     "wind": 14
     },
     {
      "t": "2027-01-03T18:00-08:00",
-     "temp": 28,
-     "chance": 86,
-     "wind": 15
+     "temp": 29,
+     "chance": 78,
+     "wind": 14
     },
     {
      "t": "2027-01-03T19:00-08:00",
-     "temp": 27,
-     "chance": 86,
-     "wind": 20
+     "temp": 28,
+     "chance": 78,
+     "wind": 17
     },
     {
      "t": "2027-01-03T20:00-08:00",
-     "temp": 27,
-     "chance": 86,
-     "wind": 20
+     "temp": 28,
+     "chance": 78,
+     "wind": 17
     },
     {
      "t": "2027-01-03T21:00-08:00",
-     "temp": 28,
-     "chance": 86,
-     "wind": 20
+     "temp": 27,
+     "chance": 78,
+     "wind": 17
     },
     {
      "t": "2027-01-03T22:00-08:00",
-     "temp": 28,
-     "chance": 61,
-     "wind": 17
+     "temp": 27,
+     "chance": 52,
+     "wind": 14
     },
     {
      "t": "2027-01-03T23:00-08:00",
      "temp": 27,
-     "chance": 61,
-     "wind": 17
+     "chance": 52,
+     "wind": 14
     },
     {
      "t": "2027-01-04T00:00-08:00",
-     "temp": 27,
-     "chance": 61,
-     "wind": 17
+     "temp": 26,
+     "chance": 52,
+     "wind": 14
     },
     {
      "t": "2027-01-04T01:00-08:00",
      "temp": 26,
-     "chance": 61,
-     "wind": 15
+     "chance": 52,
+     "wind": 13
     },
     {
      "t": "2027-01-04T02:00-08:00",
      "temp": 26,
-     "chance": 61,
-     "wind": 15
+     "chance": 52,
+     "wind": 13
     },
     {
      "t": "2027-01-04T03:00-08:00",
-     "temp": 27,
-     "chance": 61,
-     "wind": 15
+     "temp": 26,
+     "chance": 52,
+     "wind": 13
     },
     {
      "t": "2027-01-04T04:00-08:00",
-     "temp": 27,
-     "chance": 74,
-     "wind": 14
+     "temp": 26,
+     "chance": 58,
+     "wind": 12
     },
     {
      "t": "2027-01-04T05:00-08:00",
-     "temp": 27,
-     "chance": 74,
-     "wind": 14
+     "temp": 25,
+     "chance": 58,
+     "wind": 12
     },
     {
      "t": "2027-01-04T06:00-08:00",
-     "temp": 27,
-     "chance": 74,
-     "wind": 14
+     "temp": 25,
+     "chance": 58,
+     "wind": 12
     },
     {
      "t": "2027-01-04T07:00-08:00",
-     "temp": 27,
-     "chance": 74,
+     "temp": 26,
+     "chance": 58,
      "wind": 13
     },
     {
      "t": "2027-01-04T08:00-08:00",
-     "temp": 28,
-     "chance": 74,
+     "temp": 26,
+     "chance": 58,
      "wind": 13
     },
     {
      "t": "2027-01-04T09:00-08:00",
-     "temp": 29,
-     "chance": 74,
+     "temp": 27,
+     "chance": 58,
      "wind": 13
     },
     {
      "t": "2027-01-04T10:00-08:00",
-     "temp": 30,
-     "chance": 76,
+     "temp": 28,
+     "chance": 66,
      "wind": 10
     },
     {
      "t": "2027-01-04T11:00-08:00",
-     "temp": 31,
-     "chance": 76,
+     "temp": 29,
+     "chance": 66,
      "wind": 10
     },
     {
      "t": "2027-01-04T12:00-08:00",
-     "temp": 32,
-     "chance": 76,
+     "temp": 31,
+     "chance": 66,
      "wind": 10
     },
     {
      "t": "2027-01-04T13:00-08:00",
-     "temp": 33,
-     "chance": 76,
+     "temp": 32,
+     "chance": 66,
      "wind": 10
     },
     {
      "t": "2027-01-04T14:00-08:00",
-     "temp": 33,
-     "chance": 76,
+     "temp": 32,
+     "chance": 66,
      "wind": 10
     },
     {
      "t": "2027-01-04T15:00-08:00",
      "temp": 33,
-     "chance": 76,
+     "chance": 66,
      "wind": 10
     },
     {
@@ -1226,7 +1226,7 @@
     },
     {
      "t": "2027-01-04T17:00-08:00",
-     "temp": 31,
+     "temp": 32,
      "chance": 69,
      "wind": 8
     },
@@ -1573,9 +1573,9 @@
      "inches": 1.2
     },
     {
-     "from": "2026-12-31T10:00-08:00",
+     "from": "2026-12-31T14:00-08:00",
      "to": "2026-12-31T16:00-08:00",
-     "inches": 3.0
+     "inches": 1.0
     },
     {
      "from": "2026-12-31T16:00-08:00",
@@ -1590,22 +1590,22 @@
     {
      "from": "2027-01-01T04:00-08:00",
      "to": "2027-01-01T10:00-08:00",
-     "inches": 1.8
+     "inches": 1.2
     },
     {
      "from": "2027-01-01T10:00-08:00",
      "to": "2027-01-01T16:00-08:00",
-     "inches": 1.2
+     "inches": 1.5
     },
     {
      "from": "2027-01-01T16:00-08:00",
      "to": "2027-01-01T22:00-08:00",
-     "inches": 0.6
+     "inches": 0.0
     },
     {
      "from": "2027-01-01T22:00-08:00",
      "to": "2027-01-02T04:00-08:00",
-     "inches": 0.6
+     "inches": 0.3
     },
     {
      "from": "2027-01-02T04:00-08:00",
@@ -1625,17 +1625,17 @@
     {
      "from": "2027-01-02T22:00-08:00",
      "to": "2027-01-03T04:00-08:00",
-     "inches": 1.1
+     "inches": 0.6
     },
     {
      "from": "2027-01-03T04:00-08:00",
      "to": "2027-01-03T10:00-08:00",
-     "inches": 4.2
+     "inches": 5.4
     },
     {
      "from": "2027-01-03T10:00-08:00",
      "to": "2027-01-03T16:00-08:00",
-     "inches": 2.6
+     "inches": 2.7
     },
     {
      "from": "2027-01-03T16:00-08:00",
@@ -1722,20 +1722,20 @@
  },
  "current": {
   "ok": true,
-  "checked": "2027-01-01T04:50:00+00:00",
+  "checked": "2027-01-01T05:00:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2027-01-01T04:00+00:00",
-   "temp": 24,
-   "feels_like": 18,
+   "as_of": "2027-01-01T05:00+00:00",
+   "temp": 23,
+   "feels_like": 17,
    "wind_mph": 5,
-   "gust_mph": 13,
+   "gust_mph": 10,
    "source": "NWS point forecast"
   }
  },
  "alerts": {
   "ok": true,
-  "checked": "2027-01-01T04:50:00+00:00",
+  "checked": "2027-01-01T05:00:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1768,7 +1768,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2027-01-01T04:50:00+00:00",
+  "checked": "2027-01-01T05:00:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1801,7 +1801,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2027-01-01T04:50:00+00:00",
+  "checked": "2027-01-01T05:00:00+00:00",
   "error": null,
   "data": {
    "published": "2026-12-31T14:52:00+00:00",
@@ -1981,12 +1981,12 @@
    ]
   }
  },
- "generated": "2027-01-01T04:50:00+00:00",
+ "generated": "2027-01-01T05:00:00+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2027-01-01T04:50:00+00:00",
+    "checked": "2027-01-01T05:00:00+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -1997,7 +1997,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2027-01-01T04:50:00+00:00",
+    "checked": "2027-01-01T05:00:00+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-31T14:51-08:00",
@@ -3367,20 +3367,20 @@
    },
    "current": {
     "ok": true,
-    "checked": "2027-01-01T04:50:00+00:00",
+    "checked": "2027-01-01T05:00:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T04:00+00:00",
      "temp": 24,
      "feels_like": 20,
      "wind_mph": 3,
-     "gust_mph": 10,
+     "gust_mph": 9,
      "source": "NWS point forecast"
     }
    },
    "alerts": {
     "ok": true,
-    "checked": "2027-01-01T04:50:00+00:00",
+    "checked": "2027-01-01T05:00:00+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3395,7 +3395,7 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2027-01-01T04:50:00+00:00",
+    "checked": "2027-01-01T05:00:00+00:00",
     "error": null,
     "data": {
      "as_of": "2026-12-31T15:48-08:00",
@@ -3725,7 +3725,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2027-01-01T04:50:00+00:00",
+    "checked": "2027-01-01T05:00:00+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3737,7 +3737,7 @@
  },
  "alibi": {
   "ok": true,
-  "checked": "2027-01-01T04:50:00+00:00",
+  "checked": "2027-01-01T05:00:00+00:00",
   "error": null,
   "data": {
    "beers": [
@@ -3911,7 +3911,7 @@
  },
  "palisades_notice": {
   "ok": true,
-  "checked": "2027-01-01T04:50:00+00:00",
+  "checked": "2027-01-01T05:00:00+00:00",
   "error": null,
   "data": {
    "ids": [
