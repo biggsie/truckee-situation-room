@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2027-01-01T15:50:00+00:00",
+  "checked": "2027-01-01T16:00:01+00:00",
   "error": null,
   "data": {
    "id": "2027-01-01T10:14:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2027-01-01T15:50:00+00:00",
+  "checked": "2027-01-01T16:00:01+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/over-4-feet-2-days-to-go/",
@@ -24,7 +24,7 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2027-01-01T15:50:00+00:00",
+  "checked": "2027-01-01T16:00:01+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T07:44:05-0800",
@@ -274,7 +274,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2027-01-01T15:50:00+00:00",
+  "checked": "2027-01-01T16:00:01+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T03:30-08:00",
@@ -1650,12 +1650,12 @@
  },
  "current": {
   "ok": true,
-  "checked": "2027-01-01T15:50:00+00:00",
+  "checked": "2027-01-01T16:00:01+00:00",
   "error": null,
   "data": {
-   "as_of": "2027-01-01T15:00+00:00",
-   "temp": 22,
-   "feels_like": 16,
+   "as_of": "2027-01-01T16:00+00:00",
+   "temp": 21,
+   "feels_like": 15,
    "wind_mph": 5,
    "gust_mph": 14,
    "source": "NWS point forecast"
@@ -1663,7 +1663,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2027-01-01T15:50:00+00:00",
+  "checked": "2027-01-01T16:00:01+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1678,7 +1678,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2027-01-01T15:50:00+00:00",
+  "checked": "2027-01-01T16:00:01+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1711,7 +1711,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2027-01-01T15:50:00+00:00",
+  "checked": "2027-01-01T16:00:01+00:00",
   "error": null,
   "data": {
    "published": "2027-01-01T14:57:00+00:00",
@@ -1891,12 +1891,12 @@
    ]
   }
  },
- "generated": "2027-01-01T15:50:00+00:00",
+ "generated": "2027-01-01T16:00:01+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2027-01-01T15:50:00+00:00",
+    "checked": "2027-01-01T16:00:01+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -1907,7 +1907,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2027-01-01T15:50:00+00:00",
+    "checked": "2027-01-01T16:00:01+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T01:00-08:00",
@@ -3283,20 +3283,20 @@
    },
    "current": {
     "ok": true,
-    "checked": "2027-01-01T15:50:00+00:00",
+    "checked": "2027-01-01T16:00:01+00:00",
     "error": null,
     "data": {
-     "as_of": "2027-01-01T15:00+00:00",
-     "temp": 23,
-     "feels_like": 12,
+     "as_of": "2027-01-01T16:00+00:00",
+     "temp": 22,
+     "feels_like": 11,
      "wind_mph": 10,
-     "gust_mph": 25,
+     "gust_mph": 24,
      "source": "NWS point forecast"
     }
    },
    "alerts": {
     "ok": true,
-    "checked": "2027-01-01T15:50:00+00:00",
+    "checked": "2027-01-01T16:00:01+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3311,7 +3311,7 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2027-01-01T15:50:00+00:00",
+    "checked": "2027-01-01T16:00:01+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T06:01-08:00",
@@ -3400,7 +3400,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2027-01-01T15:50:00+00:00",
+    "checked": "2027-01-01T16:00:01+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3412,7 +3412,7 @@
  },
  "alibi": {
   "ok": true,
-  "checked": "2027-01-01T15:50:00+00:00",
+  "checked": "2027-01-01T16:00:01+00:00",
   "error": null,
   "data": {
    "beers": [
@@ -3586,19 +3586,18 @@
  },
  "palisades_notice": {
   "ok": true,
-  "checked": "2027-01-01T15:50:00+00:00",
+  "checked": "2027-01-01T16:00:01+00:00",
   "error": null,
   "data": {
-   "key": "6db3868278d902a1",
+   "key": "ade4d395e3e84a8a",
    "ids": [
     "https://blog.palisadestahoe.com/operations/december-31-operations-update/",
     "https://blog.palisadestahoe.com/operations/december-30-operations-update/"
    ],
-   "notice": "Delayed lift openings expected Friday and Saturday at Alpine and Palisades, with possible wind holds Sunday.",
+   "notice": "Friday, Palisades: KT-22, Red Dog, Resort Chair, Far East; Alpine: Treeline to mid, Roundhouse, Scott Summit, with delays. Saturday: delayed openings at both.",
    "dates": [
     "2027-01-01",
-    "2027-01-02",
-    "2027-01-03"
+    "2027-01-02"
    ],
    "link": "https://blog.palisadestahoe.com/operations/december-31-operations-update/",
    "title": "Operations Update: New Year, Fresh Snow, & the Holiday Weekend Outlook",
