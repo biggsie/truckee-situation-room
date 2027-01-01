@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2027-01-01T22:30:00+00:00",
+  "checked": "2027-01-01T22:40:00+00:00",
   "error": null,
   "data": {
    "id": "2027-01-01T21:02:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2027-01-01T22:30:00+00:00",
+  "checked": "2027-01-01T22:40:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/7-feet-counting-for-the-week/",
@@ -24,10 +24,10 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2027-01-01T22:30:00+00:00",
+  "checked": "2027-01-01T22:40:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2027-01-01T14:14:22-0800",
+   "as_of": "2027-01-01T14:29:25-0800",
    "showing": "today",
    "lifts": [
     {
@@ -523,7 +523,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2027-01-01T22:30:00+00:00",
+  "checked": "2027-01-01T22:40:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T10:30-08:00",
@@ -1909,7 +1909,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2027-01-01T22:30:00+00:00",
+  "checked": "2027-01-01T22:40:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T20:00+00:00",
@@ -1922,7 +1922,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2027-01-01T22:30:00+00:00",
+  "checked": "2027-01-01T22:40:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1943,7 +1943,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2027-01-01T22:30:00+00:00",
+  "checked": "2027-01-01T22:40:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1976,7 +1976,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2027-01-01T22:30:00+00:00",
+  "checked": "2027-01-01T22:40:00+00:00",
   "error": null,
   "data": {
    "published": "2027-01-01T14:57:00+00:00",
@@ -2156,12 +2156,12 @@
    ]
   }
  },
- "generated": "2027-01-01T22:30:00+00:00",
+ "generated": "2027-01-01T22:40:00+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2027-01-01T22:30:00+00:00",
+    "checked": "2027-01-01T22:40:00+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -2172,7 +2172,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2027-01-01T22:30:00+00:00",
+    "checked": "2027-01-01T22:40:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T13:01-08:00",
@@ -3559,7 +3559,7 @@
    },
    "current": {
     "ok": true,
-    "checked": "2027-01-01T22:30:00+00:00",
+    "checked": "2027-01-01T22:40:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T20:00+00:00",
@@ -3572,7 +3572,7 @@
    },
    "alerts": {
     "ok": true,
-    "checked": "2027-01-01T22:30:00+00:00",
+    "checked": "2027-01-01T22:40:00+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3593,7 +3593,7 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2027-01-01T22:30:00+00:00",
+    "checked": "2027-01-01T22:40:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T12:19-08:00",
@@ -3763,7 +3763,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2027-01-01T22:30:00+00:00",
+    "checked": "2027-01-01T22:40:00+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3775,7 +3775,7 @@
  },
  "alibi": {
   "ok": true,
-  "checked": "2027-01-01T22:30:00+00:00",
+  "checked": "2027-01-01T22:40:00+00:00",
   "error": null,
   "data": {
    "beers": [
@@ -3949,7 +3949,7 @@
  },
  "palisades_notice": {
   "ok": true,
-  "checked": "2027-01-01T22:30:00+00:00",
+  "checked": "2027-01-01T22:40:00+00:00",
   "error": null,
   "data": {
    "key": "ade4d395e3e84a8a",
