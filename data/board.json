@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2027-01-01T18:00:00+00:00",
+  "checked": "2027-01-01T18:10:00+00:00",
   "error": null,
   "data": {
    "id": "2027-01-01T10:14:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2027-01-01T18:00:00+00:00",
+  "checked": "2027-01-01T18:10:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/7-feet-counting-for-the-week/",
@@ -24,10 +24,10 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2027-01-01T18:00:00+00:00",
+  "checked": "2027-01-01T18:10:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2027-01-01T09:44:11-0800",
+   "as_of": "2027-01-01T09:59:06-0800",
    "showing": "today",
    "lifts": [
     {
@@ -59,6 +59,13 @@
      "state": "open"
     },
     {
+     "id": "base-to-base-gondola-to-alpine",
+     "name": "Base to Base",
+     "side": "palisades",
+     "status": "Open",
+     "state": "open"
+    },
+    {
      "id": "exhibition",
      "name": "Exhibition",
      "side": "palisades",
@@ -69,6 +76,13 @@
      "id": "kt-22-express",
      "name": "KT-22",
      "side": "palisades",
+     "status": "Open",
+     "state": "open"
+    },
+    {
+     "id": "base-to-base-gondola-to-palisades",
+     "name": "Base to Base",
+     "side": "alpine",
      "status": "Open",
      "state": "open"
     },
@@ -220,13 +234,6 @@
      "state": "closed"
     },
     {
-     "id": "base-to-base-gondola-to-alpine",
-     "name": "Base to Base",
-     "side": "palisades",
-     "status": "No Offload at KT-22",
-     "state": "closed"
-    },
-    {
      "id": "olympic-lady",
      "name": "Olympic Lady",
      "side": "palisades",
@@ -238,13 +245,6 @@
      "name": "Alpine Bowl",
      "side": "alpine",
      "status": "Closed",
-     "state": "closed"
-    },
-    {
-     "id": "base-to-base-gondola-to-palisades",
-     "name": "Base to Base",
-     "side": "alpine",
-     "status": "No Offload at KT-22",
      "state": "closed"
     },
     {
@@ -469,13 +469,29 @@
      "from": "closed",
      "to": "open",
      "status": "Open"
+    },
+    {
+     "time": "2027-01-01T09:59-08:00",
+     "lift": "Base to Base",
+     "side": "palisades",
+     "from": "closed",
+     "to": "open",
+     "status": "Open"
+    },
+    {
+     "time": "2027-01-01T09:59-08:00",
+     "lift": "Base to Base",
+     "side": "alpine",
+     "from": "closed",
+     "to": "open",
+     "status": "Open"
     }
    ]
   }
  },
  "forecast": {
   "ok": true,
-  "checked": "2027-01-01T18:00:00+00:00",
+  "checked": "2027-01-01T18:10:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T03:30-08:00",
@@ -1851,7 +1867,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2027-01-01T18:00:00+00:00",
+  "checked": "2027-01-01T18:10:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T18:00+00:00",
@@ -1864,7 +1880,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2027-01-01T18:00:00+00:00",
+  "checked": "2027-01-01T18:10:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1879,7 +1895,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2027-01-01T18:00:00+00:00",
+  "checked": "2027-01-01T18:10:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1912,7 +1928,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2027-01-01T18:00:00+00:00",
+  "checked": "2027-01-01T18:10:00+00:00",
   "error": null,
   "data": {
    "published": "2027-01-01T14:57:00+00:00",
@@ -2092,12 +2108,12 @@
    ]
   }
  },
- "generated": "2027-01-01T18:00:00+00:00",
+ "generated": "2027-01-01T18:10:00+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2027-01-01T18:00:00+00:00",
+    "checked": "2027-01-01T18:10:00+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -2108,7 +2124,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2027-01-01T18:00:00+00:00",
+    "checked": "2027-01-01T18:10:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T01:00-08:00",
@@ -3484,7 +3500,7 @@
    },
    "current": {
     "ok": true,
-    "checked": "2027-01-01T18:00:00+00:00",
+    "checked": "2027-01-01T18:10:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T18:00+00:00",
@@ -3497,7 +3513,7 @@
    },
    "alerts": {
     "ok": true,
-    "checked": "2027-01-01T18:00:00+00:00",
+    "checked": "2027-01-01T18:10:00+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3512,7 +3528,7 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2027-01-01T18:00:00+00:00",
+    "checked": "2027-01-01T18:10:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T06:01-08:00",
@@ -3674,7 +3690,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2027-01-01T18:00:00+00:00",
+    "checked": "2027-01-01T18:10:00+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3686,7 +3702,7 @@
  },
  "alibi": {
   "ok": true,
-  "checked": "2027-01-01T18:00:00+00:00",
+  "checked": "2027-01-01T18:10:00+00:00",
   "error": null,
   "data": {
    "beers": [
@@ -3860,7 +3876,7 @@
  },
  "palisades_notice": {
   "ok": true,
-  "checked": "2027-01-01T18:00:00+00:00",
+  "checked": "2027-01-01T18:10:00+00:00",
   "error": null,
   "data": {
    "key": "ade4d395e3e84a8a",
