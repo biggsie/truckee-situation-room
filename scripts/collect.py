@@ -493,13 +493,14 @@ being closed for a named day.
 
 Read the posts, newest first; a newer post replaces what an older one said about the same day. Posts are \
 often updated during the day, so trust the latest update in a post over its earlier text. Leave out days that \
-have already passed. When a post lists which lifts are planned for a day, name them briefly. Ignore weather \
+have already passed. Put the soonest day first. When a post lists which lifts are planned for that day, the \
+notice must name those lifts (short names, like "Treeline to mid"). Ignore weather \
 forecasts, snow totals, events, parking, lodging and normal day-to-day openings.
 
 Answer with JSON only, no other text:
 - When there is such an announcement for today or a later day:
   {{"notice": "...", "dates": ["YYYY-MM-DD", ...], "link": "the post's link"}}
-  "notice" is 1 or 2 short sentences, 150 characters at most, in plain everyday words, naming the day \
+  "notice" is 1 or 2 short sentences, 160 characters at most, in plain everyday words, naming the day \
 (like "Thursday") and both sides when the post covers both. "dates" lists every day it covers.
 - Otherwise: {{"notice": null}}
 
@@ -530,7 +531,7 @@ def palisades_notice(old):
     today = datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%A, %B %d, %Y")
     # Palisades often rewrites a post in place, so read it again whenever any post's text changes,
     # and once each morning so the notice speaks about the right day.
-    key = hashlib.sha256(json.dumps([today] + [[p["link"], p["text"]] for p in posts]).encode()).hexdigest()[:16]
+    key = hashlib.sha256(json.dumps([today, NOTICE_PROMPT] + [[p["link"], p["text"]] for p in posts]).encode()).hexdigest()[:16]
     if old and old.get("key") == key and "notice" in old:
         return old
     if not posts:
