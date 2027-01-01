@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2027-01-01T20:00:00+00:00",
+  "checked": "2027-01-01T20:10:00+00:00",
   "error": null,
   "data": {
    "id": "2027-01-01T10:14:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2027-01-01T20:00:00+00:00",
+  "checked": "2027-01-01T20:10:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/7-feet-counting-for-the-week/",
@@ -24,10 +24,10 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2027-01-01T20:00:00+00:00",
+  "checked": "2027-01-01T20:10:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2027-01-01T11:44:18-0800",
+   "as_of": "2027-01-01T11:59:18-0800",
    "showing": "today",
    "lifts": [
     {
@@ -515,7 +515,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2027-01-01T20:00:00+00:00",
+  "checked": "2027-01-01T20:10:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T10:30-08:00",
@@ -1901,7 +1901,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2027-01-01T20:00:00+00:00",
+  "checked": "2027-01-01T20:10:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T20:00+00:00",
@@ -1914,7 +1914,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2027-01-01T20:00:00+00:00",
+  "checked": "2027-01-01T20:10:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1929,7 +1929,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2027-01-01T20:00:00+00:00",
+  "checked": "2027-01-01T20:10:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1962,7 +1962,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2027-01-01T20:00:00+00:00",
+  "checked": "2027-01-01T20:10:00+00:00",
   "error": null,
   "data": {
    "published": "2027-01-01T14:57:00+00:00",
@@ -2142,12 +2142,12 @@
    ]
   }
  },
- "generated": "2027-01-01T20:00:00+00:00",
+ "generated": "2027-01-01T20:10:00+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2027-01-01T20:00:00+00:00",
+    "checked": "2027-01-01T20:10:00+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -2158,7 +2158,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2027-01-01T20:00:00+00:00",
+    "checked": "2027-01-01T20:10:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T10:31-08:00",
@@ -3545,7 +3545,7 @@
    },
    "current": {
     "ok": true,
-    "checked": "2027-01-01T20:00:00+00:00",
+    "checked": "2027-01-01T20:10:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T20:00+00:00",
@@ -3558,7 +3558,7 @@
    },
    "alerts": {
     "ok": true,
-    "checked": "2027-01-01T20:00:00+00:00",
+    "checked": "2027-01-01T20:10:00+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3566,14 +3566,20 @@
        "event": "Winter Storm Warning",
        "severity": "Severe",
        "ends": "2027-01-02T04:00:00-08:00",
-       "headline": "Winter Storm Warning issued December 31 at 11:56PM PST until January 2 at 4:00AM PST by NWS Sacramento CA"
+       "headline": "Winter Storm Warning issued January 1 at 12:08PM PST until January 2 at 4:00AM PST by NWS Sacramento CA"
+      },
+      {
+       "event": "Winter Storm Watch",
+       "severity": "Severe",
+       "ends": "2027-01-03T22:00:00-08:00",
+       "headline": "Winter Storm Watch issued January 1 at 12:08PM PST until January 3 at 10:00PM PST by NWS Sacramento CA"
       }
      ]
     }
    },
    "lifts": {
     "ok": true,
-    "checked": "2027-01-01T20:00:00+00:00",
+    "checked": "2027-01-01T20:10:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T11:04-08:00",
@@ -3743,7 +3749,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2027-01-01T20:00:00+00:00",
+    "checked": "2027-01-01T20:10:00+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3755,7 +3761,7 @@
  },
  "alibi": {
   "ok": true,
-  "checked": "2027-01-01T20:00:00+00:00",
+  "checked": "2027-01-01T20:10:00+00:00",
   "error": null,
   "data": {
    "beers": [
@@ -3929,7 +3935,7 @@
  },
  "palisades_notice": {
   "ok": true,
-  "checked": "2027-01-01T20:00:00+00:00",
+  "checked": "2027-01-01T20:10:00+00:00",
   "error": null,
   "data": {
    "key": "ade4d395e3e84a8a",
