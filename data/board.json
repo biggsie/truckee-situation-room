@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2027-01-02T17:40:00+00:00",
+  "checked": "2027-01-02T17:50:00+00:00",
   "error": null,
   "data": {
    "id": "2027-01-02T09:59:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2027-01-02T17:40:00+00:00",
+  "checked": "2027-01-02T17:50:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/7-feet-counting-for-the-week/",
@@ -24,10 +24,10 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2027-01-02T17:40:00+00:00",
+  "checked": "2027-01-02T17:50:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2027-01-02T09:30:23-0800",
+   "as_of": "2027-01-02T09:44:19-0800",
    "showing": "today",
    "lifts": [
     {
@@ -579,7 +579,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2027-01-02T17:40:00+00:00",
+  "checked": "2027-01-02T17:50:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-02T03:30-08:00",
@@ -1960,7 +1960,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2027-01-02T17:40:00+00:00",
+  "checked": "2027-01-02T17:50:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-02T17:00+00:00",
@@ -1973,7 +1973,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2027-01-02T17:40:00+00:00",
+  "checked": "2027-01-02T17:50:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1988,7 +1988,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2027-01-02T17:40:00+00:00",
+  "checked": "2027-01-02T17:50:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -2021,7 +2021,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2027-01-02T17:40:00+00:00",
+  "checked": "2027-01-02T17:50:00+00:00",
   "error": null,
   "data": {
    "published": "2027-01-02T14:42:00+00:00",
@@ -2161,12 +2161,12 @@
    ]
   }
  },
- "generated": "2027-01-02T17:40:00+00:00",
+ "generated": "2027-01-02T17:50:00+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2027-01-02T17:40:00+00:00",
+    "checked": "2027-01-02T17:50:00+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -2177,7 +2177,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2027-01-02T17:40:00+00:00",
+    "checked": "2027-01-02T17:50:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-02T01:00-08:00",
@@ -3553,7 +3553,7 @@
    },
    "current": {
     "ok": true,
-    "checked": "2027-01-02T17:40:00+00:00",
+    "checked": "2027-01-02T17:50:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-02T17:00+00:00",
@@ -3566,7 +3566,7 @@
    },
    "alerts": {
     "ok": true,
-    "checked": "2027-01-02T17:40:00+00:00",
+    "checked": "2027-01-02T17:50:00+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3581,10 +3581,10 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2027-01-02T17:40:00+00:00",
+    "checked": "2027-01-02T17:50:00+00:00",
     "error": null,
     "data": {
-     "as_of": "2027-01-02T09:25-08:00",
+     "as_of": "2027-01-02T09:43-08:00",
      "showing": "today",
      "lifts": [
       {
@@ -3630,6 +3630,13 @@
        "state": "open"
       },
       {
+       "id": "Crow's Peak",
+       "name": "Crow's Peak",
+       "side": "village",
+       "status": "Open",
+       "state": "open"
+      },
+      {
        "id": "Summit Chair",
        "name": "Summit",
        "side": "judah",
@@ -3646,13 +3653,6 @@
       {
        "id": "Village Tow",
        "name": "Village Tow",
-       "side": "village",
-       "status": "Hold",
-       "state": "hold"
-      },
-      {
-       "id": "Crow's Peak",
-       "name": "Crow's Peak",
        "side": "village",
        "status": "Hold",
        "state": "hold"
@@ -3769,13 +3769,21 @@
        "from": "hold",
        "to": "open",
        "status": "Open"
+      },
+      {
+       "time": "2027-01-02T09:50-08:00",
+       "lift": "Crow's Peak",
+       "side": "village",
+       "from": "hold",
+       "to": "open",
+       "status": "Open"
       }
      ]
     }
    },
    "road": {
     "ok": true,
-    "checked": "2027-01-02T17:40:00+00:00",
+    "checked": "2027-01-02T17:50:00+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3787,7 +3795,7 @@
  },
  "alibi": {
   "ok": true,
-  "checked": "2027-01-02T17:40:00+00:00",
+  "checked": "2027-01-02T17:50:00+00:00",
   "error": null,
   "data": {
    "beers": [
@@ -3961,7 +3969,7 @@
  },
  "palisades_notice": {
   "ok": true,
-  "checked": "2027-01-02T17:40:00+00:00",
+  "checked": "2027-01-02T17:50:00+00:00",
   "error": null,
   "data": {
    "key": "0a2dbb91907e2a2a",
