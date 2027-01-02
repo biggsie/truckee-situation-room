@@ -1,18 +1,18 @@
 {
- "published": "2027-01-01T14:57:00+00:00",
+ "published": "2027-01-02T14:42:00+00:00",
  "author": "Brandon Schwartz",
  "parts": [
   {
    "title": "Bottom line",
-   "text": "Choose terrain very deliberately today. There is specific avalanche terrain that it is still best to avoid. Very large, potentially unsurvivable deep slab avalanches that run through tree covered terrain remain a concern. Unstable slabs failing within the upper portion of the storm snow are also a concern in both wind protected and wind exposed locations."
+   "text": "Consider avoiding specific avalanche terrain where recent wind loading has occurred and/or where deep instability may linger. Unstable slabs of wind-drifted snow are likely below cornices, in gully features, and potentially in unusual locations. Very large, potentially unsurvivable deep slab avalanches that run through tree covered areas remain possible across NW-N-NE aspect terrain."
+  },
+  {
+   "title": "Wind slab",
+   "text": "Consider avoiding avalanche terrain that has recently filled in with wind drifted snow. Clues such as visible blowing snow, cornices, wind pillows, snow surface cracking, and snow surface texture can help identify slopes of concern. Unstable wind slabs may exist in unusual areas due to the recent winds.\nOver the last 24 hours, there were strong winds out of the SE yesterday morning (an unusual direction for this area) followed by moderate winds out of the SW. Wind drifted snow was observed to fill into some unusual areas yesterday morning with the SE winds. Following the shift to SW winds, more typical wind slab development patterns were observed. Continued SW to W winds today are expected to continue drifting snow in near treeline and above treeline areas."
   },
   {
    "title": "Deep persistent slab",
-   "text": "With the Dec 20 facet layer now buried 4 to 7+ feet deep across terrain, very high consequence, but difficult to trigger avalanches are an issue. This problem is difficult to manage. The only real effective strategy is terrain avoidance, including avoiding those NW-N-NE aspect, near treeline and below treeline areas that some people think of as \"safer\" terrain.\nYou are most likely to trigger a deep slab avalanche from a relatively thin spot on the slab, such as around exposed rocks, cliffs, or near the edges of the slab. Large triggers such as cornice collapses, stuck snowmobiles, or skiers/snowboarders landing jumps have also been known to trigger deep slab avalanches. Deep slab avalanches often occur on slopes with previous tracks. Signs of instability are often not readily apparent right up until a very large avalanche is triggered. If you happen to trigger a collapse/whumpf without triggering an avalanche, take that as a serious indication of deep instability.\nAny deep slab avalanches will be big, high consequence avalanches that run through tree covered terrain. Getting caught in a persistent slab avalanche would likely have tragic consequences due to the potential for deep burial and massive trauma from hitting trees."
-  },
-  {
-   "title": "Storm slab",
-   "text": "Consider avoiding avalanche terrain in locations where you see recent storm slab avalanches or can trigger snow surface cracking. Storm slab avalanches failing within the upper portion of the new snow have been reactive over the past couple of days. Avalanches will be larger in areas where wind loading has increased storm snow depth, mainly below cornice features and wind pillows."
+   "text": "With the Dec 20 facet layer now buried 4 to 7+ feet deep across terrain, very high consequence, but difficult to trigger avalanches are a lingering concern. This problem is difficult to manage. The only real effective strategy is terrain avoidance, including avoiding those NW-N-NE aspect, near treeline and below treeline areas that some people think of as \"safer\" terrain.\nYou are most likely to trigger a deep slab avalanche from a relatively thin spot on the slab, such as around exposed rocks, cliffs, or near the edges of the slab. Large triggers such as cornice collapses, stuck snowmobiles, or skiers/snowboarders landing jumps have also been known to trigger deep slab avalanches. Deep slab avalanches often occur on slopes with previous tracks. Signs of instability are often not readily apparent right up until a very large avalanche is triggered. If you happen to trigger a collapse/whumpf without triggering an avalanche, take that as a serious indication of deep instability.\nAny deep slab avalanches will be big, high consequence avalanches that run through tree covered terrain. Getting caught in a persistent slab avalanche would likely have tragic consequences due to the potential for deep burial and massive trauma from hitting trees."
   }
  ]
 }
