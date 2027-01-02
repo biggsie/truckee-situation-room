@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2027-01-02T08:00:00+00:00",
+  "checked": "2027-01-02T08:10:00+00:00",
   "error": null,
   "data": {
    "id": "2027-01-01T21:02:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2027-01-02T08:00:00+00:00",
+  "checked": "2027-01-02T08:10:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/7-feet-counting-for-the-week/",
@@ -24,10 +24,10 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2027-01-02T08:00:00+00:00",
+  "checked": "2027-01-02T08:10:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2027-01-01T23:44:25-0800",
+   "as_of": "2027-01-01T23:59:19-0800",
    "showing": "plan",
    "lifts": [
     {
@@ -269,266 +269,12 @@
      "state": "closed"
     }
    ],
-   "changes": [
-    {
-     "time": "2027-01-01T09:00-08:00",
-     "lift": "Ahsoka",
-     "side": "palisades",
-     "from": "planned",
-     "to": "hold",
-     "status": "Delayed"
-    },
-    {
-     "time": "2027-01-01T09:00-08:00",
-     "lift": "Far East",
-     "side": "palisades",
-     "from": "planned",
-     "to": "hold",
-     "status": "Delayed"
-    },
-    {
-     "time": "2027-01-01T09:00-08:00",
-     "lift": "First Venture",
-     "side": "palisades",
-     "from": "planned",
-     "to": "hold",
-     "status": "Delayed"
-    },
-    {
-     "time": "2027-01-01T09:00-08:00",
-     "lift": "Red Dog",
-     "side": "palisades",
-     "from": "planned",
-     "to": "hold",
-     "status": "Delayed"
-    },
-    {
-     "time": "2027-01-01T09:00-08:00",
-     "lift": "Resort Chair",
-     "side": "palisades",
-     "from": "planned",
-     "to": "hold",
-     "status": "Delayed"
-    },
-    {
-     "time": "2027-01-01T09:00-08:00",
-     "lift": "Base to Base",
-     "side": "palisades",
-     "from": "planned",
-     "to": "hold",
-     "status": "Delayed"
-    },
-    {
-     "time": "2027-01-01T09:00-08:00",
-     "lift": "Exhibition",
-     "side": "palisades",
-     "from": "planned",
-     "to": "hold",
-     "status": "Delayed"
-    },
-    {
-     "time": "2027-01-01T09:00-08:00",
-     "lift": "KT-22",
-     "side": "palisades",
-     "from": "planned",
-     "to": "hold",
-     "status": "Delayed"
-    },
-    {
-     "time": "2027-01-01T09:00-08:00",
-     "lift": "Base to Base",
-     "side": "alpine",
-     "from": "closed",
-     "to": "hold",
-     "status": "Delayed"
-    },
-    {
-     "time": "2027-01-01T09:00-08:00",
-     "lift": "Meadow",
-     "side": "alpine",
-     "from": "planned",
-     "to": "open",
-     "status": "Open"
-    },
-    {
-     "time": "2027-01-01T09:00-08:00",
-     "lift": "Scott",
-     "side": "alpine",
-     "from": "planned",
-     "to": "hold",
-     "status": "Delayed"
-    },
-    {
-     "time": "2027-01-01T09:00-08:00",
-     "lift": "Subway",
-     "side": "alpine",
-     "from": "planned",
-     "to": "open",
-     "status": "Open"
-    },
-    {
-     "time": "2027-01-01T09:00-08:00",
-     "lift": "Treeline Cirque",
-     "side": "alpine",
-     "from": "planned",
-     "to": "open",
-     "status": "Open to Mid-Station Only"
-    },
-    {
-     "time": "2027-01-01T09:14-08:00",
-     "lift": "Base to Base",
-     "side": "palisades",
-     "from": "hold",
-     "to": "closed",
-     "status": "No Offload at KT-22"
-    },
-    {
-     "time": "2027-01-01T09:14-08:00",
-     "lift": "Base to Base",
-     "side": "alpine",
-     "from": "hold",
-     "to": "closed",
-     "status": "No Offload at KT-22"
-    },
-    {
-     "time": "2027-01-01T09:14-08:00",
-     "lift": "Scott",
-     "side": "alpine",
-     "from": "hold",
-     "to": "closed",
-     "status": "Patrol Hold"
-    },
-    {
-     "time": "2027-01-01T09:44-08:00",
-     "lift": "Ahsoka",
-     "side": "palisades",
-     "from": "hold",
-     "to": "open",
-     "status": "Open"
-    },
-    {
-     "time": "2027-01-01T09:44-08:00",
-     "lift": "Far East",
-     "side": "palisades",
-     "from": "hold",
-     "to": "open",
-     "status": "Open"
-    },
-    {
-     "time": "2027-01-01T09:44-08:00",
-     "lift": "Red Dog",
-     "side": "palisades",
-     "from": "hold",
-     "to": "open",
-     "status": "Open"
-    },
-    {
-     "time": "2027-01-01T09:44-08:00",
-     "lift": "Resort Chair",
-     "side": "palisades",
-     "from": "hold",
-     "to": "open",
-     "status": "Open"
-    },
-    {
-     "time": "2027-01-01T09:44-08:00",
-     "lift": "Exhibition",
-     "side": "palisades",
-     "from": "hold",
-     "to": "open",
-     "status": "Open"
-    },
-    {
-     "time": "2027-01-01T09:44-08:00",
-     "lift": "KT-22",
-     "side": "palisades",
-     "from": "hold",
-     "to": "open",
-     "status": "Open"
-    },
-    {
-     "time": "2027-01-01T09:44-08:00",
-     "lift": "Roundhouse",
-     "side": "alpine",
-     "from": "closed",
-     "to": "open",
-     "status": "Open"
-    },
-    {
-     "time": "2027-01-01T09:44-08:00",
-     "lift": "Yellow",
-     "side": "alpine",
-     "from": "closed",
-     "to": "open",
-     "status": "Open"
-    },
-    {
-     "time": "2027-01-01T09:44-08:00",
-     "lift": "Scott",
-     "side": "alpine",
-     "from": "closed",
-     "to": "open",
-     "status": "Open"
-    },
-    {
-     "time": "2027-01-01T09:59-08:00",
-     "lift": "Base to Base",
-     "side": "palisades",
-     "from": "closed",
-     "to": "open",
-     "status": "Open"
-    },
-    {
-     "time": "2027-01-01T09:59-08:00",
-     "lift": "Base to Base",
-     "side": "alpine",
-     "from": "closed",
-     "to": "open",
-     "status": "Open"
-    },
-    {
-     "time": "2027-01-01T10:44-08:00",
-     "lift": "First Venture",
-     "side": "palisades",
-     "from": "hold",
-     "to": "open",
-     "status": "Open"
-    },
-    {
-     "time": "2027-01-01T10:53-08:00",
-     "lift": "Ahsoka",
-     "side": "palisades",
-     "from": "open",
-     "to": "closed",
-     "status": "Mechanical Hold"
-    },
-    {
-     "time": "2027-01-01T11:14-08:00",
-     "lift": "Ahsoka",
-     "side": "palisades",
-     "from": "closed",
-     "to": "open",
-     "status": "Open"
-    },
-    {
-     "time": "2027-01-01T13:44-08:00",
-     "lift": "Summit",
-     "side": "alpine",
-     "from": "hold",
-     "to": "closed",
-     "status": "Closed"
-    },
-    {
-     "time": "2027-01-01T15:59-08:00",
-     "lift": null,
-     "to": "day_over"
-    }
-   ]
+   "changes": []
   }
  },
  "forecast": {
   "ok": true,
-  "checked": "2027-01-02T08:00:00+00:00",
+  "checked": "2027-01-02T08:10:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T22:30-08:00",
@@ -1909,7 +1655,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2027-01-02T08:00:00+00:00",
+  "checked": "2027-01-02T08:10:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-02T08:00+00:00",
@@ -1922,28 +1668,22 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2027-01-02T08:00:00+00:00",
+  "checked": "2027-01-02T08:10:00+00:00",
   "error": null,
   "data": {
    "alerts": [
     {
-     "event": "Winter Storm Warning",
-     "severity": "Severe",
-     "ends": "2027-01-02T04:00:00-08:00",
-     "headline": "Winter Storm Warning issued January 1 at 3:58PM PST until January 2 at 4:00AM PST by NWS Reno NV"
-    },
-    {
      "event": "Winter Storm Watch",
      "severity": "Severe",
      "ends": "2027-01-03T22:00:00-08:00",
-     "headline": "Winter Storm Watch issued January 1 at 3:58PM PST until January 3 at 10:00PM PST by NWS Reno NV"
+     "headline": "Winter Storm Watch issued January 2 at 12:03AM PST until January 3 at 10:00PM PST by NWS Reno NV"
     }
    ]
   }
  },
  "roads": {
   "ok": true,
-  "checked": "2027-01-02T08:00:00+00:00",
+  "checked": "2027-01-02T08:10:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1976,7 +1716,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2027-01-02T08:00:00+00:00",
+  "checked": "2027-01-02T08:10:00+00:00",
   "error": null,
   "data": {
    "published": "2027-01-01T14:57:00+00:00",
@@ -2156,12 +1896,12 @@
    ]
   }
  },
- "generated": "2027-01-02T08:00:00+00:00",
+ "generated": "2027-01-02T08:10:00+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2027-01-02T08:00:00+00:00",
+    "checked": "2027-01-02T08:10:00+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -2172,7 +1912,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2027-01-02T08:00:00+00:00",
+    "checked": "2027-01-02T08:10:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T22:31-08:00",
@@ -3548,7 +3288,7 @@
    },
    "current": {
     "ok": true,
-    "checked": "2027-01-02T08:00:00+00:00",
+    "checked": "2027-01-02T08:10:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-02T08:00+00:00",
@@ -3561,28 +3301,22 @@
    },
    "alerts": {
     "ok": true,
-    "checked": "2027-01-02T08:00:00+00:00",
+    "checked": "2027-01-02T08:10:00+00:00",
     "error": null,
     "data": {
      "alerts": [
       {
-       "event": "Winter Storm Warning",
-       "severity": "Severe",
-       "ends": "2027-01-02T04:00:00-08:00",
-       "headline": "Winter Storm Warning issued January 1 at 12:08PM PST until January 2 at 4:00AM PST by NWS Sacramento CA"
-      },
-      {
        "event": "Winter Storm Watch",
        "severity": "Severe",
        "ends": "2027-01-03T22:00:00-08:00",
-       "headline": "Winter Storm Watch issued January 1 at 12:08PM PST until January 3 at 10:00PM PST by NWS Sacramento CA"
+       "headline": "Winter Storm Watch issued January 2 at 12:00AM PST until January 3 at 10:00PM PST by NWS Sacramento CA"
       }
      ]
     }
    },
    "lifts": {
     "ok": true,
-    "checked": "2027-01-02T08:00:00+00:00",
+    "checked": "2027-01-02T08:10:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T12:19-08:00",
@@ -3816,7 +3550,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2027-01-02T08:00:00+00:00",
+    "checked": "2027-01-02T08:10:00+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3828,7 +3562,7 @@
  },
  "alibi": {
   "ok": true,
-  "checked": "2027-01-02T08:00:00+00:00",
+  "checked": "2027-01-02T08:10:00+00:00",
   "error": null,
   "data": {
    "beers": [
@@ -4002,7 +3736,7 @@
  },
  "palisades_notice": {
   "ok": true,
-  "checked": "2027-01-02T08:00:00+00:00",
+  "checked": "2027-01-02T08:10:00+00:00",
   "error": null,
   "data": {
    "key": "23801be50f38cb4b",
