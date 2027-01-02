@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2027-01-01T23:50:00+00:00",
+  "checked": "2027-01-02T00:00:00+00:00",
   "error": null,
   "data": {
    "id": "2027-01-01T21:02:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2027-01-01T23:50:00+00:00",
+  "checked": "2027-01-02T00:00:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/7-feet-counting-for-the-week/",
@@ -24,7 +24,7 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2027-01-01T23:50:00+00:00",
+  "checked": "2027-01-02T00:00:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T15:44:22-0800",
@@ -523,7 +523,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2027-01-01T23:50:00+00:00",
+  "checked": "2027-01-02T00:00:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T10:30-08:00",
@@ -1909,20 +1909,20 @@
  },
  "current": {
   "ok": true,
-  "checked": "2027-01-01T23:50:00+00:00",
+  "checked": "2027-01-02T00:00:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2027-01-01T23:00+00:00",
-   "temp": 29,
+   "as_of": "2027-01-02T00:00+00:00",
+   "temp": 28,
    "feels_like": 24,
-   "wind_mph": 5,
-   "gust_mph": 13,
+   "wind_mph": 3,
+   "gust_mph": 10,
    "source": "NWS point forecast"
   }
  },
  "alerts": {
   "ok": true,
-  "checked": "2027-01-01T23:50:00+00:00",
+  "checked": "2027-01-02T00:00:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1930,20 +1930,20 @@
      "event": "Winter Storm Warning",
      "severity": "Severe",
      "ends": "2027-01-02T04:00:00-08:00",
-     "headline": "Winter Storm Warning issued January 1 at 1:00PM PST until January 2 at 4:00AM PST by NWS Reno NV"
+     "headline": "Winter Storm Warning issued January 1 at 3:58PM PST until January 2 at 4:00AM PST by NWS Reno NV"
     },
     {
      "event": "Winter Storm Watch",
      "severity": "Severe",
      "ends": "2027-01-03T22:00:00-08:00",
-     "headline": "Winter Storm Watch issued January 1 at 1:00PM PST until January 3 at 10:00PM PST by NWS Reno NV"
+     "headline": "Winter Storm Watch issued January 1 at 3:58PM PST until January 3 at 10:00PM PST by NWS Reno NV"
     }
    ]
   }
  },
  "roads": {
   "ok": true,
-  "checked": "2027-01-01T23:50:00+00:00",
+  "checked": "2027-01-02T00:00:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1976,7 +1976,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2027-01-01T23:50:00+00:00",
+  "checked": "2027-01-02T00:00:00+00:00",
   "error": null,
   "data": {
    "published": "2027-01-01T14:57:00+00:00",
@@ -2156,12 +2156,12 @@
    ]
   }
  },
- "generated": "2027-01-01T23:50:00+00:00",
+ "generated": "2027-01-02T00:00:00+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2027-01-01T23:50:00+00:00",
+    "checked": "2027-01-02T00:00:00+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -2172,7 +2172,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2027-01-01T23:50:00+00:00",
+    "checked": "2027-01-02T00:00:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T13:01-08:00",
@@ -3559,20 +3559,20 @@
    },
    "current": {
     "ok": true,
-    "checked": "2027-01-01T23:50:00+00:00",
+    "checked": "2027-01-02T00:00:00+00:00",
     "error": null,
     "data": {
-     "as_of": "2027-01-01T23:00+00:00",
-     "temp": 28,
-     "feels_like": 23,
+     "as_of": "2027-01-02T00:00+00:00",
+     "temp": 27,
+     "feels_like": 22,
      "wind_mph": 5,
-     "gust_mph": 16,
+     "gust_mph": 14,
      "source": "NWS point forecast"
     }
    },
    "alerts": {
     "ok": true,
-    "checked": "2027-01-01T23:50:00+00:00",
+    "checked": "2027-01-02T00:00:00+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3593,7 +3593,7 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2027-01-01T23:50:00+00:00",
+    "checked": "2027-01-02T00:00:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T12:19-08:00",
@@ -3771,7 +3771,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2027-01-01T23:50:00+00:00",
+    "checked": "2027-01-02T00:00:00+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3957,7 +3957,7 @@
  },
  "palisades_notice": {
   "ok": true,
-  "checked": "2027-01-01T23:50:00+00:00",
+  "checked": "2027-01-02T00:00:00+00:00",
   "error": null,
   "data": {
    "key": "ade4d395e3e84a8a",
