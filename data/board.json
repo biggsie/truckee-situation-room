@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2027-01-02T00:00:00+00:00",
+  "checked": "2027-01-02T00:10:00+00:00",
   "error": null,
   "data": {
    "id": "2027-01-01T21:02:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2027-01-02T00:00:00+00:00",
+  "checked": "2027-01-02T00:10:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/7-feet-counting-for-the-week/",
@@ -24,116 +24,116 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2027-01-02T00:00:00+00:00",
+  "checked": "2027-01-02T00:10:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2027-01-01T15:44:22-0800",
-   "showing": "today",
+   "as_of": "2027-01-01T15:59:19-0800",
+   "showing": "plan",
    "lifts": [
     {
      "id": "ahsoka",
      "name": "Ahsoka",
      "side": "palisades",
-     "status": "Open",
-     "state": "open"
+     "status": "Scheduled",
+     "state": "planned"
     },
     {
      "id": "far-east-express",
      "name": "Far East",
      "side": "palisades",
-     "status": "Open",
-     "state": "open"
+     "status": "Scheduled",
+     "state": "planned"
     },
     {
      "id": "first-venture",
      "name": "First Venture",
      "side": "palisades",
-     "status": "Open",
-     "state": "open"
+     "status": "Scheduled",
+     "state": "planned"
     },
     {
      "id": "red-dog",
      "name": "Red Dog",
      "side": "palisades",
-     "status": "Open",
-     "state": "open"
+     "status": "Scheduled",
+     "state": "planned"
     },
     {
      "id": "resort-chair",
      "name": "Resort Chair",
      "side": "palisades",
-     "status": "Open",
-     "state": "open"
+     "status": "Scheduled",
+     "state": "planned"
     },
     {
      "id": "base-to-base-gondola-to-alpine",
      "name": "Base to Base",
      "side": "palisades",
-     "status": "Open",
-     "state": "open"
+     "status": "Scheduled",
+     "state": "planned"
     },
     {
      "id": "exhibition",
      "name": "Exhibition",
      "side": "palisades",
-     "status": "Open",
-     "state": "open"
+     "status": "Scheduled",
+     "state": "planned"
     },
     {
      "id": "kt-22-express",
      "name": "KT-22",
      "side": "palisades",
-     "status": "Open",
-     "state": "open"
+     "status": "Scheduled",
+     "state": "planned"
     },
     {
      "id": "base-to-base-gondola-to-palisades",
      "name": "Base to Base",
      "side": "alpine",
-     "status": "Open",
-     "state": "open"
+     "status": "Scheduled",
+     "state": "planned"
     },
     {
      "id": "roundhouse",
      "name": "Roundhouse",
      "side": "alpine",
-     "status": "Open",
-     "state": "open"
+     "status": "Scheduled",
+     "state": "planned"
     },
     {
      "id": "yellow",
      "name": "Yellow",
      "side": "alpine",
-     "status": "Open",
-     "state": "open"
+     "status": "Scheduled",
+     "state": "planned"
     },
     {
      "id": "meadow",
      "name": "Meadow",
      "side": "alpine",
-     "status": "Open",
-     "state": "open"
+     "status": "Scheduled",
+     "state": "planned"
     },
     {
      "id": "scott",
      "name": "Scott",
      "side": "alpine",
-     "status": "Open",
-     "state": "open"
+     "status": "Scheduled",
+     "state": "planned"
     },
     {
      "id": "subway",
      "name": "Subway",
      "side": "alpine",
-     "status": "Open",
-     "state": "open"
+     "status": "Scheduled",
+     "state": "planned"
     },
     {
      "id": "treeline-cirque",
      "name": "Treeline Cirque",
      "side": "alpine",
-     "status": "Open to Mid-Station Only",
-     "state": "open"
+     "status": "Scheduled",
+     "state": "planned"
     },
     {
      "id": "headwall-express",
@@ -517,13 +517,18 @@
      "from": "hold",
      "to": "closed",
      "status": "Closed"
+    },
+    {
+     "time": "2027-01-01T15:59-08:00",
+     "lift": null,
+     "to": "day_over"
     }
    ]
   }
  },
  "forecast": {
   "ok": true,
-  "checked": "2027-01-02T00:00:00+00:00",
+  "checked": "2027-01-02T00:10:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-01T10:30-08:00",
@@ -1909,7 +1914,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2027-01-02T00:00:00+00:00",
+  "checked": "2027-01-02T00:10:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-02T00:00+00:00",
@@ -1922,7 +1927,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2027-01-02T00:00:00+00:00",
+  "checked": "2027-01-02T00:10:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1943,7 +1948,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2027-01-02T00:00:00+00:00",
+  "checked": "2027-01-02T00:10:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1976,7 +1981,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2027-01-02T00:00:00+00:00",
+  "checked": "2027-01-02T00:10:00+00:00",
   "error": null,
   "data": {
    "published": "2027-01-01T14:57:00+00:00",
@@ -2156,12 +2161,12 @@
    ]
   }
  },
- "generated": "2027-01-02T00:00:00+00:00",
+ "generated": "2027-01-02T00:10:00+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2027-01-02T00:00:00+00:00",
+    "checked": "2027-01-02T00:10:00+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -2172,7 +2177,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2027-01-02T00:00:00+00:00",
+    "checked": "2027-01-02T00:10:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T13:01-08:00",
@@ -3559,7 +3564,7 @@
    },
    "current": {
     "ok": true,
-    "checked": "2027-01-02T00:00:00+00:00",
+    "checked": "2027-01-02T00:10:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-02T00:00+00:00",
@@ -3572,7 +3577,7 @@
    },
    "alerts": {
     "ok": true,
-    "checked": "2027-01-02T00:00:00+00:00",
+    "checked": "2027-01-02T00:10:00+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3593,7 +3598,7 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2027-01-02T00:00:00+00:00",
+    "checked": "2027-01-02T00:10:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-01T12:19-08:00",
@@ -3771,7 +3776,7 @@
    },
    "road": {
     "ok": true,
-    "checked": "2027-01-02T00:00:00+00:00",
+    "checked": "2027-01-02T00:10:00+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3957,7 +3962,7 @@
  },
  "palisades_notice": {
   "ok": true,
-  "checked": "2027-01-02T00:00:00+00:00",
+  "checked": "2027-01-02T00:10:00+00:00",
   "error": null,
   "data": {
    "key": "ade4d395e3e84a8a",
