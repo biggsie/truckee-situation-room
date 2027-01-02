@@ -1,7 +1,7 @@
 {
  "nws_discussion": {
   "ok": true,
-  "checked": "2027-01-02T17:10:00+00:00",
+  "checked": "2027-01-02T17:20:00+00:00",
   "error": null,
   "data": {
    "id": "2027-01-02T09:59:00+00:00",
@@ -12,7 +12,7 @@
  },
  "opensnow": {
   "ok": true,
-  "checked": "2027-01-02T17:10:00+00:00",
+  "checked": "2027-01-02T17:20:00+00:00",
   "error": null,
   "data": {
    "id": "https://blog.palisadestahoe.com/weather/7-feet-counting-for-the-week/",
@@ -24,10 +24,10 @@
  },
  "lifts": {
   "ok": true,
-  "checked": "2027-01-02T17:10:00+00:00",
+  "checked": "2027-01-02T17:20:00+00:00",
   "error": null,
   "data": {
-   "as_of": "2027-01-02T08:59:19-0800",
+   "as_of": "2027-01-02T09:14:22-0800",
    "showing": "today",
    "lifts": [
     {
@@ -491,7 +491,7 @@
  },
  "forecast": {
   "ok": true,
-  "checked": "2027-01-02T17:10:00+00:00",
+  "checked": "2027-01-02T17:20:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-02T03:30-08:00",
@@ -1872,7 +1872,7 @@
  },
  "current": {
   "ok": true,
-  "checked": "2027-01-02T17:10:00+00:00",
+  "checked": "2027-01-02T17:20:00+00:00",
   "error": null,
   "data": {
    "as_of": "2027-01-02T17:00+00:00",
@@ -1885,7 +1885,7 @@
  },
  "alerts": {
   "ok": true,
-  "checked": "2027-01-02T17:10:00+00:00",
+  "checked": "2027-01-02T17:20:00+00:00",
   "error": null,
   "data": {
    "alerts": [
@@ -1900,7 +1900,7 @@
  },
  "roads": {
   "ok": true,
-  "checked": "2027-01-02T17:10:00+00:00",
+  "checked": "2027-01-02T17:20:00+00:00",
   "error": null,
   "data": {
    "highway_89": {
@@ -1933,7 +1933,7 @@
  },
  "avalanche": {
   "ok": true,
-  "checked": "2027-01-02T17:10:00+00:00",
+  "checked": "2027-01-02T17:20:00+00:00",
   "error": null,
   "data": {
    "published": "2027-01-02T14:42:00+00:00",
@@ -2073,12 +2073,12 @@
    ]
   }
  },
- "generated": "2027-01-02T17:10:00+00:00",
+ "generated": "2027-01-02T17:20:00+00:00",
  "places": {
   "serene-lakes": {
    "point": {
     "ok": true,
-    "checked": "2027-01-02T17:10:00+00:00",
+    "checked": "2027-01-02T17:20:00+00:00",
     "error": null,
     "data": {
      "lat": 39.2953,
@@ -2089,7 +2089,7 @@
    },
    "forecast": {
     "ok": true,
-    "checked": "2027-01-02T17:10:00+00:00",
+    "checked": "2027-01-02T17:20:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-02T01:00-08:00",
@@ -3465,7 +3465,7 @@
    },
    "current": {
     "ok": true,
-    "checked": "2027-01-02T17:10:00+00:00",
+    "checked": "2027-01-02T17:20:00+00:00",
     "error": null,
     "data": {
      "as_of": "2027-01-02T17:00+00:00",
@@ -3478,7 +3478,7 @@
    },
    "alerts": {
     "ok": true,
-    "checked": "2027-01-02T17:10:00+00:00",
+    "checked": "2027-01-02T17:20:00+00:00",
     "error": null,
     "data": {
      "alerts": [
@@ -3493,81 +3493,81 @@
    },
    "lifts": {
     "ok": true,
-    "checked": "2027-01-02T17:10:00+00:00",
+    "checked": "2027-01-02T17:20:00+00:00",
     "error": null,
     "data": {
-     "as_of": "2027-01-02T05:59-08:00",
+     "as_of": "2027-01-02T09:09-08:00",
      "showing": "today",
      "lifts": [
-      {
-       "id": "Jerome Hill Express",
-       "name": "Jerome Hill",
-       "side": "judah",
-       "status": "Scheduled",
-       "state": "planned"
-      },
       {
        "id": "Mt. Judah Express",
        "name": "Mt. Judah",
        "side": "judah",
-       "status": "Scheduled",
-       "state": "planned"
-      },
-      {
-       "id": "White Pine",
-       "name": "White Pine",
-       "side": "judah",
-       "status": "Scheduled",
-       "state": "planned"
-      },
-      {
-       "id": "Mt. Lincoln Express",
-       "name": "Mt. Lincoln",
-       "side": "village",
-       "status": "Scheduled",
-       "state": "planned"
-      },
-      {
-       "id": "Christmas Tree Express",
-       "name": "Christmas Tree",
-       "side": "village",
-       "status": "Scheduled",
-       "state": "planned"
+       "status": "Open",
+       "state": "open"
       },
       {
        "id": "Mt. Disney Express",
        "name": "Mt. Disney",
        "side": "village",
-       "status": "Scheduled",
-       "state": "planned"
+       "status": "Open",
+       "state": "open"
       },
       {
        "id": "Nob Hill",
        "name": "Nob Hill",
        "side": "village",
-       "status": "Scheduled",
-       "state": "planned"
+       "status": "Open",
+       "state": "open"
       },
       {
-       "id": "Village Tow",
-       "name": "Village Tow",
-       "side": "village",
-       "status": "Scheduled",
-       "state": "planned"
-      },
-      {
-       "id": "Crow's Peak",
-       "name": "Crow's Peak",
-       "side": "village",
-       "status": "Scheduled",
-       "state": "planned"
+       "id": "Jerome Hill Express",
+       "name": "Jerome Hill",
+       "side": "judah",
+       "status": "Hold",
+       "state": "hold"
       },
       {
        "id": "Summit Chair",
        "name": "Summit",
        "side": "judah",
-       "status": "Closed",
-       "state": "closed"
+       "status": "Hold",
+       "state": "hold"
+      },
+      {
+       "id": "White Pine",
+       "name": "White Pine",
+       "side": "judah",
+       "status": "Hold",
+       "state": "hold"
+      },
+      {
+       "id": "Mt. Lincoln Express",
+       "name": "Mt. Lincoln",
+       "side": "village",
+       "status": "Hold",
+       "state": "hold"
+      },
+      {
+       "id": "Christmas Tree Express",
+       "name": "Christmas Tree",
+       "side": "village",
+       "status": "Hold",
+       "state": "hold"
+      },
+      {
+       "id": "Village Tow",
+       "name": "Village Tow",
+       "side": "village",
+       "status": "Hold",
+       "state": "hold"
+      },
+      {
+       "id": "Crow's Peak",
+       "name": "Crow's Peak",
+       "side": "village",
+       "status": "Hold",
+       "state": "hold"
       },
       {
        "id": "Gondola",
@@ -3577,12 +3577,93 @@
        "state": "closed"
       }
      ],
-     "changes": []
+     "changes": [
+      {
+       "time": "2027-01-02T09:20-08:00",
+       "lift": "Jerome Hill",
+       "side": "judah",
+       "from": "planned",
+       "to": "hold",
+       "status": "Hold"
+      },
+      {
+       "time": "2027-01-02T09:20-08:00",
+       "lift": "Mt. Judah",
+       "side": "judah",
+       "from": "planned",
+       "to": "open",
+       "status": "Open"
+      },
+      {
+       "time": "2027-01-02T09:20-08:00",
+       "lift": "Summit",
+       "side": "judah",
+       "from": "closed",
+       "to": "hold",
+       "status": "Hold"
+      },
+      {
+       "time": "2027-01-02T09:20-08:00",
+       "lift": "White Pine",
+       "side": "judah",
+       "from": "planned",
+       "to": "hold",
+       "status": "Hold"
+      },
+      {
+       "time": "2027-01-02T09:20-08:00",
+       "lift": "Mt. Lincoln",
+       "side": "village",
+       "from": "planned",
+       "to": "hold",
+       "status": "Hold"
+      },
+      {
+       "time": "2027-01-02T09:20-08:00",
+       "lift": "Christmas Tree",
+       "side": "village",
+       "from": "planned",
+       "to": "hold",
+       "status": "Hold"
+      },
+      {
+       "time": "2027-01-02T09:20-08:00",
+       "lift": "Mt. Disney",
+       "side": "village",
+       "from": "planned",
+       "to": "open",
+       "status": "Open"
+      },
+      {
+       "time": "2027-01-02T09:20-08:00",
+       "lift": "Nob Hill",
+       "side": "village",
+       "from": "planned",
+       "to": "open",
+       "status": "Open"
+      },
+      {
+       "time": "2027-01-02T09:20-08:00",
+       "lift": "Village Tow",
+       "side": "village",
+       "from": "planned",
+       "to": "hold",
+       "status": "Hold"
+      },
+      {
+       "time": "2027-01-02T09:20-08:00",
+       "lift": "Crow's Peak",
+       "side": "village",
+       "from": "planned",
+       "to": "hold",
+       "status": "Hold"
+      }
+     ]
     }
    },
    "road": {
     "ok": true,
-    "checked": "2027-01-02T17:10:00+00:00",
+    "checked": "2027-01-02T17:20:00+00:00",
     "error": null,
     "data": {
      "status": "Closed",
@@ -3594,7 +3675,7 @@
  },
  "alibi": {
   "ok": true,
-  "checked": "2027-01-02T17:10:00+00:00",
+  "checked": "2027-01-02T17:20:00+00:00",
   "error": null,
   "data": {
    "beers": [
@@ -3768,23 +3849,22 @@
  },
  "palisades_notice": {
   "ok": true,
-  "checked": "2027-01-02T17:10:00+00:00",
+  "checked": "2027-01-02T17:20:00+00:00",
   "error": null,
   "data": {
-   "key": "23801be50f38cb4b",
-   "text_key": "07665e489bbd9ce6",
+   "key": "0a2dbb91907e2a2a",
+   "text_key": "63ab8cb682c1fcff",
    "ids": [
-    "https://blog.palisadestahoe.com/operations/december-31-operations-update/",
-    "https://blog.palisadestahoe.com/operations/december-30-operations-update/"
+    "https://blog.palisadestahoe.com/operations/december-31-operations-update/"
    ],
-   "notice": "Saturday: Delayed lift openings are expected at both Alpine and Palisades as they work back to pre-storm operations. Openings are not guaranteed.",
+   "notice": "Saturday, January 2: Lift openings on both Palisades and Alpine are expected to be delayed after the new snow. Planned openings are not guaranteed.",
    "dates": [
     "2027-01-02"
    ],
    "link": "https://blog.palisadestahoe.com/operations/december-31-operations-update/",
    "title": "Operations Update: New Year, Fresh Snow, & the Holiday Weekend Outlook",
    "issued": "2026-12-31T21:30:17+00:00",
-   "seen": "2027-01-01T16:20:06+00:00"
+   "seen": "2027-01-02T17:20:07+00:00"
   }
  }
 }
